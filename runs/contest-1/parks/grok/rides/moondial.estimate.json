@@ -1,0 +1,70 @@
+{
+ "lines": [
+  {
+   "item": "Drive units, 4",
+   "cost": 180000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "4 drives at $45,000. A 35–50 m park wheel’s whole equipment price is often quoted at $280,000–$600,000 before site work; the drives are one piece of that, and this wheel is 43 m with 64 riders."
+  },
+  {
+   "item": "Gondola seats, 64",
+   "cost": 96000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "64 seats at $1,500 across 16 gondolas."
+  },
+  {
+   "item": "Loading platform, 136.8 m2",
+   "cost": 177840,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "136.8 m2 at $1,300/m2, about $121/sf, inside the warehouse band."
+  },
+  {
+   "item": "Steel structure, fabricated and erected, 92.7 t",
+   "cost": 509850,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "92.7 t at $5,500/t, inside Richards’ 2026 installed band of $3,500–$6,500/t. A catalog 42 m wheel is often $150,000–$300,000 FOB and $420,000–$900,000 landed, but those quotes are for a lighter machine. This wheel’s measured steel is 92.7 t, which at the published installed rate is already about $510,000 before gondolas and foundation."
+  },
+  {
+   "item": "Concrete in the hub and base, 92 m3",
+   "cost": 69920,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "92 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Fibreglass gondolas and rim finish, 296.6 m2",
+   "cost": 192790,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "296.6 m2 at $650/m2, about $60/sf, enclosed gondola shells rather than sculpted scenery."
+  },
+  {
+   "item": "Foundation, 357.7 m3",
+   "cost": 271852,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "357.7 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself. A 43 m wheel’s overturning load is why the footing volume is this large."
+  },
+  {
+   "item": "Control and safety system, one set",
+   "cost": 120000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "Drive control, gondola doors and a stop at the platform."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 129460,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 48548,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 3% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 129460,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

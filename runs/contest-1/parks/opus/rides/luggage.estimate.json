@@ -1,0 +1,112 @@
+{
+ "lines": [
+  {
+   "item": "guide rail with drives: 259.2 m",
+   "cost": 1348000,
+   "source": "https://darkridedatabase.com/product/multi-mover-trackless/",
+   "note": "$5,200 per m. No public unit price; my assumption is $1,600 a foot for floor rail with bus bar, drives and block sensors."
+  },
+  {
+   "item": "steel columns, fabricated and erected: 1.1 t",
+   "cost": 6000,
+   "source": "https://ironbid.ai/en/blog/structural-steel-cost-per-ton-2026",
+   "note": "$5,400 per t. 2026 installed prices are $3,000-6,500 a ton for structural work, plus $700-1,600 for galvanizing; curved, fatigue-rated ride steel sits in the upper part."
+  },
+  {
+   "item": "concrete footings: 21.1 m3",
+   "cost": 15000,
+   "source": "https://designtransitionstudio.com/reinforced-concrete-cost-per-cubic-yard-estimates-drivers/",
+   "note": "$700 per m3. Reinforced concrete is $330-675 a cubic yard ($430-880 a m3) in place, with excavation, rebar cages and anchor bolts."
+  },
+  {
+   "item": "train cars: 20 cars",
+   "cost": 2300000,
+   "source": "https://en.wikipedia.org/wiki/Justice_League:_Alien_Invasion_3D",
+   "note": "$115,000 per cars. Whole dark rides come to $450-770 thousand per vehicle all in; the bare six-seat cart is taken at about a fifth. My assumption."
+  },
+  {
+   "item": "seats with restraints: 120 seats",
+   "cost": 180000,
+   "source": "https://en.wikipedia.org/wiki/The_Odyssey_(roller_coaster)",
+   "note": "$1,500 per seats. Seat, padding and restraint with its locks and monitoring; a restraint change on one coaster alone cost GBP 60,000. My assumption per seat."
+  },
+  {
+   "item": "lift with chain or cable: 19 m",
+   "cost": 152000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "$8,000 per m. Chain or cable, motor, gearbox, anti-rollback and walkway; part of the 15-25 % that mechanical equipment takes of a coaster. My assumption per metre."
+  },
+  {
+   "item": "brakes: 12 m",
+   "cost": 60000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "$5,000 per m. Magnetic trims and pneumatic block brakes with compressors and sensors. My assumption per metre."
+  },
+  {
+   "item": "station platform and roof: 165.1 m2",
+   "cost": 495000,
+   "source": "https://commercialbuildersandcontractors.com/steel-building-prices/",
+   "note": "$3,000 per m2. About $280 a square foot: raised platform, roof, gates, lift for wheelchairs, queue rails; plain finished steel buildings cost $75-150."
+  },
+  {
+   "item": "fibreglass shells and finish: 3626.9 m2",
+   "cost": 2611000,
+   "source": "https://www.aquamagazine.com/builder/article/15117842/rocking-the-wallet",
+   "note": "$720 per m2. A 4 m custom fibreglass figure costs $40,000 and up, a 20 ft one more: $500-1,000 a m2 of skin with frame, paint and mounting. Large simple shapes, many of them repeats."
+  },
+  {
+   "item": "light fittings: 40 pcs",
+   "cost": 72000,
+   "source": "https://www.utsubo.com/blog/theme-park-interactive-installation-guide",
+   "note": "$1,800 per pcs. Large weatherproof LED fittings with cable and dimming. My assumption per piece."
+  },
+  {
+   "item": "hall round the ride: 2171.7 m2",
+   "cost": 3258000,
+   "source": "https://calcsummit.com/cost/warehouse-construction-cost-calculator/",
+   "note": "$1,500 per m2. $139 a square foot: insulated steel hall with slab, fire protection, ventilation and show power; finished warehouses cost $85-150."
+  },
+  {
+   "item": "control and safety system: 1 set",
+   "cost": 800000,
+   "source": "http://www.amrides.com/pages/pricing.html",
+   "note": "$800,000 per set. A contractor quotes $80-147 thousand for replacing simple ride controls; a new certified system with block zones, wiring, operator desks, cameras and switchgear is several times that."
+  },
+  {
+   "item": "design, engineering and structural approval",
+   "cost": 847000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "7.5 % of the hardware ($11.3M). Published breakdowns give 5-10 % for design and engineering."
+  },
+  {
+   "item": "delivery and customs",
+   "cost": 395000,
+   "source": "https://www.sinorides.com/blog/how-much-does-a-flying-chair-ride-cost/",
+   "note": "3.5 % of the hardware ($11.3M). Some 3-4 % of the hardware: heavy loads by ship and lorry."
+  },
+  {
+   "item": "assembly: cranes, crew and site management beyond the erection already priced above",
+   "cost": 565000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "5 % of the hardware ($11.3M). Installation is 15-25 % of a coaster; most of it is already in the erected prices of steel, track and concrete."
+  },
+  {
+   "item": "testing, commissioning, spare parts and operator training",
+   "cost": 282000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "2.5 % of the hardware ($11.3M). Several weeks of test runs with the maker on site."
+  },
+  {
+   "item": "permits, inspections and insurance during the works",
+   "cost": 169000,
+   "source": "https://calcsummit.com/cost/warehouse-construction-cost-calculator/",
+   "note": "1.5 % of the hardware ($11.3M). Building permits and independent ride inspection, 1-2 %."
+  },
+  {
+   "item": "reserve for surprises",
+   "cost": 949000,
+   "source": "https://en.wikipedia.org/wiki/Wonder_Mountain%27s_Guardian",
+   "note": "7 % of everything above. Check against real rides: Wonder Mountain's Guardian $10M (2014); a Sally Mini dark ride is $4-5M in 2026 for a much smaller hall."
+  }
+ ]
+}

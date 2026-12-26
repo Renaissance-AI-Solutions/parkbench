@@ -1,0 +1,826 @@
+{
+ "ok": true,
+ "problems": [],
+ "notes": [
+  "40 pieces of scenery stand on paths, rides or in water and are left out"
+ ],
+ "costs": {
+  "budget": 200000000,
+  "site": 45000000,
+  "rides_at_least": 63325483,
+  "paths": 1194113,
+  "stands": 4690000,
+  "scenery": 370911,
+  "left_at_most": 85419493
+ },
+ "rides": [
+  {
+   "id": "titan",
+   "name": "Titan",
+   "ok": true,
+   "type": "steel",
+   "facts": {
+    "height": 75.21,
+    "riders": 75.21,
+    "drop": 72.21,
+    "length": 1553.47,
+    "speed": 36.21,
+    "inversions": 0,
+    "airtime": 8.55,
+    "gPos": 5.47,
+    "gNeg": -1.55,
+    "gLat": 0.21,
+    "duration": 155.03,
+    "interval": 101.42,
+    "seats": 72,
+    "perHour": 1175.68,
+    "stationM": 35.01,
+    "moving": 0,
+    "area": 58906.13,
+    "solid": false,
+    "minHeightCm": 137
+   },
+   "billCost": 32948500,
+   "formulaCost": 42178561,
+   "floor": 32948500,
+   "appeal": {
+    "thrill": 7.94,
+    "family": 0,
+    "calm": 0,
+    "spectacle": 7.42
+   },
+   "complexity": 0.616,
+   "bill": [
+    {
+     "item": "steel rails and ties, fabricated and erected",
+     "qty": 618.2,
+     "unit": "t",
+     "unitCost": 9610,
+     "cost": 5940796
+    },
+    {
+     "item": "steel columns, fabricated and erected",
+     "qty": 598.5,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 3710566
+    },
+    {
+     "item": "concrete footings",
+     "qty": 2436.5,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 1754302
+    },
+    {
+     "item": "footings in the lake",
+     "qty": 130.6,
+     "unit": "m3",
+     "unitCost": 2160,
+     "cost": 282037
+    },
+    {
+     "item": "train cars",
+     "qty": 18,
+     "unit": "cars",
+     "unitCost": 210000,
+     "cost": 3780000
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 72,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 684000
+    },
+    {
+     "item": "lift with chain or cable",
+     "qty": 135,
+     "unit": "m",
+     "unitCost": 39261.20865629412,
+     "cost": 5301858
+    },
+    {
+     "item": "brakes",
+     "qty": 61,
+     "unit": "m",
+     "unitCost": 16000,
+     "cost": 976294
+    },
+    {
+     "item": "station platform and roof",
+     "qty": 385.1,
+     "unit": "m2",
+     "unitCost": 3224,
+     "cost": 1241614
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 1101840.559164654,
+     "cost": 1101841
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 2229597.7199999997,
+     "cost": 2229598
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 2972796.96,
+     "cost": 2972797
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 2972796.96,
+     "cost": 2972797
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost Library",
+   "ok": true,
+   "type": "dark",
+   "facts": {
+    "height": 1,
+    "riders": 1,
+    "drop": 0,
+    "length": 279.61,
+    "speed": 1.2,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 1,
+    "gNeg": 1,
+    "gLat": 0.01,
+    "duration": 235.67,
+    "interval": 17.85,
+    "seats": 56,
+    "perHour": 742.27,
+    "stationM": 14.98,
+    "moving": 0,
+    "area": 2403.06,
+    "solid": true,
+    "minHeightCm": 0
+   },
+   "billCost": 14176159,
+   "formulaCost": 13810901,
+   "floor": 14176159,
+   "appeal": {
+    "thrill": 0.11,
+    "family": 7.52,
+    "calm": 5.89,
+    "spectacle": 2.56
+   },
+   "complexity": 0.111,
+   "bill": [
+    {
+     "item": "guide rail with drives",
+     "qty": 279.6,
+     "unit": "m",
+     "unitCost": 2600,
+     "cost": 726986
+    },
+    {
+     "item": "train cars",
+     "qty": 14,
+     "unit": "cars",
+     "unitCost": 68000,
+     "cost": 952000
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 56,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 532000
+    },
+    {
+     "item": "station platform and roof",
+     "qty": 164.8,
+     "unit": "m2",
+     "unitCost": 3224,
+     "cost": 531219
+    },
+    {
+     "item": "fibreglass shells and finish",
+     "qty": 618.6,
+     "unit": "m2",
+     "unitCost": 420,
+     "cost": 259816
+    },
+    {
+     "item": "hall round the ride",
+     "qty": 2763.5,
+     "unit": "m2",
+     "unitCost": 2600,
+     "cost": 7185145
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 471600,
+     "cost": 471600
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 959288.94,
+     "cost": 959289
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 1279051.92,
+     "cost": 1279052
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 1279051.92,
+     "cost": 1279052
+    }
+   ]
+  },
+  {
+   "id": "swings",
+   "name": "Star Swings",
+   "ok": true,
+   "type": "flat",
+   "facts": {
+    "height": 17.8,
+    "riders": 9.7,
+    "drop": 9.7,
+    "length": 0,
+    "speed": 12.29,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 1.63,
+    "gNeg": 0.99,
+    "gLat": 0.24,
+    "duration": 100,
+    "interval": 150,
+    "seats": 20,
+    "perHour": 441.6,
+    "moving": 21,
+    "area": 371.31,
+    "solid": true,
+    "minHeightCm": 107
+   },
+   "billCost": 2842790,
+   "formulaCost": 3677558,
+   "floor": 2842790,
+   "appeal": {
+    "thrill": 1.58,
+    "family": 3.33,
+    "calm": 0,
+    "spectacle": 4.79
+   },
+   "complexity": 0.413,
+   "bill": [
+    {
+     "item": "drive units",
+     "qty": 4,
+     "unit": "pcs",
+     "unitCost": 242911.25182615817,
+     "cost": 971645
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 20,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 190000
+    },
+    {
+     "item": "loading platform",
+     "qty": 84,
+     "unit": "m2",
+     "unitCost": 900,
+     "cost": 75600
+    },
+    {
+     "item": "steel structure, fabricated and erected",
+     "qty": 12.5,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 77226
+    },
+    {
+     "item": "fibreglass shells and finish",
+     "qty": 273.7,
+     "unit": "m2",
+     "unitCost": 420,
+     "cost": 114944
+    },
+    {
+     "item": "foundation",
+     "qty": 51.1,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 36782
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 671240.2532870846,
+     "cost": 671240
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 192369.33,
+     "cost": 192369
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 256492.44,
+     "cost": 256492
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 256492.44,
+     "cost": 256492
+    }
+   ]
+  },
+  {
+   "id": "pendulum",
+   "name": "Big Pendulum",
+   "ok": true,
+   "type": "flat",
+   "facts": {
+    "height": 21.3,
+    "riders": 19.82,
+    "drop": 19.82,
+    "length": 0,
+    "speed": 20.07,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 4.25,
+    "gNeg": -0.4,
+    "gLat": 0.97,
+    "duration": 90,
+    "interval": 135,
+    "seats": 30,
+    "perHour": 736,
+    "moving": 2,
+    "area": 231.55,
+    "solid": true,
+    "minHeightCm": 137
+   },
+   "billCost": 2850601,
+   "formulaCost": 4689763,
+   "floor": 2850601,
+   "appeal": {
+    "thrill": 3.86,
+    "family": 0,
+    "calm": 0,
+    "spectacle": 3.58
+   },
+   "complexity": 0.323,
+   "bill": [
+    {
+     "item": "drive units",
+     "qty": 2,
+     "unit": "pcs",
+     "unitCost": 335652.6524509282,
+     "cost": 671305
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 30,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 285000
+    },
+    {
+     "item": "loading platform",
+     "qty": 96,
+     "unit": "m2",
+     "unitCost": 900,
+     "cost": 86400
+    },
+    {
+     "item": "steel structure, fabricated and erected",
+     "qty": 24.4,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 151337
+    },
+    {
+     "item": "fibreglass shells and finish",
+     "qty": 215.5,
+     "unit": "m2",
+     "unitCost": 420,
+     "cost": 90491
+    },
+    {
+     "item": "foundation",
+     "qty": 66.1,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 47601
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 811174.7744116707,
+     "cost": 811175
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 192897.81,
+     "cost": 192898
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 257197.08,
+     "cost": 257197
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 257197.08,
+     "cost": 257197
+    }
+   ]
+  },
+  {
+   "id": "carousel",
+   "name": "Golden Carousel",
+   "ok": true,
+   "type": "family",
+   "facts": {
+    "height": 8.7,
+    "riders": 3.46,
+    "drop": 3.46,
+    "length": 0,
+    "speed": 2.3,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 1.02,
+    "gNeg": 0.98,
+    "gLat": 0.13,
+    "duration": 120,
+    "interval": 180,
+    "seats": 24,
+    "perHour": 441.6,
+    "moving": 25,
+    "area": 361.99,
+    "solid": true,
+    "minHeightCm": 0
+   },
+   "billCost": 1898428,
+   "formulaCost": 1436000,
+   "floor": 1898428,
+   "appeal": {
+    "thrill": 0.28,
+    "family": 4.55,
+    "calm": 2.35,
+    "spectacle": 3.85
+   },
+   "complexity": 0.298,
+   "bill": [
+    {
+     "item": "drive units",
+     "qty": 4,
+     "unit": "pcs",
+     "unitCost": 148957.96924285407,
+     "cost": 595832
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 24,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 228000
+    },
+    {
+     "item": "loading platform",
+     "qty": 88.8,
+     "unit": "m2",
+     "unitCost": 900,
+     "cost": 79920
+    },
+    {
+     "item": "steel structure, fabricated and erected",
+     "qty": 2.6,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 16330
+    },
+    {
+     "item": "timber structure",
+     "qty": 39.6,
+     "unit": "m3",
+     "unitCost": 2300,
+     "cost": 91043
+    },
+    {
+     "item": "fibreglass shells and finish",
+     "qty": 182,
+     "unit": "m2",
+     "unitCost": 420,
+     "cost": 76453
+    },
+    {
+     "item": "fabric covers",
+     "qty": 376.5,
+     "unit": "m2",
+     "unitCost": 90,
+     "cost": 33889
+    },
+    {
+     "item": "foundation",
+     "qty": 49.9,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 35922
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 270000,
+     "cost": 270000
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 128465.01,
+     "cost": 128465
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 171286.68,
+     "cost": 171287
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 171286.68,
+     "cost": 171287
+    }
+   ]
+  },
+  {
+   "id": "ladybird",
+   "name": "Ladybird",
+   "ok": true,
+   "type": "family",
+   "facts": {
+    "height": 8.28,
+    "riders": 8.28,
+    "drop": 6.28,
+    "length": 276.06,
+    "speed": 10.59,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 1.6,
+    "gNeg": 0.66,
+    "gLat": 0.07,
+    "duration": 68.99,
+    "interval": 103.59,
+    "seats": 12,
+    "perHour": 383.68,
+    "stationM": 14,
+    "moving": 0,
+    "area": 3096.1,
+    "solid": false,
+    "minHeightCm": 107
+   },
+   "billCost": 5005905,
+   "formulaCost": 7051991,
+   "floor": 5005905,
+   "appeal": {
+    "thrill": 1.56,
+    "family": 3.68,
+    "calm": 0.1,
+    "spectacle": 1.85
+   },
+   "complexity": 0.148,
+   "bill": [
+    {
+     "item": "steel rails and ties, fabricated and erected",
+     "qty": 46.1,
+     "unit": "t",
+     "unitCost": 9610,
+     "cost": 442906
+    },
+    {
+     "item": "steel columns, fabricated and erected",
+     "qty": 4.1,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 25236
+    },
+    {
+     "item": "concrete footings",
+     "qty": 93.1,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 66998
+    },
+    {
+     "item": "train cars",
+     "qty": 6,
+     "unit": "cars",
+     "unitCost": 210000,
+     "cost": 1260000
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 12,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 114000
+    },
+    {
+     "item": "lift with chain or cable",
+     "qty": 28,
+     "unit": "m",
+     "unitCost": 19902.504000038494,
+     "cost": 557401
+    },
+    {
+     "item": "brakes",
+     "qty": 10,
+     "unit": "m",
+     "unitCost": 16000,
+     "cost": 160037
+    },
+    {
+     "item": "station platform and roof",
+     "qty": 154,
+     "unit": "m2",
+     "unitCost": 3224,
+     "cost": 496612
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 640647.8894126818,
+     "cost": 640648
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 338745.42,
+     "cost": 338745
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 451660.56,
+     "cost": 451661
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 451660.56,
+     "cost": 451661
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "name": "Lightning Rod",
+   "ok": true,
+   "type": "tower",
+   "facts": {
+    "height": 62,
+    "riders": 52.2,
+    "drop": 52.2,
+    "length": 0,
+    "speed": 20.04,
+    "inversions": 0,
+    "airtime": 0,
+    "gPos": 1.82,
+    "gNeg": 0.06,
+    "gLat": 0,
+    "duration": 60,
+    "interval": 100,
+    "seats": 24,
+    "perHour": 794.88,
+    "moving": 1,
+    "area": 78.89,
+    "solid": true,
+    "minHeightCm": 122
+   },
+   "billCost": 2954475,
+   "formulaCost": 6005166,
+   "floor": 3603100,
+   "appeal": {
+    "thrill": 3.2,
+    "family": 1.33,
+    "calm": 0,
+    "spectacle": 5.93
+   },
+   "complexity": 0.472,
+   "bill": [
+    {
+     "item": "drive units",
+     "qty": 1,
+     "unit": "pcs",
+     "unitCost": 326399.99999999977,
+     "cost": 326400
+    },
+    {
+     "item": "seats with restraints",
+     "qty": 24,
+     "unit": "seats",
+     "unitCost": 9500,
+     "cost": 228000
+    },
+    {
+     "item": "loading platform",
+     "qty": 88.8,
+     "unit": "m2",
+     "unitCost": 900,
+     "cost": 79920
+    },
+    {
+     "item": "steel structure, fabricated and erected",
+     "qty": 91.5,
+     "unit": "t",
+     "unitCost": 6200,
+     "cost": 567406
+    },
+    {
+     "item": "fibreglass shells and finish",
+     "qty": 183.6,
+     "unit": "m2",
+     "unitCost": 420,
+     "cost": 77097
+    },
+    {
+     "item": "foundation",
+     "qty": 183.1,
+     "unit": "m3",
+     "unitCost": 720,
+     "cost": 131867
+    },
+    {
+     "item": "control and safety system",
+     "qty": 1,
+     "unit": "set",
+     "unitCost": 810719.9999999997,
+     "cost": 810720
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 199926.9,
+     "cost": 199927
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 266569.2,
+     "cost": 266569
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "qty": 1,
+     "unit": "job",
+     "unitCost": 266569.2,
+     "cost": 266569
+    }
+   ]
+  }
+ ]
+}

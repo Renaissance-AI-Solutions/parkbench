@@ -1,0 +1,118 @@
+{
+  "lines": [
+    {
+      "item": "guide rail with drives (259.4 m)",
+      "cost": 1763920,
+      "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+      "note": "$6,800/m. Allow roughly 40% of a $4.5M Sally Mini package for the drive path, switches, power bus and show sensors."
+    },
+    {
+      "item": "Vehicle chassis, bogies and bodies (10 cars)",
+      "cost": 1120000,
+      "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+      "note": "$112,000/car. Budget allocation from comparable project. Sally’s Mini package is $4M–5M. Allocate about a quarter of its midpoint to ten high-capacity cars with sound, powered chassis and onboard show triggers."
+    },
+    {
+      "item": "seats with restraints (200 seats)",
+      "cost": 450000,
+      "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+      "note": "$2,250/seat. My allowance inside the ride class for 200 passenger positions, including mounts, barriers and shared rails or lap bars as appropriate."
+    },
+    {
+      "item": "Speed control and final braking (7 m)",
+      "cost": 27650,
+      "source": "https://thackraycrane.com/roller-coaster/",
+      "note": "$3,950/m. Morey’s upgrade included brakes. Estimated separately here at 1.7 m/s peak for the brake bed, fins or tyre drives, actuators and block sensing."
+    },
+    {
+      "item": "station platform and roof (176.3 m2)",
+      "cost": 262687,
+      "source": "https://stapletonwelding.com/steel-mezzanine-cost/",
+      "note": "$1,490/m2. Installed mezzanines span $40–150/ft². Use ~$138/ft² with canopy, gates, stairs and queuing rails."
+    },
+    {
+      "item": "steel structure, fabricated and erected (4.4 t)",
+      "cost": 30140,
+      "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost/",
+      "note": "$6,850/t. Richards puts fabricated and erected frames at $3,500–6,500 per US ton. Convert at 1.102 short tons/t and allow upper-range cost for cyclic loads, coating, cranes and field connections."
+    },
+    {
+      "item": "timber structure (104.4 m3)",
+      "cost": 164952,
+      "source": "https://masstimberconference.com/report/content/mass-timber-performance-index-2025/",
+      "note": "$1,580/m3. Mass Timber Index models CLT at $42–44/ft³, about $1,520/m³. Use comparable shop-cut laminated stock with finishing and assembly."
+    },
+    {
+      "item": "fibreglass shells and finish (3568 m2)",
+      "cost": 1134624,
+      "source": "https://cloudtops.com/product/fiberglass-roofing-siding-panel-4-2-profile-12oz-fire-rated-gray/",
+      "note": "$318/m2. $7.47/ft² or $80/m² for stock profiled FRP. Use about four times that on measured skin for moulds, heavier laminate, gel coat, paint and fitting. Reuse tooling for repeated motifs."
+    },
+    {
+      "item": "glazing (37.3 m2)",
+      "cost": 21261,
+      "source": "https://noblecustomglass.com/everything-about-commercial-glass/",
+      "note": "$570/m2. Noble puts installed storefront work at $50–150/ft². Price about $106/ft² of opening for impact-resistant glazing, divided over two measured faces."
+    },
+    {
+      "item": "fabric covers (1144.9 m2)",
+      "cost": 128229,
+      "source": "https://www.tensilefabricstructures.co.uk/faqs/",
+      "note": "$112/m2. UK supplier quotes £100–300/m² for predesigned sails. Assume $1.30/£ and charge near $224/m² of membrane including seams and tensioning, spread over both counted faces."
+    },
+    {
+      "item": "light fittings (144 pcs)",
+      "cost": 74160,
+      "source": "https://www.gsp-led.com/store/p/rgbw-color-changing-led-flood-light",
+      "note": "$515/piece. GSP outdoor RGBW fixture starts at $190. Include diffusers, sealed mounts, low-voltage feeds, cabling and addressing at $325 more per point on average."
+    },
+    {
+      "item": "hall round the ride (2764.4 m2)",
+      "cost": 4367752,
+      "source": "https://www.cushmanwakefield.com/en/united-states/insights/industrial-construction-cost-guide",
+      "note": "$1,580/m2. Cushman & Wakefield 2026 small industrial buildings average $144/ft² or $1,550/m². Round up for a 12 m dark shell with services, egress and blackout."
+    },
+    {
+      "item": "Control and safety hardware (1 set)",
+      "cost": 288750,
+      "source": "https://www.automationdirect.com/library/article/roller-coaster-overhaul",
+      "note": "AutomationDirect documents coaster PLC modules, sensors and relays. For 10 vehicles, 2 speed setpoints and 259.4 m of track allow $288,750 fitted, about 55% hardware and 45% panels, enclosures, conduit and field wiring."
+    },
+    {
+      "item": "Safety logic, operator interface and integration",
+      "cost": 236250,
+      "source": "https://knappengineering.com/wp-content/uploads/2024/12/SERVICE-RATES-2025.pdf#page=1",
+      "note": "Estimate 1750 h at Knapp’s $135/h PLC rate for 10 vehicles, 2 speed setpoints and 259.4 m of track. Includes logic, fault simulation and diagnostics plus show cues. Final acceptance tests are separate."
+    },
+    {
+      "item": "Creative design and engineering",
+      "cost": 805630,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "8% of $10,070,375 direct. Hotfun groups design and installation at 10–15%. Allow for concept, dynamics, structural and electrical engineering, detailing and project management."
+    },
+    {
+      "item": "Special freight and delivery",
+      "cost": 302111,
+      "source": "https://www.hangtian-rides.com/news/how-much-does-a-giant-ferris-wheel-cost.html",
+      "note": "3% of $10,070,375 direct. Hangtian separates export logistics from equipment. Domestic bulk rates assume local supply of heavy civil materials and shared deliveries for proprietary equipment."
+    },
+    {
+      "item": "Mechanical installation and integration",
+      "cost": 604223,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "6% of $10,070,375 direct. Remaining design and installation share covers specialist rigging, drive alignment, field interfaces, crew and tie-ins. Steel erection is already in the steel rates."
+    },
+    {
+      "item": "Permits, inspections, testing and training",
+      "cost": 503519,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "5% of $10,070,375 direct. Lower end of the 5–10% certification and commissioning allowance. Includes independent review, loaded cycle testing, operator drills and acceptance."
+    },
+    {
+      "item": "Construction reserve",
+      "cost": 1228586,
+      "source": "https://kykp.gov/knowledge-portal/articles/project-cost-estimation-and-management/",
+      "note": "10% of direct plus project allowances. Use the lower end of the KYTC design-stage 10–15% contingency band given a measured takeoff."
+    }
+  ]
+}

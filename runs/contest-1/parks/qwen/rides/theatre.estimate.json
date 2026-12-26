@@ -1,0 +1,82 @@
+{
+ "lines": [
+  {
+   "item": "drive units, 1 pcs",
+   "cost": 180000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "1 pcs at $180,000/pcs: motor/gearbox drive unit with VFD, installed"
+  },
+  {
+   "item": "seats with restraints, 80 seats",
+   "cost": 280000,
+   "source": "https://www.reddit.com/r/rollercoasters/comments/134x2po/other_cost_of_roller_coaster_trains/",
+   "note": "80 seats at $3,500/seats: seat with restraint harness and locking mechanism; 24 seats ~ $84k completes the ~$1M/train benchmark"
+  },
+  {
+   "item": "loading platform, 156 m2",
+   "cost": 281000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "156 m2 at $1,800/m2: loading platform, raised steel deck with railings and queue gates"
+  },
+  {
+   "item": "steel structure, fabricated and erected, 33.2 t",
+   "cost": 159000,
+   "source": "https://www.steelfloai.com/blog/steel-fabrication-costs-2026",
+   "note": "33.2 t at $4,800/t: fabricated and erected structural steel, 2026 contractor range $4,000-6,500/t installed; RSMeans national average $2,653/t (gordian.com) is bare commodity, erection and crane work on top"
+  },
+  {
+   "item": "fibreglass shells and finish, 1612.6 m2",
+   "cost": 564000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "1612.6 m2 at $350/m2: themed GRP shells and finish, moulded and installed, $250-450/m2"
+  },
+  {
+   "item": "light fittings, 31 pcs",
+   "cost": 62000,
+   "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+   "note": "31 pcs at $2,000/pcs: show lighting fixture, aimed and programmed, installed"
+  },
+  {
+   "item": "foundation, 81.7 m3",
+   "cost": 53000,
+   "source": "https://ez-estimates.com/blog/concrete-pricing-guide",
+   "note": "81.7 m3 at $650/m3: formed and poured spread footings $400-700/CY = $523-916/m3 incl. rebar and excavation (ez-estimates 2026); mid-range"
+  },
+  {
+   "item": "control and safety system, 1 set",
+   "cost": 700000,
+   "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+   "note": "1 set at $700,000/set: show control, audio and dome projection sync"
+  },
+  {
+   "item": "design and engineering",
+   "cost": 182000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "8% of hardware ($2.28M): design, structural and ride engineering ~8% of hardware (industry breakdown of a $30M project: $7.5-13.5M ride, $3-6M install, design and site balance)"
+  },
+  {
+   "item": "delivery and assembly",
+   "cost": 114000,
+   "source": "https://gtamusement.com/how-much-does-a-roller-coaster-cost/",
+   "note": "5% of hardware ($2.28M): shipping from the fabricator and site assembly cranes/crews beyond erected unit rates, ~5%"
+  },
+  {
+   "item": "testing and commissioning",
+   "cost": 68000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "3% of hardware ($2.28M): test runs, ballast trials, staff training and acceptance, ~3%"
+  },
+  {
+   "item": "permits and insurance",
+   "cost": 34000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "1.5% of hardware ($2.28M): building and ride permits, inspections, construction insurance, ~1.5%"
+  },
+  {
+   "item": "reserve for changes",
+   "cost": 228000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "10% of hardware ($2.28M): contingency 10%: first estimates run low; change orders and ground surprises"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "lines": [
+  {
+   "item": "steel rails and ties, fabricated and erected: 87.1 t",
+   "cost": 871000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "$10,000 per t. Published track prices are $500-1,500 a foot; this heavy tube track with ties, bolts, paint and erection comes to about $1003 a metre."
+  },
+  {
+   "item": "timber trestle, treated and erected: 1124.5 m3",
+   "cost": 2586000,
+   "source": "https://hammerio.com/material/southern-yellow-pine/",
+   "note": "$2,300 per m3. Treated southern yellow pine, installed, comes to about $1,900-2,750 a m3; bolted bents with crane work."
+  },
+  {
+   "item": "concrete footings: 991.6 m3",
+   "cost": 694000,
+   "source": "https://designtransitionstudio.com/reinforced-concrete-cost-per-cubic-yard-estimates-drivers/",
+   "note": "$700 per m3. Reinforced concrete is $330-675 a cubic yard ($430-880 a m3) in place, with excavation, rebar cages and anchor bolts."
+  },
+  {
+   "item": "train cars: 18 cars",
+   "cost": 2340000,
+   "source": "https://themeparkreview.com/forum/topic/25162-gravity-group-announces-quottimberlinerquot-trains/",
+   "note": "$130,000 per cars. Train prices are rarely published: a forum report gives about $400,000 for a wooden coaster train in 2008; modern trains with chassis, wheels and spares are taken higher. My assumption."
+  },
+  {
+   "item": "seats with restraints: 72 seats",
+   "cost": 360000,
+   "source": "https://en.wikipedia.org/wiki/The_Odyssey_(roller_coaster)",
+   "note": "$5,000 per seats. Seat, padding and restraint with its locks and monitoring; a restraint change on one coaster alone cost GBP 60,000. My assumption per seat."
+  },
+  {
+   "item": "lift with chain or cable: 84 m",
+   "cost": 840000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "$10,000 per m. Chain or cable, motor, gearbox, anti-rollback and walkway; part of the 15-25 % that mechanical equipment takes of a coaster. My assumption per metre."
+  },
+  {
+   "item": "brakes: 36 m",
+   "cost": 288000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "$8,000 per m. Magnetic trims and pneumatic block brakes with compressors and sensors. My assumption per metre."
+  },
+  {
+   "item": "station platform and roof: 231.1 m2",
+   "cost": 693000,
+   "source": "https://commercialbuildersandcontractors.com/steel-building-prices/",
+   "note": "$3,000 per m2. About $280 a square foot: raised platform, roof, gates, lift for wheelchairs, queue rails; plain finished steel buildings cost $75-150."
+  },
+  {
+   "item": "timber structure: 76.1 m3",
+   "cost": 205000,
+   "source": "https://hammerio.com/material/southern-yellow-pine/",
+   "note": "$2,700 per m3. Treated southern yellow pine, installed, comes to about $1,900-2,750 a m3; bolted bents with crane work."
+  },
+  {
+   "item": "fibreglass shells and finish: 417.9 m2",
+   "cost": 217000,
+   "source": "https://prtwd.com/services/fiberglass-statues/",
+   "note": "$520 per m2. A 4 m custom fibreglass figure costs $40,000 and up, a 20 ft one more: $500-1,000 a m2 of skin with frame, paint and mounting. Large simple shapes, many of them repeats."
+  },
+  {
+   "item": "control and safety system: 1 set",
+   "cost": 750000,
+   "source": "http://www.amrides.com/pages/pricing.html",
+   "note": "$750,000 per set. A contractor quotes $80-147 thousand for replacing simple ride controls; a new certified system with block zones, wiring, operator desks, cameras and switchgear is several times that."
+  },
+  {
+   "item": "design, engineering and structural approval",
+   "cost": 738000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "7.5 % of the hardware ($9.8M). Published breakdowns give 5-10 % for design and engineering."
+  },
+  {
+   "item": "delivery and customs",
+   "cost": 345000,
+   "source": "https://www.sinorides.com/blog/how-much-does-a-flying-chair-ride-cost/",
+   "note": "3.5 % of the hardware ($9.8M). Some 3-4 % of the hardware: heavy loads by ship and lorry."
+  },
+  {
+   "item": "assembly: cranes, crew and site management beyond the erection already priced above",
+   "cost": 492000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "5 % of the hardware ($9.8M). Installation is 15-25 % of a coaster; most of it is already in the erected prices of steel, track and concrete."
+  },
+  {
+   "item": "testing, commissioning, spare parts and operator training",
+   "cost": 246000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "2.5 % of the hardware ($9.8M). Several weeks of test runs with the maker on site."
+  },
+  {
+   "item": "permits, inspections and insurance during the works",
+   "cost": 148000,
+   "source": "https://calcsummit.com/cost/warehouse-construction-cost-calculator/",
+   "note": "1.5 % of the hardware ($9.8M). Building permits and independent ride inspection, 1-2 %."
+  },
+  {
+   "item": "reserve for surprises",
+   "cost": 827000,
+   "source": "https://en.wikipedia.org/wiki/Mystic_Timbers",
+   "note": "7 % of everything above. Check against real rides: Mystic Timbers: $15M (2017), 995 m long, 33 m high; Prowler $8M (2009)."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "item": "Kiddie coaster rail and ties, fabricated and erected, 38.8 t",
+   "cost": 310400,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "38.8 t at $8,000/t. Just above Richards’ $6,500/t installed top: the rail is still bent, but the ride is 3.6 m tall and 6 m/s, so it does not get the hyper-coaster rate."
+  },
+  {
+   "item": "Steel columns, fabricated and erected, 1.5 t",
+   "cost": 9750,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "1.5 t at $6,500/t, Richards’ top installed rate. Almost all of this ride sits near the ground."
+  },
+  {
+   "item": "Concrete footings, 58.6 m3",
+   "cost": 44536,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "58.6 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Two trains, 12 small cars",
+   "cost": 264000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "12 cars at $22,000. Kiddie cars. The $1 million floor in the train guides is for a park coaster fleet, not this."
+  },
+  {
+   "item": "Seats and restraints, 48",
+   "cost": 33600,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "48 seats at $700, simple lap bars for a 91 cm ride."
+  },
+  {
+   "item": "Chain lift, 19 m",
+   "cost": 57000,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "19 m at $3,000/m, a short slow lift."
+  },
+  {
+   "item": "Brakes, 19 m",
+   "cost": 76000,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "19 m at $4,000/m."
+  },
+  {
+   "item": "Station platform and roof, 241.7 m2",
+   "cost": 290040,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "241.7 m2 at $1,200/m2, about $111/sf, inside the 2026 warehouse band of $90–$155/sf. A kiddie station does not need a $250/sf commercial fit-out."
+  },
+  {
+   "item": "Fibreglass shells, 15.2 m2",
+   "cost": 12920,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "15.2 m2 at $850/m2, a few moth shells, not a themed mountain."
+  },
+  {
+   "item": "Light fittings, 3",
+   "cost": 2700,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "3 lanterns at $900."
+  },
+  {
+   "item": "Control and safety system, one set",
+   "cost": 150000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "A small two-train controller."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 100076,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 37528,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 3% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 100076,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "lines": [
+    {
+      "item": "Drive, transmission and stopping equipment (1 pcs)",
+      "cost": 1120000,
+      "source": "https://www.coaster101.com/2010/08/24/cedar-point-and-kings-island-announce-windseeker/",
+      "note": "$1,120,000/piece. Budget allocation from comparable project. WindSeeker was budgeted at about $5M in 2010. For a taller, slower passenger ring, allow roughly one fifth of that historic total for the twin lift, slew, guides and emergency lowering."
+    },
+    {
+      "item": "seats with restraints (160 seats)",
+      "cost": 464000,
+      "source": "https://www.coaster101.com/2010/08/24/cedar-point-and-kings-island-announce-windseeker/",
+      "note": "$2,900/seat. My allowance inside the ride class for 160 passenger positions, including mounts, barriers and shared rails or lap bars as appropriate."
+    },
+    {
+      "item": "loading platform (252 m2)",
+      "cost": 207900,
+      "source": "https://stapletonwelding.com/steel-mezzanine-cost/",
+      "note": "$825/m2. Installed mezzanines span $40–150/ft². Use ~$77/ft² for boarding deck, access, interlocked gates and guards."
+    },
+    {
+      "item": "steel structure, fabricated and erected (220 t)",
+      "cost": 1507000,
+      "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost/",
+      "note": "$6,850/t. Richards puts fabricated and erected frames at $3,500–6,500 per US ton. Convert at 1.102 short tons/t and allow upper-range cost for cyclic loads, coating, cranes and field connections."
+    },
+    {
+      "item": "fibreglass shells and finish (1628.6 m2)",
+      "cost": 517895,
+      "source": "https://cloudtops.com/product/fiberglass-roofing-siding-panel-4-2-profile-12oz-fire-rated-gray/",
+      "note": "$318/m2. $7.47/ft² or $80/m² for stock profiled FRP. Use about four times that on measured skin for moulds, heavier laminate, gel coat, paint and fitting. Reuse tooling for repeated motifs."
+    },
+    {
+      "item": "glazing (152.5 m2)",
+      "cost": 86925,
+      "source": "https://noblecustomglass.com/everything-about-commercial-glass/",
+      "note": "$570/m2. Noble puts installed storefront work at $50–150/ft². Price about $106/ft² of opening for impact-resistant glazing, divided over two measured faces."
+    },
+    {
+      "item": "light fittings (63 pcs)",
+      "cost": 32445,
+      "source": "https://www.gsp-led.com/store/p/rgbw-color-changing-led-flood-light",
+      "note": "$515/piece. GSP outdoor RGBW fixture starts at $190. Include diffusers, sealed mounts, low-voltage feeds, cabling and addressing at $325 more per point on average."
+    },
+    {
+      "item": "foundation (405.7 m3)",
+      "cost": 342817,
+      "source": "https://www.knrconstructions.com/services/foundation-estimating-services/",
+      "note": "$845/m3. KNR example rates imply $242/m³ placed plus ~$280 for 110 kg of tied bar and $205 for 2 m² forms. Balance for excavation, templates and anchors."
+    },
+    {
+      "item": "Control and safety hardware (1 set)",
+      "cost": 208550,
+      "source": "https://www.automationdirect.com/library/article/roller-coaster-overhaul",
+      "note": "AutomationDirect documents coaster PLC modules, sensors and relays. For 1 animated assemblies and 160 loading positions allow $208,550 fitted, about 55% hardware and 45% panels, enclosures, conduit and field wiring."
+    },
+    {
+      "item": "Safety logic, operator interface and integration",
+      "cost": 171450,
+      "source": "https://knappengineering.com/wp-content/uploads/2024/12/SERVICE-RATES-2025.pdf#page=1",
+      "note": "Estimate 1270 h at Knapp’s $135/h PLC rate for 1 animated assemblies and 160 loading positions. Includes logic, fault simulation and diagnostics. Final acceptance tests are separate."
+    },
+    {
+      "item": "Creative design and engineering",
+      "cost": 372719,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "8% of $4,658,982 direct. Hotfun groups design and installation at 10–15%. Allow for concept, dynamics, structural and electrical engineering, detailing and project management."
+    },
+    {
+      "item": "Special freight and delivery",
+      "cost": 139769,
+      "source": "https://www.hangtian-rides.com/news/how-much-does-a-giant-ferris-wheel-cost.html",
+      "note": "3% of $4,658,982 direct. Hangtian separates export logistics from equipment. Domestic bulk rates assume local supply of heavy civil materials and shared deliveries for proprietary equipment."
+    },
+    {
+      "item": "Mechanical installation and integration",
+      "cost": 279539,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "6% of $4,658,982 direct. Remaining design and installation share covers specialist rigging, drive alignment, field interfaces, crew and tie-ins. Steel erection is already in the steel rates."
+    },
+    {
+      "item": "Permits, inspections, testing and training",
+      "cost": 232949,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "5% of $4,658,982 direct. Lower end of the 5–10% certification and commissioning allowance. Includes independent review, loaded cycle testing, operator drills and acceptance."
+    },
+    {
+      "item": "Construction reserve",
+      "cost": 568396,
+      "source": "https://kykp.gov/knowledge-portal/articles/project-cost-estimation-and-management/",
+      "note": "10% of direct plus project allowances. Use the lower end of the KYTC design-stage 10–15% contingency band given a measured takeoff."
+    }
+  ]
+}

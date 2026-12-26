@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "item": "guide rail with drives, 414.2 m",
+   "cost": 3935000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "414.2 m at $9,500/m: elevated monorail guideway beam with power rail and drives, per metre"
+  },
+  {
+   "item": "steel columns, fabricated and erected, 10.1 t",
+   "cost": 48000,
+   "source": "https://www.steelfloai.com/blog/steel-fabrication-costs-2026",
+   "note": "10.1 t at $4,800/t: fabricated and erected structural steel, 2026 contractor range $4,000-6,500/t installed; RSMeans national average $2,653/t (gordian.com) is bare commodity, erection and crane work on top"
+  },
+  {
+   "item": "concrete footings, 183.9 m3",
+   "cost": 120000,
+   "source": "https://ez-estimates.com/blog/concrete-pricing-guide",
+   "note": "183.9 m3 at $650/m3: formed and poured spread footings $400-700/CY = $523-916/m3 incl. rebar and excavation (ez-estimates 2026); mid-range"
+  },
+  {
+   "item": "train cars, 24 cars",
+   "cost": 1920000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "24 cars at $80,000/cars: monorail car on rubber-tyred bogies with drive pickup"
+  },
+  {
+   "item": "seats with restraints, 96 seats",
+   "cost": 336000,
+   "source": "https://www.reddit.com/r/rollercoasters/comments/134x2po/other_cost_of_roller_coaster_trains/",
+   "note": "96 seats at $3,500/seats: seat with restraint harness and locking mechanism; 24 seats ~ $84k completes the ~$1M/train benchmark"
+  },
+  {
+   "item": "lift with chain or cable, 78 m",
+   "cost": 1092000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "78 m at $14,000/m: linear drive section standing in for the lift chain: guideway-mounted drive packages"
+  },
+  {
+   "item": "station platform and roof, 286.1 m2",
+   "cost": 715000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "286.1 m2 at $2,500/m2: station platform, roof and gates, commercial construction ~$2,300-2,700/m2"
+  },
+  {
+   "item": "light fittings, 6 pcs",
+   "cost": 12000,
+   "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+   "note": "6 pcs at $2,000/pcs: show lighting fixture, aimed and programmed, installed"
+  },
+  {
+   "item": "control and safety system, 1 set",
+   "cost": 1200000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "1 set at $1,200,000/set: PLC block-control and safety system, sensors, e-stops, commissioning; ride electrical/control package on a $20-30M coaster"
+  },
+  {
+   "item": "design and engineering",
+   "cost": 750000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "8% of hardware ($9.38M): design, structural and ride engineering ~8% of hardware (industry breakdown of a $30M project: $7.5-13.5M ride, $3-6M install, design and site balance)"
+  },
+  {
+   "item": "delivery and assembly",
+   "cost": 469000,
+   "source": "https://gtamusement.com/how-much-does-a-roller-coaster-cost/",
+   "note": "5% of hardware ($9.38M): shipping from the fabricator and site assembly cranes/crews beyond erected unit rates, ~5%"
+  },
+  {
+   "item": "testing and commissioning",
+   "cost": 281000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "3% of hardware ($9.38M): test runs, ballast trials, staff training and acceptance, ~3%"
+  },
+  {
+   "item": "permits and insurance",
+   "cost": 141000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "1.5% of hardware ($9.38M): building and ride permits, inspections, construction insurance, ~1.5%"
+  },
+  {
+   "item": "reserve for changes",
+   "cost": 938000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "10% of hardware ($9.38M): contingency 10%: first estimates run low; change orders and ground surprises"
+  }
+ ]
+}

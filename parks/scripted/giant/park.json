@@ -1,0 +1,2674 @@
+{
+ "name": "Titan Bay",
+ "slogan": "Home of the big one.",
+ "colors": [
+  "#3b5bdb",
+  "#ffd43b",
+  "#dfe7f5"
+ ],
+ "paths": {
+  "nodes": {
+   "gate": [
+    250,
+    352
+   ],
+   "plaza": [
+    250,
+    322
+   ],
+   "w1": [
+    190,
+    318
+   ],
+   "w2": [
+    120,
+    312
+   ],
+   "w3": [
+    40,
+    307
+   ],
+   "e1": [
+    330,
+    318
+   ],
+   "e2": [
+    410,
+    318
+   ],
+   "n1": [
+    250,
+    280
+   ],
+   "n2": [
+    250,
+    240
+   ],
+   "ts": [
+    420,
+    222
+   ],
+   "ne": [
+    425,
+    270
+   ]
+  },
+  "edges": [
+   [
+    "gate",
+    "plaza",
+    12
+   ],
+   [
+    "plaza",
+    "w1",
+    9
+   ],
+   [
+    "w1",
+    "w2",
+    8
+   ],
+   [
+    "w2",
+    "w3",
+    7
+   ],
+   [
+    "plaza",
+    "e1",
+    9
+   ],
+   [
+    "e1",
+    "e2",
+    8
+   ],
+   [
+    "plaza",
+    "n1",
+    9
+   ],
+   [
+    "n1",
+    "n2",
+    7
+   ],
+   [
+    "e2",
+    "ne",
+    6
+   ],
+   [
+    "ne",
+    "ts",
+    6
+   ],
+   [
+    "n1",
+    "ne",
+    6
+   ]
+  ]
+ },
+ "rides": [
+  {
+   "id": "titan",
+   "code": "rides/titan.js",
+   "at": [
+    213,
+    207
+   ],
+   "turn": 0,
+   "entrance": "ts"
+  },
+  {
+   "id": "ghost",
+   "code": "rides/ghost.js",
+   "at": [
+    60,
+    298
+   ],
+   "turn": 0,
+   "entrance": "w3"
+  },
+  {
+   "id": "swings",
+   "code": "rides/swings.js",
+   "at": [
+    350,
+    340
+   ],
+   "turn": 0,
+   "entrance": "e1"
+  },
+  {
+   "id": "pendulum",
+   "code": "rides/pendulum.js",
+   "at": [
+    280,
+    302
+   ],
+   "turn": 0,
+   "entrance": "plaza"
+  },
+  {
+   "id": "carousel",
+   "code": "rides/carousel.js",
+   "at": [
+    222,
+    340
+   ],
+   "turn": 0,
+   "entrance": "plaza"
+  },
+  {
+   "id": "ladybird",
+   "code": "rides/ladybird.js",
+   "at": [
+    100,
+    325
+   ],
+   "turn": 180,
+   "entrance": "w2"
+  },
+  {
+   "id": "drop",
+   "code": "rides/drop.js",
+   "at": [
+    440,
+    300
+   ],
+   "turn": 0,
+   "entrance": "e2"
+  }
+ ],
+ "stands": [
+  {
+   "id": "toilets1",
+   "type": "toilets",
+   "node": "plaza",
+   "at": [
+    241,
+    313
+   ],
+   "windows": 3,
+   "price": 0.5
+  },
+  {
+   "id": "burgers2",
+   "type": "burgers",
+   "node": "n1",
+   "at": [
+    240,
+    286
+   ],
+   "windows": 3,
+   "price": 13
+  },
+  {
+   "id": "drinks3",
+   "type": "drinks",
+   "node": "n1",
+   "at": [
+    260,
+    271
+   ],
+   "windows": 2,
+   "price": 5
+  },
+  {
+   "id": "icecream4",
+   "type": "icecream",
+   "node": "w1",
+   "at": [
+    190,
+    309
+   ],
+   "windows": 2,
+   "price": 6.5
+  },
+  {
+   "id": "pizza5",
+   "type": "pizza",
+   "node": "e2",
+   "at": [
+    420,
+    326
+   ],
+   "windows": 3,
+   "price": 12
+  },
+  {
+   "id": "drinks6",
+   "type": "drinks",
+   "node": "e1",
+   "at": [
+    330,
+    309
+   ],
+   "windows": 2,
+   "price": 5
+  },
+  {
+   "id": "toilets7",
+   "type": "toilets",
+   "node": "e2",
+   "at": [
+    400,
+    327
+   ],
+   "windows": 3,
+   "price": 0.5
+  },
+  {
+   "id": "snacks8",
+   "type": "snacks",
+   "node": "w2",
+   "at": [
+    128,
+    303
+   ],
+   "windows": 2,
+   "price": 7.5
+  },
+  {
+   "id": "gifts9",
+   "type": "gifts",
+   "node": "gate",
+   "at": [
+    237,
+    349
+   ],
+   "windows": 3,
+   "price": 22
+  },
+  {
+   "id": "photos10",
+   "type": "photos",
+   "node": "ts",
+   "at": [
+    430,
+    225
+   ],
+   "windows": 2,
+   "price": 16
+  },
+  {
+   "id": "drinks11",
+   "type": "drinks",
+   "node": "ne",
+   "at": [
+    435,
+    272
+   ],
+   "windows": 2,
+   "price": 5
+  },
+  {
+   "id": "burgers12",
+   "type": "burgers",
+   "node": "ne",
+   "at": [
+    435,
+    262
+   ],
+   "windows": 2,
+   "price": 13
+  },
+  {
+   "id": "toilets13",
+   "type": "toilets",
+   "node": "w3",
+   "at": [
+    31,
+    299
+   ],
+   "windows": 2,
+   "price": 0.5
+  }
+ ],
+ "scenery": [
+  {
+   "type": "flowers",
+   "at": [
+    55,
+    147
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    223,
+    302
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    458,
+    73
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    136,
+    118
+   ],
+   "size": 0.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    469,
+    287
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    222,
+    281
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    60,
+    40
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    359,
+    169
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    253,
+    93
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    474,
+    50
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    334,
+    194
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    288,
+    277
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    313,
+    306
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    68,
+    60
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    343,
+    129
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    101,
+    186
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    376,
+    142
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    316,
+    81
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    247,
+    111
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    187,
+    336
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    453,
+    136
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    414,
+    207
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    27,
+    153
+   ],
+   "size": 0.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    451,
+    112
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    358,
+    71
+   ],
+   "size": 1.7,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    33,
+    175
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    123,
+    192
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    270,
+    196
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    94,
+    263
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    35,
+    182
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    142,
+    156
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    457,
+    18
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    477,
+    224
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    132,
+    242
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    279,
+    178
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    180,
+    221
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    19,
+    287
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    104,
+    323
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    268,
+    248
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    420,
+    148
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    371,
+    309
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    472,
+    166
+   ],
+   "size": 0.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    300,
+    181
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    321,
+    275
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    135,
+    268
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    290,
+    22
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    225,
+    223
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    485,
+    282
+   ],
+   "size": 1.7,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    335,
+    176
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    174,
+    9
+   ],
+   "size": 0.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    315,
+    167
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    165,
+    17
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    168,
+    262
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    299,
+    239
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    189,
+    122
+   ],
+   "size": 1.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    77,
+    228
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    51,
+    32
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    200,
+    259
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    114,
+    328
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    221,
+    168
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    105,
+    199
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    242,
+    138
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    363,
+    331
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    37,
+    288
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    128,
+    270
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    132,
+    255
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    162,
+    166
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    35,
+    108
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    435,
+    162
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    250,
+    10
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    280,
+    16
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    163,
+    64
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    250,
+    232
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    114,
+    205
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    52,
+    346
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    411,
+    290
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    209,
+    188
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    352,
+    22
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    367,
+    267
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    340,
+    61
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    151,
+    166
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    8,
+    174
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    343,
+    298
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    59,
+    35
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    380,
+    55
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    166,
+    47
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    427,
+    145
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    261,
+    208
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    56,
+    176
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    271,
+    82
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    33,
+    227
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    431,
+    108
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    96,
+    32
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    101,
+    93
+   ],
+   "size": 1.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    372,
+    80
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    184,
+    206
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    278,
+    211
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    399,
+    237
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    406,
+    223
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    414,
+    66
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    219,
+    216
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    365,
+    120
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    388,
+    192
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    242,
+    169
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    282,
+    40
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    95,
+    84
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    446,
+    116
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    325,
+    298
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    179,
+    134
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    469,
+    270
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    282,
+    40
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    155,
+    232
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    73,
+    311
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    89,
+    198
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    473,
+    172
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    414,
+    340
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    290,
+    293
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    399,
+    214
+   ],
+   "size": 1.7,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    426,
+    21
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    117,
+    49
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    385,
+    114
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    390,
+    326
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    116,
+    89
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    26,
+    288
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    174,
+    186
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    253,
+    15
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    223,
+    194
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    407,
+    85
+   ],
+   "size": 0.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    167,
+    300
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    146,
+    309
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    464,
+    176
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    201,
+    116
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    300,
+    310
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    167,
+    177
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    99,
+    116
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    270,
+    36
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    318,
+    147
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    430,
+    17
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    459,
+    58
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    205,
+    254
+   ],
+   "size": 0.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    90,
+    338
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    63,
+    126
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    88,
+    156
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    91,
+    317
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    144,
+    12
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    288,
+    306
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    322,
+    279
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    379,
+    321
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    304,
+    251
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    29,
+    201
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    301,
+    170
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    345,
+    278
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    80,
+    268
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    185,
+    16
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    112,
+    326
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    442,
+    135
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    215,
+    63
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    187,
+    332
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    66,
+    293
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    374,
+    221
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    371,
+    56
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    213,
+    73
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    114,
+    95
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    379,
+    289
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    215,
+    170
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    79,
+    228
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    316,
+    281
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    14,
+    285
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    39,
+    205
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    285,
+    101
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    295,
+    53
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    71,
+    319
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    472,
+    94
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    193,
+    110
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    353,
+    347
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    258,
+    246
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    332,
+    124
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    104,
+    58
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    139,
+    110
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    285,
+    150
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    154,
+    91
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    295,
+    37
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    139,
+    174
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    462,
+    16
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    97,
+    283
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    363,
+    115
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    163,
+    127
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    337,
+    33
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    491,
+    12
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    476,
+    35
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    248,
+    12
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    204,
+    86
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    33,
+    208
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    85,
+    164
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    423,
+    169
+   ],
+   "size": 1.6,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    126,
+    216
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    474,
+    199
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    16,
+    293
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    170,
+    126
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    177,
+    124
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    260,
+    104
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    327,
+    125
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    175,
+    145
+   ],
+   "size": 0.8,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    364,
+    226
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    202,
+    134
+   ],
+   "size": 1.2,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    173,
+    250
+   ],
+   "size": 0.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    408,
+    300
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    407,
+    205
+   ],
+   "size": 1.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    10,
+    263
+   ],
+   "size": 1.2,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    419,
+    50
+   ],
+   "size": 1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    168,
+    173
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    52,
+    309
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    476,
+    27
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    370,
+    77
+   ],
+   "size": 1.7,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    215,
+    328
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    83,
+    260
+   ],
+   "size": 0.9,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    307,
+    335
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    12,
+    171
+   ],
+   "size": 1.1,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    36,
+    176
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    255,
+    277
+   ],
+   "size": 1.4,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    49,
+    292
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    422,
+    40
+   ],
+   "size": 1.5,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    265,
+    133
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    273,
+    18
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    235,
+    250
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    119,
+    163
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    389,
+    279
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    329,
+    67
+   ],
+   "size": 1.5,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    317,
+    33
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    148,
+    100
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    442,
+    175
+   ],
+   "size": 0.8,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    286,
+    20
+   ],
+   "size": 1.6,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    412,
+    286
+   ],
+   "size": 1.1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    276,
+    281
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    447,
+    227
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    152,
+    105
+   ],
+   "size": 1,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    428,
+    232
+   ],
+   "size": 1.4,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    58,
+    79
+   ],
+   "size": 1.3,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    429,
+    333
+   ],
+   "size": 1.5,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    48,
+    211
+   ],
+   "size": 1.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "bush",
+   "at": [
+    324,
+    80
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    238,
+    344
+   ],
+   "size": 0.7,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    210,
+    116
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    87,
+    212
+   ],
+   "size": 1.7,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    134,
+    184
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    262,
+    141
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    216
+   ],
+   "size": 1.2,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    9,
+    11
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    410,
+    286
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    202,
+    196
+   ],
+   "size": 1.7,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "pine",
+   "at": [
+    280,
+    269
+   ],
+   "size": 1.3,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    292,
+    246
+   ],
+   "size": 1.6,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    273,
+    135
+   ],
+   "size": 1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    225,
+    340
+   ],
+   "size": 1.3,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    226,
+    99
+   ],
+   "size": 1.4,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    474,
+    203
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    202,
+    125
+   ],
+   "size": 1.1,
+   "color": "#6bb05a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    298,
+    194
+   ],
+   "size": 0.9,
+   "color": "#3f7f4c"
+  },
+  {
+   "type": "oak",
+   "at": [
+    364,
+    289
+   ],
+   "size": 0.9,
+   "color": "#4c9a4a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    61,
+    332
+   ],
+   "size": 0.8,
+   "color": "#4c9a4a"
+  }
+ ],
+ "opening": {}
+}

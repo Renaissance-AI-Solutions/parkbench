@@ -1,0 +1,6 @@
+export default function (kit) {
+  const run = 90, L = 13, H = 17, w = .95, swing = t => 1.5 * Math.sin(w * (t - run / 2)) * kit.swell(t, run, 30), parts = [{ id: 'axle', shape: 'cylinder', size: [.9, .9, 4], at: [0, H, 0], rot: [kit.PI / 2, 0, 0], material: 'steel', color: '#f8f9fa' }, { id: 'arm', shape: 'beam', size: [0, -L, 0, .5], at: [0, H, 0], material: 'steel', color: '#7950f2' }, { id: 'disc', on: 'arm', shape: 'cylinder', size: [4, 3.4, 1], at: [0, -L, 0], material: 'fiberglass', color: '#ff6b6b' }], seats = [];
+  for (const z of [-3.6, 3.6]) for (const x of [-9, 9]) parts.push({ id: `leg${x}${z}`, shape: 'beam', size: [-x, H, -z * .4, .5], at: [x, 0, z], material: 'steel', color: '#f8f9fa' });
+  for (let i = 0; i < 6; i++) { const a = i / 6 * 2 * kit.PI; parts.push({ id: 'row' + i, on: 'disc', shape: 'box', size: [3, 1.6, .8], at: [Math.sin(a) * 3.4, .6, Math.cos(a) * 3.4], rot: [0, a, 0], material: 'fiberglass', color: '#ffd43b' }); seats.push({ part: 'row' + i, at: [0, .2, .3], n: 5 }) }
+  return { kind: 'machine', type: 'flat', name: 'Big Pendulum', blurb: 'A swinging disc.', cycle: { run, load: 45 }, parts, motion: { arm: t => ({ rz: swing(t) }), disc: t => ({ ry: kit.turning(t, run, .7, 12) }) }, seats };
+}

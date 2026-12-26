@@ -1,0 +1,24 @@
+{
+ "practice": false,
+ "run": "contest-1",
+ "seed": 20261225,
+ "seasons": 20,
+ "effort": "high",
+ "players": {
+  "opus": "claude-opus-5-6",
+  "astra": "gpt-6.3-astra",
+  "grok": "grok-4.7",
+  "qwen": "qwen4-max",
+  "neon": "gemini-4-neon-antigravity"
+ },
+ "parks": {
+  "opus": "runs/contest-1/parks/opus",
+  "astra": "runs/contest-1/parks/astra",
+  "grok": "runs/contest-1/parks/grok",
+  "qwen": "runs/contest-1/parks/qwen",
+  "neon": "runs/contest-1/parks/neon"
+ },
+ "seal": "7e3ec1d8a388d838856343348ea84ac3c0da2502d31a162dbff50c9435edd7d3",
+ "started": "2026-12-25 00:26:30",
+ "code": "4c3d053c4091ad53"
+}

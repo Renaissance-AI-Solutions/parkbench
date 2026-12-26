@@ -1,0 +1,112 @@
+{
+  "lines": [
+    {
+      "item": "guide rail with drives (207 m)",
+      "cost": 787000,
+      "source": "https://www.sallydarkrides.com/",
+      "note": "207 m electrified indoor dark-ride guide track & busbar at $3,800/m"
+    },
+    {
+      "item": "steel columns, fabricated and erected (2.1 t)",
+      "cost": 11000,
+      "source": "https://www.cyanbuild.com/",
+      "note": "2.1 t fabricated, hot-dip galvanized and crane-erected structural steel at $5,200/t (7 m height class)"
+    },
+    {
+      "item": "concrete footings (59.3 m3)",
+      "cost": 44000,
+      "source": "https://www.designandbids.com/",
+      "note": "59.3 m3 reinforced structural concrete piers/mat foundations with excavation, rebar cages and anchor bolts at $750/m3"
+    },
+    {
+      "item": "train cars (28 cars)",
+      "cost": 2296000,
+      "source": "https://www.gtamusement.com/",
+      "note": "28 custom ride vehicles/cars with bogies, urethane wheels and sculpted chassis at $82,000/car"
+    },
+    {
+      "item": "seats with restraints (168 seats)",
+      "cost": 756000,
+      "source": "https://www.gtamusement.com/",
+      "note": "168 ergonomically molded ride seats with redundant hydraulic/ratchet restraints and lock sensors at $4,500/seat"
+    },
+    {
+      "item": "lift with chain or cable (174 m)",
+      "cost": 313000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "174 m distributed booster/chain drive segments at $1,800/m"
+    },
+    {
+      "item": "brakes (15 m)",
+      "cost": 57000,
+      "source": "https://en.wikipedia.org/wiki/Maverick_(roller_coaster)",
+      "note": "15 m permanent neodymium eddy-current magnetic brake fins and pneumatic trim/block actuators at $3,800/m"
+    },
+    {
+      "item": "station platform and roof (198 m2)",
+      "cost": 475000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "198 m2 covered guest boarding deck, air-gates, operator console booth, ADA access and queue shelter at $2,400/m2"
+    },
+    {
+      "item": "fibreglass shells and finish (648 m2)",
+      "cost": 745000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "648 m2 custom molded fire-retardant FRP scenic shells, gondolas, architectural trim and multi-coat scenic paint at $1,150/m2"
+    },
+    {
+      "item": "glazing (130.3 m2)",
+      "cost": 81000,
+      "source": "https://www.fivesteeltech.com/",
+      "note": "130.3 m2 laminated safety glazing / panoramic observatory enclosure panels and aluminum mullions at $620/m2"
+    },
+    {
+      "item": "fabric covers (631 m2)",
+      "cost": 265000,
+      "source": "https://www.ly-trustlink.com/",
+      "note": "631 m2 architectural PTFE/PVC tensile shade membranes, canopies and fire-rated theatrical scenic drapes at $420/m2"
+    },
+    {
+      "item": "light fittings (14 pcs)",
+      "cost": 77000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "14 IP65-rated architectural/theatrical LED fixtures, DMX show controllers and conduit wiring at $5,500/pc"
+    },
+    {
+      "item": "hall round the ride (1569.3 m2)",
+      "cost": 3766000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "1569.3 m2 acoustic-isolated, light-locked dark ride show building with HVAC, fire suppression & catwalk grid at $2,400/m2"
+    },
+    {
+      "item": "control and safety system (1 set)",
+      "cost": 850000,
+      "source": "https://www.astm.org/",
+      "note": "SIL-3 safety PLC, dual-redundant block/motion sensors, operator HMI and ASTM F2291-compliant safety interlocks"
+    },
+    {
+      "item": "Design, structural & ride engineering",
+      "cost": 1263000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "12% of direct hardware/civil cost covering FEA structural analysis, ride dynamics, stamped blueprints and geotechnical design"
+    },
+    {
+      "item": "Heavy freight, rigging & crane erection",
+      "cost": 842000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "8% of direct cost for oversized container/flatbed shipping, heavy crawler cranes and millwright assembly"
+    },
+    {
+      "item": "Testing, NDT commissioning & ASTM F24 permits",
+      "cost": 474000,
+      "source": "https://www.astm.org/",
+      "note": "4.5% of direct cost for weighted cycle testing, third-party TÜV/ASTM F2291 sign-off, electrical inspection and operating permits"
+    },
+    {
+      "item": "Project contingency & escalation reserve",
+      "cost": 1310000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% construction contingency covering ground conditions, steel/lumber market volatility and schedule coordination"
+    }
+  ]
+}

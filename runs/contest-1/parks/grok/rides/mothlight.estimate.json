@@ -1,0 +1,82 @@
+{
+ "lines": [
+  {
+   "item": "Motion-base drive",
+   "cost": 160000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "One motion base at $160,000 for a bench that lifts and yaws once per show. A small theatre motion base, not a coaster launch."
+  },
+  {
+   "item": "Seats, 64",
+   "cost": 57600,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "64 seats at $900 on the flying bench."
+  },
+  {
+   "item": "Loading platform, 136.8 m2",
+   "cost": 164160,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "136.8 m2 at $1,200/m2, about $111/sf."
+  },
+  {
+   "item": "Steel hall and bench structure, fabricated and erected, 229.5 t",
+   "cost": 1147500,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "229.5 t at $5,000/t, inside Richards’ $3,500–$6,500/t installed band. The hall is counted as steel plate in the ride model, so the tonnes are priced as erected structure and not as a cheap tent. A real hall of this footprint (about 22 by 16 m) would be a lighter frame; the estimate follows the measured 229.5 t."
+  },
+  {
+   "item": "Timber stage, 29 m3",
+   "cost": 34800,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "29 m3 at $1,200/m3, a finished timber stage."
+  },
+  {
+   "item": "Glazing, 187.4 m2",
+   "cost": 131180,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "187.4 m2 at $700/m2, about $65/sf of show glass."
+  },
+  {
+   "item": "Fabric wings, 77.4 m2",
+   "cost": 19350,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "77.4 m2 at $250/m2, the moth wings on the bench."
+  },
+  {
+   "item": "Star lights, 10",
+   "cost": 12000,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "10 fittings at $1,200."
+  },
+  {
+   "item": "Foundation, 249.5 m3",
+   "cost": 189620,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "249.5 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Control and show system, one set",
+   "cost": 140000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "Motion profile, interlocks and the light cue. A 160-second show, not a dark-ride figure system."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 164497,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 61686,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 3% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 164497,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

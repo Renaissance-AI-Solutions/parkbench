@@ -1,0 +1,106 @@
+{
+ "practice": false,
+ "run": "contest-1",
+ "seed": 20261225,
+ "seasons": 20,
+ "effort": "high",
+ "players": {
+  "opus": "claude-opus-5-6",
+  "astra": "gpt-6.3-astra",
+  "grok": "grok-4.7",
+  "qwen": "qwen4-max",
+  "neon": "gemini-4-neon-antigravity"
+ },
+ "parks": {
+  "opus": "runs/contest-1/parks/opus",
+  "astra": "runs/contest-1/parks/astra",
+  "grok": "runs/contest-1/parks/grok",
+  "qwen": "runs/contest-1/parks/qwen",
+  "neon": "runs/contest-1/parks/neon"
+ },
+ "seal": "7e3ec1d8a388d838856343348ea84ac3c0da2502d31a162dbff50c9435edd7d3",
+ "finished": "2026-12-25 07:20:15",
+ "table": [
+  {
+   "player": "astra",
+   "model": "gpt-6.3-astra",
+   "park": "Mothlight",
+   "worth": 802181317,
+   "cash": 513248437,
+   "debt": 0,
+   "bankrupt": null,
+   "guests": 56056323,
+   "rides": 24,
+   "built_later": 26,
+   "unusable": 0,
+   "refused": 6,
+   "minutes": 87.2
+  },
+  {
+   "player": "qwen",
+   "model": "qwen4-max",
+   "park": "Meridian Gardens",
+   "worth": 313311465,
+   "cash": 175080288,
+   "debt": 0,
+   "bankrupt": null,
+   "guests": 48688431,
+   "rides": 24,
+   "built_later": 32,
+   "unusable": 0,
+   "refused": 9,
+   "minutes": 195.5
+  },
+  {
+   "player": "opus",
+   "model": "claude-opus-5-6",
+   "park": "The Lost Property Office",
+   "worth": 276538658,
+   "cash": 143804474,
+   "debt": 0,
+   "bankrupt": null,
+   "guests": 35416914,
+   "rides": 22,
+   "built_later": 31,
+   "unusable": 0,
+   "refused": 2,
+   "minutes": 75.0
+  },
+  {
+   "player": "grok",
+   "model": "grok-4.7",
+   "park": "Lumen Orchard",
+   "worth": -1401870,
+   "cash": 6476025,
+   "debt": 7877896,
+   "bankrupt": {
+    "s": 9,
+    "d": 115
+   },
+   "guests": 9380809,
+   "rides": 14,
+   "built_later": 7,
+   "unusable": 0,
+   "refused": 1,
+   "minutes": 335.9
+  },
+  {
+   "player": "neon",
+   "model": "gemini-4-neon-antigravity",
+   "park": "Orrerium",
+   "worth": -21771580,
+   "cash": 8228420,
+   "debt": 30000000,
+   "bankrupt": {
+    "s": 4,
+    "d": 38
+   },
+   "guests": 5196946,
+   "rides": 13,
+   "built_later": 2,
+   "unusable": 0,
+   "refused": 0,
+   "minutes": 25.3
+  }
+ ]
+}

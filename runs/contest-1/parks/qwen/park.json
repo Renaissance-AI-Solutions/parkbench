@@ -1,0 +1,2818 @@
+{
+ "name": "Meridian Gardens",
+ "slogan": "A world's fair of the heavens — ride the sky.",
+ "colors": [
+  "#2b2d5e",
+  "#f6c945",
+  "#4dabf7"
+ ],
+ "paths": {
+  "nodes": {
+   "gate": [
+    250,
+    352
+   ],
+   "mall": [
+    250,
+    330
+   ],
+   "plaza": [
+    250,
+    308
+   ],
+   "hub": [
+    250,
+    225
+   ],
+   "plazaE": [
+    272,
+    305
+   ],
+   "lunaGate": [
+    310,
+    300
+   ],
+   "meteorGate": [
+    365,
+    310
+   ],
+   "plazaW": [
+    228,
+    303
+   ],
+   "orreryGate": [
+    215,
+    300
+   ],
+   "east1": [
+    330,
+    215
+   ],
+   "east3": [
+    385,
+    215
+   ],
+   "east2": [
+    430,
+    215
+   ],
+   "flumeGate": [
+    305,
+    172
+   ],
+   "cw1": [
+    28,
+    160
+   ],
+   "cw2": [
+    28,
+    78
+   ],
+   "cometGate": [
+    115,
+    78
+   ],
+   "north1": [
+    250,
+    170
+   ],
+   "starGate": [
+    240,
+    124
+   ],
+   "west1": [
+    185,
+    235
+   ],
+   "nebulaGate": [
+    150,
+    250
+   ],
+   "lagoon": [
+    152,
+    190
+   ],
+   "south1": [
+    150,
+    300
+   ],
+   "ringsGate": [
+    125,
+    315
+   ],
+   "wp1": [
+    60,
+    300
+   ],
+   "wp2": [
+    35,
+    280
+   ],
+   "wheelGate": [
+    35,
+    170
+   ],
+   "wheelGate2": [
+    45,
+    168
+   ],
+   "planE": [
+    270,
+    228
+   ]
+  },
+  "edges": [
+   [
+    "gate",
+    "mall",
+    12
+   ],
+   [
+    "mall",
+    "plaza",
+    12
+   ],
+   [
+    "plaza",
+    "hub",
+    10
+   ],
+   [
+    "plaza",
+    "plazaE",
+    8
+   ],
+   [
+    "plazaE",
+    "lunaGate",
+    8
+   ],
+   [
+    "lunaGate",
+    "meteorGate",
+    6
+   ],
+   [
+    "plaza",
+    "plazaW",
+    8
+   ],
+   [
+    "plazaW",
+    "orreryGate",
+    6
+   ],
+   [
+    "south1",
+    "orreryGate",
+    6
+   ],
+   [
+    "hub",
+    "east1",
+    8
+   ],
+   [
+    "east1",
+    "flumeGate",
+    6
+   ],
+   [
+    "east1",
+    "east3",
+    6
+   ],
+   [
+    "east3",
+    "east2",
+    6
+   ],
+   [
+    "wheelGate2",
+    "cw1",
+    4
+   ],
+   [
+    "cw1",
+    "cw2",
+    4
+   ],
+   [
+    "cw2",
+    "cometGate",
+    5
+   ],
+   [
+    "hub",
+    "north1",
+    8
+   ],
+   [
+    "north1",
+    "starGate",
+    5
+   ],
+   [
+    "hub",
+    "west1",
+    8
+   ],
+   [
+    "west1",
+    "nebulaGate",
+    6
+   ],
+   [
+    "west1",
+    "lagoon",
+    5
+   ],
+   [
+    "nebulaGate",
+    "south1",
+    6
+   ],
+   [
+    "south1",
+    "ringsGate",
+    5
+   ],
+   [
+    "south1",
+    "wp1",
+    6
+   ],
+   [
+    "wp1",
+    "wp2",
+    5
+   ],
+   [
+    "wp2",
+    "wheelGate",
+    5
+   ],
+   [
+    "wheelGate",
+    "wheelGate2",
+    4
+   ],
+   [
+    "hub",
+    "planE",
+    5
+   ]
+  ]
+ },
+ "rides": [
+  {
+   "id": "comet",
+   "at": [
+    128,
+    65
+   ],
+   "turn": 0,
+   "entrance": "cometGate",
+   "code": "rides/comet.js",
+   "estimate": "rides/comet.estimate.json"
+  },
+  {
+   "id": "nebula",
+   "at": [
+    90,
+    240
+   ],
+   "turn": 0,
+   "entrance": "nebulaGate",
+   "code": "rides/nebula.js",
+   "estimate": "rides/nebula.estimate.json"
+  },
+  {
+   "id": "splash",
+   "at": [
+    300,
+    150
+   ],
+   "turn": 0,
+   "entrance": "flumeGate",
+   "code": "rides/splash.js",
+   "estimate": "rides/splash.estimate.json"
+  },
+  {
+   "id": "starline",
+   "at": [
+    150,
+    130
+   ],
+   "turn": 0,
+   "entrance": "lagoon",
+   "code": "rides/starline.js",
+   "estimate": "rides/starline.estimate.json"
+  },
+  {
+   "id": "meteor",
+   "at": [
+    368,
+    285
+   ],
+   "turn": 0,
+   "entrance": "meteorGate",
+   "code": "rides/meteor.js",
+   "estimate": "rides/meteor.estimate.json"
+  },
+  {
+   "id": "wheel",
+   "at": [
+    45,
+    130
+   ],
+   "turn": 90,
+   "entrance": "wheelGate2",
+   "code": "rides/wheel.js",
+   "estimate": "rides/wheel.estimate.json"
+  },
+  {
+   "id": "refractor",
+   "at": [
+    218,
+    158
+   ],
+   "turn": 0,
+   "entrance": "north1",
+   "code": "rides/refractor.js",
+   "estimate": "rides/refractor.estimate.json"
+  },
+  {
+   "id": "pendulum",
+   "at": [
+    455,
+    195
+   ],
+   "turn": 0,
+   "entrance": "east2",
+   "code": "rides/pendulum.js",
+   "estimate": "rides/pendulum.estimate.json"
+  },
+  {
+   "id": "orrery",
+   "at": [
+    200,
+    325
+   ],
+   "turn": 0,
+   "entrance": "orreryGate",
+   "code": "rides/orrery.js",
+   "estimate": "rides/orrery.estimate.json"
+  },
+  {
+   "id": "luna",
+   "at": [
+    300,
+    325
+   ],
+   "turn": 0,
+   "entrance": "lunaGate",
+   "code": "rides/luna.js",
+   "estimate": "rides/luna.estimate.json"
+  },
+  {
+   "id": "rings",
+   "at": [
+    100,
+    320
+   ],
+   "turn": 0,
+   "entrance": "ringsGate",
+   "code": "rides/rings.js",
+   "estimate": "rides/rings.estimate.json"
+  },
+  {
+   "id": "theatre",
+   "at": [
+    266,
+    244
+   ],
+   "turn": 0,
+   "entrance": "planE",
+   "code": "rides/theatre.js",
+   "estimate": "rides/theatre.estimate.json"
+  },
+  {
+   "id": "twist",
+   "at": [
+    385,
+    185
+   ],
+   "turn": 0,
+   "entrance": "east3",
+   "code": "rides/twist.js",
+   "estimate": "rides/twist.estimate.json"
+  },
+  {
+   "id": "rockets",
+   "at": [
+    240,
+    106
+   ],
+   "turn": 0,
+   "entrance": "starGate",
+   "code": "rides/rockets.js",
+   "estimate": "rides/rockets.estimate.json"
+  }
+ ],
+ "stands": [
+  {
+   "id": "gifts1",
+   "type": "gifts",
+   "at": [
+    261,
+    333
+   ],
+   "node": "mall",
+   "price": 24,
+   "windows": 2
+  },
+  {
+   "id": "games1",
+   "type": "games",
+   "at": [
+    239,
+    333
+   ],
+   "node": "mall",
+   "price": 10,
+   "windows": 1
+  },
+  {
+   "id": "photos1",
+   "type": "photos",
+   "at": [
+    261,
+    322
+   ],
+   "node": "mall",
+   "price": 18,
+   "windows": 1
+  },
+  {
+   "id": "snacks1",
+   "type": "snacks",
+   "at": [
+    239,
+    322
+   ],
+   "node": "mall",
+   "price": 8,
+   "windows": 2
+  },
+  {
+   "id": "icecream1",
+   "type": "icecream",
+   "at": [
+    262,
+    313
+   ],
+   "node": "plaza",
+   "price": 7,
+   "windows": 2
+  },
+  {
+   "id": "coffee1",
+   "type": "coffee",
+   "at": [
+    238,
+    313
+   ],
+   "node": "plaza",
+   "price": 6,
+   "windows": 1
+  },
+  {
+   "id": "toilets1",
+   "type": "toilets",
+   "at": [
+    272,
+    293
+   ],
+   "node": "plazaE",
+   "price": 0,
+   "windows": 3
+  },
+  {
+   "id": "firstaid1",
+   "type": "firstaid",
+   "at": [
+    228,
+    291
+   ],
+   "node": "plazaW",
+   "price": 0,
+   "windows": 1
+  },
+  {
+   "id": "burgers1",
+   "type": "burgers",
+   "at": [
+    280,
+    312
+   ],
+   "node": "plazaE",
+   "price": 14,
+   "windows": 3
+  },
+  {
+   "id": "drinks1",
+   "type": "drinks",
+   "at": [
+    222,
+    312
+   ],
+   "node": "plazaW",
+   "price": 5.5,
+   "windows": 2
+  },
+  {
+   "id": "drinks2",
+   "type": "drinks",
+   "at": [
+    334,
+    227
+   ],
+   "node": "east1",
+   "price": 5.5,
+   "windows": 2
+  },
+  {
+   "id": "pizza2",
+   "type": "pizza",
+   "at": [
+    340,
+    206
+   ],
+   "node": "east1",
+   "price": 13,
+   "windows": 2
+  },
+  {
+   "id": "icecream3",
+   "type": "icecream",
+   "at": [
+    438,
+    226
+   ],
+   "node": "east2",
+   "price": 7,
+   "windows": 2
+  },
+  {
+   "id": "drinks6",
+   "type": "drinks",
+   "at": [
+    422,
+    225
+   ],
+   "node": "east2",
+   "price": 5.5,
+   "windows": 1
+  },
+  {
+   "id": "snacks6",
+   "type": "snacks",
+   "at": [
+    47,
+    175
+   ],
+   "node": "wheelGate",
+   "price": 8,
+   "windows": 1
+  },
+  {
+   "id": "games3",
+   "type": "games",
+   "at": [
+    280,
+    236
+   ],
+   "node": "planE",
+   "price": 10,
+   "windows": 1
+  },
+  {
+   "id": "drinks7",
+   "type": "drinks",
+   "at": [
+    392,
+    224
+   ],
+   "node": "east3",
+   "price": 5.5,
+   "windows": 1
+  },
+  {
+   "id": "snacks2",
+   "type": "snacks",
+   "at": [
+    325,
+    226
+   ],
+   "node": "east1",
+   "price": 8,
+   "windows": 1
+  },
+  {
+   "id": "toilets2",
+   "type": "toilets",
+   "at": [
+    259,
+    161
+   ],
+   "node": "north1",
+   "price": 0,
+   "windows": 3
+  },
+  {
+   "id": "drinks3",
+   "type": "drinks",
+   "at": [
+    260,
+    177
+   ],
+   "node": "north1",
+   "price": 5.5,
+   "windows": 1
+  },
+  {
+   "id": "snacks3",
+   "type": "snacks",
+   "at": [
+    240,
+    177
+   ],
+   "node": "north1",
+   "price": 8,
+   "windows": 1
+  },
+  {
+   "id": "icecream2",
+   "type": "icecream",
+   "at": [
+    158,
+    260
+   ],
+   "node": "nebulaGate",
+   "price": 7,
+   "windows": 1
+  },
+  {
+   "id": "pizza1",
+   "type": "pizza",
+   "at": [
+    163,
+    255
+   ],
+   "node": "nebulaGate",
+   "price": 13,
+   "windows": 3
+  },
+  {
+   "id": "toilets3",
+   "type": "toilets",
+   "at": [
+    141,
+    291
+   ],
+   "node": "south1",
+   "price": 0,
+   "windows": 3
+  },
+  {
+   "id": "burgers2",
+   "type": "burgers",
+   "at": [
+    357,
+    320
+   ],
+   "node": "meteorGate",
+   "price": 14,
+   "windows": 2
+  },
+  {
+   "id": "drinks4",
+   "type": "drinks",
+   "at": [
+    368,
+    322
+   ],
+   "node": "meteorGate",
+   "price": 5.5,
+   "windows": 2
+  },
+  {
+   "id": "toilets4",
+   "type": "toilets",
+   "at": [
+    375,
+    319
+   ],
+   "node": "meteorGate",
+   "price": 0,
+   "windows": 2
+  },
+  {
+   "id": "games2",
+   "type": "games",
+   "at": [
+    115,
+    307
+   ],
+   "node": "ringsGate",
+   "price": 10,
+   "windows": 1
+  },
+  {
+   "id": "coffee2",
+   "type": "coffee",
+   "at": [
+    60,
+    288
+   ],
+   "node": "wp1",
+   "price": 6,
+   "windows": 1
+  },
+  {
+   "id": "gifts2",
+   "type": "gifts",
+   "at": [
+    55,
+    175
+   ],
+   "node": "wheelGate2",
+   "price": 24,
+   "windows": 1
+  },
+  {
+   "id": "drinks5",
+   "type": "drinks",
+   "at": [
+    108,
+    68
+   ],
+   "node": "cometGate",
+   "price": 5.5,
+   "windows": 2
+  },
+  {
+   "id": "toilets5",
+   "type": "toilets",
+   "at": [
+    40,
+    84
+   ],
+   "node": "cw2",
+   "price": 0,
+   "windows": 2
+  },
+  {
+   "id": "snacks5",
+   "type": "snacks",
+   "at": [
+    122,
+    68
+   ],
+   "node": "cometGate",
+   "price": 8,
+   "windows": 1
+  }
+ ],
+ "scenery": [
+  {
+   "type": "oak",
+   "at": [
+    236,
+    316
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    264,
+    316
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    236,
+    326
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    264,
+    326
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    236,
+    336
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    264,
+    336
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    236,
+    346
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    264,
+    346
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    244,
+    312
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    256,
+    312
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    244,
+    324
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    256,
+    324
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    244,
+    336
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    256,
+    336
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    244,
+    348
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    256,
+    348
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    243,
+    318
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    257,
+    318
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    243,
+    330
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    257,
+    330
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    243,
+    342
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    257,
+    342
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "bench",
+   "at": [
+    244.5,
+    320
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    255.5,
+    320
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    244.5,
+    332
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    255.5,
+    332
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    244.5,
+    344
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    255.5,
+    344
+   ],
+   "size": 1
+  },
+  {
+   "type": "fountain",
+   "at": [
+    275,
+    288
+   ],
+   "size": 1.2,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "statue",
+   "at": [
+    228,
+    288
+   ],
+   "size": 1.2,
+   "color": "#c9a86a"
+  },
+  {
+   "type": "balloon",
+   "at": [
+    268,
+    296
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "balloon",
+   "at": [
+    232,
+    296
+   ],
+   "size": 1,
+   "color": "#4dabf7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    238,
+    215
+   ],
+   "size": 1.2,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    262,
+    215
+   ],
+   "size": 1.2,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    238,
+    233
+   ],
+   "size": 1.2,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    262,
+    233
+   ],
+   "size": 1.2,
+   "color": "#e599f7"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    242,
+    220
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    258,
+    220
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    100,
+    181
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    118,
+    184
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    182,
+    184
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    200,
+    181
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    214,
+    168
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    222,
+    150
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "rock",
+   "at": [
+    95,
+    176
+   ],
+   "size": 1
+  },
+  {
+   "type": "rock",
+   "at": [
+    206,
+    176
+   ],
+   "size": 1
+  },
+  {
+   "type": "rock",
+   "at": [
+    225,
+    160
+   ],
+   "size": 1
+  },
+  {
+   "type": "rock",
+   "at": [
+    88,
+    160
+   ],
+   "size": 1
+  },
+  {
+   "type": "flowers",
+   "at": [
+    110,
+    186
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    190,
+    186
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    218,
+    172
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "bench",
+   "at": [
+    160,
+    196
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    143,
+    196
+   ],
+   "size": 1
+  },
+  {
+   "type": "pine",
+   "at": [
+    236,
+    148
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    200,
+    170
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    236,
+    170
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    208,
+    140
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    228,
+    140
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    208,
+    176
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    228,
+    176
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "statue",
+   "at": [
+    218,
+    138
+   ],
+   "size": 1,
+   "color": "#c9a86a"
+  },
+  {
+   "type": "pine",
+   "at": [
+    200,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    226,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    252,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    278,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    304,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    330,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    356,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    382,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    408,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    434,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    460,
+    78
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flag",
+   "at": [
+    486,
+    80
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    126,
+    90
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    98,
+    70
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    140,
+    74
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    470,
+    74
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    112,
+    83
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    120,
+    84
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "oak",
+   "at": [
+    330,
+    332
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    348,
+    338
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    396,
+    330
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    414,
+    322
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    452,
+    308
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    468,
+    288
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    388,
+    318
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    420,
+    310
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "pine",
+   "at": [
+    24,
+    140
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    24,
+    110
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    60,
+    96
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    70,
+    150
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    22,
+    190
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    26,
+    230
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    52,
+    186
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    50,
+    158
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "bench",
+   "at": [
+    40,
+    176
+   ],
+   "size": 1
+  },
+  {
+   "type": "bush",
+   "at": [
+    158,
+    242
+   ],
+   "size": 1.2,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    146,
+    262
+   ],
+   "size": 1.2,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    166,
+    268
+   ],
+   "size": 1.2,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    146,
+    254
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "bush",
+   "at": [
+    178,
+    306
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    222,
+    342
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    186,
+    344
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    78,
+    306
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    116,
+    338
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    86,
+    340
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    286,
+    340
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    316,
+    340
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    206,
+    306
+   ],
+   "size": 1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    132,
+    322
+   ],
+   "size": 1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    292,
+    316
+   ],
+   "size": 1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    310,
+    332
+   ],
+   "size": 1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    210,
+    306
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    306,
+    306
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "bush",
+   "at": [
+    258,
+    232
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    282,
+    232
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    445,
+    224
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    415,
+    224
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    460,
+    178
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    478,
+    210
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    435,
+    220
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    425,
+    220
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    448,
+    210
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    256,
+    230
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    278,
+    236
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "pine",
+   "at": [
+    110,
+    90
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    132,
+    91
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    168,
+    91
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    190,
+    90
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    206,
+    86
+   ],
+   "size": 1.1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "rock",
+   "at": [
+    120,
+    92
+   ],
+   "size": 0.9
+  },
+  {
+   "type": "rock",
+   "at": [
+    150,
+    92
+   ],
+   "size": 0.9
+  },
+  {
+   "type": "rock",
+   "at": [
+    180,
+    92
+   ],
+   "size": 0.9
+  },
+  {
+   "type": "oak",
+   "at": [
+    285,
+    245
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    215,
+    245
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    292,
+    238
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    208,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    170,
+    295
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    190,
+    295
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    240,
+    295
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    262,
+    290
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    178,
+    290
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    175,
+    292
+   ],
+   "size": 1.1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    235,
+    292
+   ],
+   "size": 1.1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    258,
+    286
+   ],
+   "size": 1.1,
+   "color": "#e599f7"
+  },
+  {
+   "type": "oak",
+   "at": [
+    470,
+    232
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    488,
+    178
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    492,
+    240
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    440,
+    160
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "oak",
+   "at": [
+    466,
+    160
+   ],
+   "size": 1.1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    452,
+    232
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    480,
+    222
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    486,
+    168
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "pine",
+   "at": [
+    20,
+    100
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    20,
+    160
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    62,
+    118
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    64,
+    142
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    16,
+    210
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    50,
+    216
+   ],
+   "size": 1.2,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    56,
+    130
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    58,
+    152
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    24,
+    122
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "bench",
+   "at": [
+    52,
+    162
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    24,
+    150
+   ],
+   "size": 1
+  },
+  {
+   "type": "lamp",
+   "at": [
+    270,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    290,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    310,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    350,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    370,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    390,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    410,
+    205
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flag",
+   "at": [
+    280,
+    208
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    320,
+    208
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    360,
+    208
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "flag",
+   "at": [
+    400,
+    208
+   ],
+   "size": 1,
+   "color": "#2b2d5e"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    284,
+    244
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    265,
+    262
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    265,
+    280
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "bench",
+   "at": [
+    160,
+    290
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    200,
+    290
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    240,
+    290
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    280,
+    290
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    320,
+    290
+   ],
+   "size": 1
+  },
+  {
+   "type": "bush",
+   "at": [
+    96,
+    296
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    88,
+    288
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    70,
+    296
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    340,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    360,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    380,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    400,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    420,
+    240
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    350,
+    236
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    390,
+    236
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    430,
+    236
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flag",
+   "at": [
+    228,
+    220
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    148,
+    210
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    148,
+    222
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    148,
+    234
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    196,
+    206
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    204,
+    196
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    212,
+    206
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    234,
+    314
+   ],
+   "size": 0.9,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    314
+   ],
+   "size": 0.9,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    234,
+    322
+   ],
+   "size": 0.9,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    322
+   ],
+   "size": 0.9,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    234,
+    330
+   ],
+   "size": 0.9,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    330
+   ],
+   "size": 0.9,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    234,
+    338
+   ],
+   "size": 0.9,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    338
+   ],
+   "size": 0.9,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    234,
+    346
+   ],
+   "size": 0.9,
+   "color": "#e599f7"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    266,
+    346
+   ],
+   "size": 0.9,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "lamp",
+   "at": [
+    180,
+    306
+   ],
+   "size": 1,
+   "color": "#f6c945"
+  },
+  {
+   "type": "bush",
+   "at": [
+    100,
+    196
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    112,
+    194
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    196,
+    196
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "bush",
+   "at": [
+    208,
+    190
+   ],
+   "size": 1,
+   "color": "#3f7d3a"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    140,
+    196
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    166,
+    196
+   ],
+   "size": 1,
+   "color": "#a5d8ff"
+  },
+  {
+   "type": "bench",
+   "at": [
+    118,
+    196
+   ],
+   "size": 1
+  },
+  {
+   "type": "bench",
+   "at": [
+    186,
+    196
+   ],
+   "size": 1
+  },
+  {
+   "type": "pine",
+   "at": [
+    448,
+    100
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    466,
+    96
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "pine",
+   "at": [
+    482,
+    104
+   ],
+   "size": 1,
+   "color": "#2f6b4f"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    300,
+    160
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    320,
+    162
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  },
+  {
+   "type": "flowers",
+   "at": [
+    340,
+    160
+   ],
+   "size": 1,
+   "color": "#ffd8a8"
+  }
+ ],
+ "opening": {
+  "ticket": 60,
+  "ads": {
+   "families": 600000,
+   "teens": 650000,
+   "others": 400000
+  },
+  "staff": {
+   "mechanics": 32,
+   "cleaners": 28,
+   "hosts": 28
+  },
+  "wage": 1.15,
+  "upkeep": {
+   "all": 1.2
+  },
+  "say": "Meridian Gardens opens: ride a 122 km/h comet, swing past horizontal on the Solar Pendulum, and sail the lake under a ceiling of stars.",
+  "diary": "Meridian Gardens — a Victorian world's fair of the heavens (indigo #2b2d5e, gold #f6c945, sky #4dabf7). 14 rides, ~17,500 riders/h: Comet Halley (50 m LSM launch, 122 km/h, flagship, north strip, entrance far west via wheel path), Solar Splash flume (east, 21 m drop), Solar Pendulum (east, 40 seats past horizontal), Voyage to the Nebula dark ride (west hall, 2800/h), Star Line monorail around the lake (2800/h), Meridian Wheel 65 m (west lake shore), Grand Refractor 84 m drop tower (north-centre), Meteor Shower family coaster (SE), Shooting Star rockets (north pocket), Star Twist scrambler (east), Orrery + Luna Carousel + Saturn's Rings (south family zone), Copernicus Theatre dome show (centre). Estimates total ~$99M (honest, sourced line by line; soft costs 27.5% on top of hardware). Grounds ~$11.9M (paths 1.84, stands 9.44, scenery 0.57). Cash after building ~$44M - keep >= $20M for running (~$17.5M/season + crews, ads, upkeep). Ticket 60 nets ~37.8; food at usual prices, never above 1.2x usual. Toilets: plaza, north, south, meteor, comet-west. If mood dips: cleaners + upkeep first, then ads. Winters: order new types first (second of a type counts less); a big inverting steel coaster is the missing thrill - only if cash > $40M after running costs. Watch comet queues: long walk from gate; a north spur path would help if it lags. Rain costs a quarter of guests - water rides and dark ride hold up best."
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "lines": [
+    {
+      "item": "steel rails and ties, fabricated and erected (455.3 t)",
+      "cost": 6875030,
+      "source": "https://www.coaster101.com/2017/05/05/moreys-piers-debut-retracked-great-noreaster/",
+      "note": "$15,100/t. Morey’s $5M replacement project for 1,820 ft implies about $9,000/m with removal and upgrades. Use $5,882/m over 1168.9 m here for new rail fabrication, jigs, welding, inspection and erection. High-speed tubular spine."
+    },
+    {
+      "item": "steel columns, fabricated and erected (479 t)",
+      "cost": 2969800,
+      "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost/",
+      "note": "$6,200/t. Richards puts fabricated and erected frames at $3,500–6,500 per US ton. Convert at 1.102 short tons/t and allow upper-range cost for cyclic loads, coating, cranes and field connections."
+    },
+    {
+      "item": "concrete footings (2060.5 m3)",
+      "cost": 1741123,
+      "source": "https://www.knrconstructions.com/services/foundation-estimating-services/",
+      "note": "$845/m3. KNR example rates imply $242/m³ placed plus ~$280 for 110 kg of tied bar and $205 for 2 m² forms. Balance for excavation, templates and anchors."
+    },
+    {
+      "item": "Vehicle chassis, bogies and bodies (10 cars)",
+      "cost": 1590000,
+      "source": "https://kicentral.com/rides/banshee/",
+      "note": "$159,000/car. Budget allocation from comparable project. Compare Banshee at $24M for 1,257 m and seven inversions. Here estimate two trains of five articulated 12-seat cars with upstop assemblies."
+    },
+    {
+      "item": "seats with restraints (120 seats)",
+      "cost": 1056000,
+      "source": "https://www.phillyvoice.com/bumpy-wildwood-roller-coaster-undergoing-5-million-repairs/",
+      "note": "$8,800/seat. The $1.2M Great Nor’Easter seat upgrade gives project scale. Estimate here only the new seat, harness, sensors and lock hardware, with vehicle frames priced separately."
+    },
+    {
+      "item": "lift with chain or cable (84 m)",
+      "cost": 1016400,
+      "source": "https://kicentral.com/rides/banshee/",
+      "note": "$12,100/m. Allocate for 84 m of powered ascent including drive, return, anti-rollback and terminal equipment. Rate reflects 53 m peak height and steel duty from comparable project scale."
+    },
+    {
+      "item": "Speed control and final braking (43 m)",
+      "cost": 397320,
+      "source": "https://thackraycrane.com/roller-coaster/",
+      "note": "$9,240/m. Morey’s upgrade included brakes. Estimated separately here at 30.95 m/s peak for the brake bed, fins or tyre drives, actuators and block sensing."
+    },
+    {
+      "item": "station platform and roof (220 m2)",
+      "cost": 327800,
+      "source": "https://stapletonwelding.com/steel-mezzanine-cost/",
+      "note": "$1,490/m2. Installed mezzanines span $40–150/ft². Use ~$138/ft² with canopy, gates, stairs and queuing rails."
+    },
+    {
+      "item": "steel structure, fabricated and erected (61.9 t)",
+      "cost": 424015,
+      "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost/",
+      "note": "$6,850/t. Richards puts fabricated and erected frames at $3,500–6,500 per US ton. Convert at 1.102 short tons/t and allow upper-range cost for cyclic loads, coating, cranes and field connections."
+    },
+    {
+      "item": "fibreglass shells and finish (1692.5 m2)",
+      "cost": 538215,
+      "source": "https://cloudtops.com/product/fiberglass-roofing-siding-panel-4-2-profile-12oz-fire-rated-gray/",
+      "note": "$318/m2. $7.47/ft² or $80/m² for stock profiled FRP. Use about four times that on measured skin for moulds, heavier laminate, gel coat, paint and fitting. Reuse tooling for repeated motifs."
+    },
+    {
+      "item": "fabric covers (2014.4 m2)",
+      "cost": 225613,
+      "source": "https://www.tensilefabricstructures.co.uk/faqs/",
+      "note": "$112/m2. UK supplier quotes £100–300/m² for predesigned sails. Assume $1.30/£ and charge near $224/m² of membrane including seams and tensioning, spread over both counted faces."
+    },
+    {
+      "item": "light fittings (63 pcs)",
+      "cost": 32445,
+      "source": "https://www.gsp-led.com/store/p/rgbw-color-changing-led-flood-light",
+      "note": "$515/piece. GSP outdoor RGBW fixture starts at $190. Include diffusers, sealed mounts, low-voltage feeds, cabling and addressing at $325 more per point on average."
+    },
+    {
+      "item": "Control and safety hardware (1 set)",
+      "cost": 299300,
+      "source": "https://www.automationdirect.com/library/article/roller-coaster-overhaul",
+      "note": "AutomationDirect documents coaster PLC modules, sensors and relays. For 2 trains, 13 speed setpoints and 1168.9 m of track allow $299,300 fitted, about 55% hardware and 45% panels, enclosures, conduit and field wiring."
+    },
+    {
+      "item": "Safety logic, operator interface and integration",
+      "cost": 245700,
+      "source": "https://knappengineering.com/wp-content/uploads/2024/12/SERVICE-RATES-2025.pdf#page=1",
+      "note": "Estimate 1820 h at Knapp’s $135/h PLC rate for 2 trains, 13 speed setpoints and 1168.9 m of track. Includes logic, fault simulation and diagnostics. Final acceptance tests are separate."
+    },
+    {
+      "item": "Creative design and engineering",
+      "cost": 1419101,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "8% of $17,738,761 direct. Hotfun groups design and installation at 10–15%. Allow for concept, dynamics, structural and electrical engineering, detailing and project management."
+    },
+    {
+      "item": "Special freight and delivery",
+      "cost": 532163,
+      "source": "https://www.hangtian-rides.com/news/how-much-does-a-giant-ferris-wheel-cost.html",
+      "note": "3% of $17,738,761 direct. Hangtian separates export logistics from equipment. Domestic bulk rates assume local supply of heavy civil materials and shared deliveries for proprietary equipment."
+    },
+    {
+      "item": "Mechanical installation and integration",
+      "cost": 1064326,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "6% of $17,738,761 direct. Remaining design and installation share covers specialist rigging, drive alignment, field interfaces, crew and tie-ins. Steel erection is already in the steel rates."
+    },
+    {
+      "item": "Permits, inspections, testing and training",
+      "cost": 886938,
+      "source": "https://www.hotfunparkrides.com/roller-coaster-procurement-guide-deep-dive-into-engineering-safety-standards-and-roi/",
+      "note": "5% of $17,738,761 direct. Lower end of the 5–10% certification and commissioning allowance. Includes independent review, loaded cycle testing, operator drills and acceptance."
+    },
+    {
+      "item": "Construction reserve",
+      "cost": 2164129,
+      "source": "https://kykp.gov/knowledge-portal/articles/project-cost-estimation-and-management/",
+      "note": "10% of direct plus project allowances. Use the lower end of the KYTC design-stage 10–15% contingency band given a measured takeoff."
+    }
+  ]
+}

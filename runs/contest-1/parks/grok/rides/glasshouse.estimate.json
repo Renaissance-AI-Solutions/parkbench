@@ -1,0 +1,100 @@
+{
+ "lines": [
+  {
+   "item": "Guide rail and drives, 269.9 m",
+   "cost": 755720,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "269.9 m at $2,800/m. This is a slow chain-guided scenic ride at 3 m/s, not coaster rail, so it is priced well under the $14,000/t coaster-rail rate."
+  },
+  {
+   "item": "Steel columns, fabricated and erected, 1 t",
+   "cost": 6500,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "1 t at $6,500/t. The hall, not the track, carries the building."
+  },
+  {
+   "item": "Concrete footings, 57.8 m3",
+   "cost": 43928,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "57.8 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Scenic vehicles, 14",
+   "cost": 672000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "14 cars at $48,000. Dark-ride shells on a simple chassis. Not coaster trains, whose published budgets start near $1 million for a fleet."
+  },
+  {
+   "item": "Seats, 84",
+   "cost": 75600,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "84 seats at $900, bench seating with a lap bar."
+  },
+  {
+   "item": "Chain drive along the guide, 239.9 m",
+   "cost": 431820,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "239.9 m at $1,800/m. A 3 m/s chain, much cheaper per metre than a coaster lift."
+  },
+  {
+   "item": "Brakes, 11 m",
+   "cost": 27500,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "11 m at $2,500/m. The trains are already at walking speed."
+  },
+  {
+   "item": "Station platform, 175.9 m2",
+   "cost": 246260,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "175.9 m2 at $1,400/m2, about $130/sf."
+  },
+  {
+   "item": "Fibreglass scenes, 289.7 m2",
+   "cost": 246245,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "289.7 m2 at $850/m2, about $79/sf of scenic shell inside the hall. Theming budgets in coaster guides run $100,000 to $4 million; this is the middle of a simple scenic ride, not an animatronic show."
+  },
+  {
+   "item": "Glazing, 225.6 m2",
+   "cost": 169200,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "225.6 m2 at $750/m2, about $70/sf of glass set in the show building. Commercial envelopes in 2026 run far above this per square foot of whole building; the glass itself is the opening portion."
+  },
+  {
+   "item": "Light fittings, 11",
+   "cost": 16500,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "11 show lanterns at $1,500. The count is the fittings on the ride, not a full theatrical rig."
+  },
+  {
+   "item": "Hall around the ride, 3,130 m2",
+   "cost": 5321000,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "3,130 m2 at $1,700/m2, about $158/sf. A 2026 small warehouse is about $125–$220/sf and a dry warehouse about $90–$155/sf; this is a small show building (the footprint is only the ride’s outline), so it sits at the top of that band and not at office rates of about $254/sf. It is a glass hall with a path through it, not a Disney dark ride."
+  },
+  {
+   "item": "Control and safety system, one set",
+   "cost": 420000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "Slow multi-vehicle block control and show power."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 674582,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 337291,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 4% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 674582,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

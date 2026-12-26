@@ -1,0 +1,10 @@
+// Lost Buttons: twelve coat buttons spinning on a winter coat.
+export default function (kit) {
+  const run = 90, parts = [], motion = {}, seats = [], P = (id, on, shape, size, at, material, color, more) => parts.push({ id, on, shape, size, at, material, color, ...more }), C = ['#e4572e', '#f2a93b', '#f4ead5', '#7fb7a4', '#b04a6b', '#5d8aa8'];
+  P('coat', null, 'cylinder', [9.6, 9.8, .5], [0, .3, 0], 'steel', '#1d4e5a', { wall: .012 }); P('hem', 'coat', 'ring', [9.5, .16], [0, .35, 0], 'light', '#ffe9a8', { rot: [kit.PI / 2, 0, 0] });
+  P('spool', 'coat', 'cylinder', [1, 1, 3.4], [0, 2, 0], 'fiberglass', '#b04a6b'); P('spoolTop', 'coat', 'cylinder', [1.8, 1.8, .4], [0, 3.9, 0], 'timber', '#c98f56'); P('spoolFoot', 'coat', 'cylinder', [1.8, 1.8, .4], [0, .5, 0], 'timber', '#c98f56'); P('needle', 'coat', 'beam', [3.2, 7.5, 0, .14], [-1, 1.4, 0], 'steel', '#dfe7ea');
+  const button = (id, on, at, k) => { P(id, on, 'cylinder', [1.62, 1.5, .35], at, 'fiberglass', C[k % 6]); P(id + 'rim', id, 'ring', [1.55, .24], [0, .75, 0], 'fiberglass', C[k % 6], { rot: [kit.PI / 2, 0, 0] }); P(id + 'wall', id, 'cylinder', [1.58, 1.58, .6], [0, .4, 0], 'fiberglass', C[k % 6]); for (let h = 0; h < 4; h++) { const a = (h + .5) / 4 * 2 * kit.PI; P(id + 'hole' + h, id, 'cylinder', [.24, .24, .5], [.45 * Math.cos(a), .52, .45 * Math.sin(a)], 'fiberglass', '#2a2320') } seats.push({ part: id, at: [1, .6, 0], n: 5 }) };
+  for (let g = 0; g < 3; g++) { const a = g / 3 * 2 * kit.PI, id = 'cuff' + g; P(id, 'coat', 'cylinder', [3.9, 3.9, .25], [5.3 * Math.cos(a), .45, 5.3 * Math.sin(a)], 'steel', '#2b6878', { wall: .01 }); motion[id] = t => ({ ry: -kit.turning(t, run, .9) }); for (let k = 0; k < 4; k++) { const b = k / 4 * 2 * kit.PI, q = `button${g}${k}`; button(q, id, [2.15 * Math.cos(b), .4, 2.15 * Math.sin(b)], g * 4 + k); motion[q] = t => ({ ry: kit.turning(t, run, k % 2 ? 1.9 : -1.9) }) } }
+  motion.coat = t => ({ ry: kit.turning(t, run, .4) });
+  return { kind: 'machine', type: 'family', name: 'Lost Buttons', blurb: 'Twelve buttons off twelve coats, still turning since the day the thread broke.', cycle: { run, load: 42 }, parts, motion, seats };
+}

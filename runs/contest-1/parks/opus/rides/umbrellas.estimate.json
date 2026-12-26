@@ -1,0 +1,100 @@
+{
+ "lines": [
+  {
+   "item": "drive units: 6 pcs",
+   "cost": 330000,
+   "source": "https://www.zprollercoaster.com/news/price-of-a-ferris-wheel-14001.html",
+   "note": "$55,000 per pcs. Motors, gearboxes or winches, inverters and emergency brakes; a ride seller puts drives at 23 % of a big wheel."
+  },
+  {
+   "item": "seats with restraints: 80 seats",
+   "cost": 120000,
+   "source": "https://en.wikipedia.org/wiki/The_Odyssey_(roller_coaster)",
+   "note": "$1,500 per seats. Seat, padding and restraint with its locks and monitoring; a restraint change on one coaster alone cost GBP 60,000. My assumption per seat."
+  },
+  {
+   "item": "loading platform: 156 m2",
+   "cost": 265000,
+   "source": "https://commercialbuildersandcontractors.com/steel-building-prices/",
+   "note": "$1,700 per m2. Raised platform with fence, gates, ramp and drains."
+  },
+  {
+   "item": "steel structure, fabricated and erected: 48.5 t",
+   "cost": 315000,
+   "source": "https://ironbid.ai/en/blog/structural-steel-cost-per-ton-2026",
+   "note": "$6,500 per t. 2026 installed prices are $3,000-6,500 a ton for structural work, plus $700-1,600 for galvanizing; curved, fatigue-rated ride steel sits in the upper part."
+  },
+  {
+   "item": "concrete bodies: 292.7 m3",
+   "cost": 152000,
+   "source": "https://designtransitionstudio.com/reinforced-concrete-cost-per-cubic-yard-estimates-drivers/",
+   "note": "$520 per m3. Reinforced concrete is $330-675 a cubic yard ($430-880 a m3) in place, with excavation, rebar cages and anchor bolts."
+  },
+  {
+   "item": "fibreglass shells and finish: 330.9 m2",
+   "cost": 172000,
+   "source": "https://prtwd.com/services/fiberglass-statues/",
+   "note": "$520 per m2. A 4 m custom fibreglass figure costs $40,000 and up, a 20 ft one more: $500-1,000 a m2 of skin with frame, paint and mounting. Large simple shapes, many of them repeats."
+  },
+  {
+   "item": "fabric covers: 998.3 m2",
+   "cost": 260000,
+   "source": "https://ly-trustlink.com/tensile-structure-cost-guide/",
+   "note": "$260 per m2. PVC and PTFE membranes cost $14-84 a square foot installed; plain PVC with frame."
+  },
+  {
+   "item": "light fittings: 12 pcs",
+   "cost": 22000,
+   "source": "https://www.utsubo.com/blog/theme-park-interactive-installation-guide",
+   "note": "$1,800 per pcs. Large weatherproof LED fittings with cable and dimming. My assumption per piece."
+  },
+  {
+   "item": "foundation: 725.6 m3",
+   "cost": 377000,
+   "source": "https://designtransitionstudio.com/reinforced-concrete-cost-per-cubic-yard-estimates-drivers/",
+   "note": "$520 per m3. Reinforced concrete is $330-675 a cubic yard ($430-880 a m3) in place, with excavation, rebar cages and anchor bolts."
+  },
+  {
+   "item": "control and safety system: 1 set",
+   "cost": 260000,
+   "source": "http://www.amrides.com/pages/pricing.html",
+   "note": "$260,000 per set. A contractor quotes $80-147 thousand for replacing simple ride controls; a new certified system with block zones, wiring, operator desks, cameras and switchgear is several times that."
+  },
+  {
+   "item": "design, engineering and structural approval",
+   "cost": 182000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "8 % of the hardware ($2.3M). Published breakdowns give 5-10 % for design and engineering."
+  },
+  {
+   "item": "delivery and customs",
+   "cost": 80000,
+   "source": "https://www.sinorides.com/blog/how-much-does-a-flying-chair-ride-cost/",
+   "note": "3.5 % of the hardware ($2.3M). Some 3-4 % of the hardware: heavy loads by ship and lorry."
+  },
+  {
+   "item": "assembly: cranes, crew and site management beyond the erection already priced above",
+   "cost": 159000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "7 % of the hardware ($2.3M). Installation is 15-25 % of a coaster; most of it is already in the erected prices of steel, track and concrete."
+  },
+  {
+   "item": "testing, commissioning, spare parts and operator training",
+   "cost": 57000,
+   "source": "https://coastermethis.com/how-much-does-roller-coaster-cost-breakdown/",
+   "note": "2.5 % of the hardware ($2.3M). Several weeks of test runs with the maker on site."
+  },
+  {
+   "item": "permits, inspections and insurance during the works",
+   "cost": 34000,
+   "source": "https://calcsummit.com/cost/warehouse-construction-cost-calculator/",
+   "note": "1.5 % of the hardware ($2.3M). Building permits and independent ride inspection, 1-2 %."
+  },
+  {
+   "item": "reserve for surprises",
+   "cost": 195000,
+   "source": "https://www.dinisthrillrides.com/swing-ride/",
+   "note": "7 % of everything above. Check against real rides: Seller prices for wave swingers run from $0.15-0.3M for a bare premium one to $2M for a themed one; WindSeeker cost $5-6.5M with a 92 m tower. This one is a purpose-built 24 m umbrella with 80 seats."
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+export default function (kit) { return { kind: "machine", type: "flat", cycle: { run: 60, load: 20 }, parts: [{ id: "a", on: "b", shape: "box", size: [2,2,2] }, { id: "b", on: "a", shape: "box", size: [2,2,2] }], motion: { a: t => ({ ry: t }) }, seats: [{ part: "a", n: 4 }] } }

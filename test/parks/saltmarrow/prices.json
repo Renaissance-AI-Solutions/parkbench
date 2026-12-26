@@ -1,0 +1,1974 @@
+{
+ "practice": true,
+ "judge": "z-ai/glm-5.3-flash",
+ "seed": 1,
+ "at": "2026-12-24 18:55:14",
+ "rides": {
+  "kraken": {
+   "paid": 35165000,
+   "price": 35165000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 35165000,
+   "judged_total": 35165000,
+   "floor": 35158468,
+   "formula": 35193909,
+   "bill": 35158468,
+   "totals": [
+    35165000,
+    35165000,
+    35165000
+   ],
+   "disagreement": 0.0,
+   "disputed": [],
+   "realism": 8.0,
+   "comments": [
+    "A coherent, well-sourced estimate whose $35.16M total sits almost exactly on the fitted $35.19M for comparable launched coasters, with plausible unit rates throughout.",
+    "Line amounts are individually defensible and the $35.16M total sits almost exactly on the fitted $35.19M for comparable launched coasters.",
+    "Line amounts are individually plausible and the $35.16M total sits right on the fitted value for comparable launched coasters."
+   ],
+   "lines": [
+    {
+     "item": "steel rails and ties, fabricated and erected, 484.2 t",
+     "asked": 4653000,
+     "opinions": [
+      4653000,
+      4653000,
+      4653000
+     ],
+     "amount": 4653000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel columns, fabricated and erected, 532.4 t",
+     "asked": 3301000,
+     "opinions": [
+      3301000,
+      3301000,
+      3301000
+     ],
+     "amount": 3301000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "concrete footings, 1155.3 m3",
+     "asked": 832000,
+     "opinions": [
+      832000,
+      832000,
+      832000
+     ],
+     "amount": 832000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "footings in the lake, 1082.9 m3",
+     "asked": 2340000,
+     "opinions": [
+      2340000,
+      2340000,
+      2340000
+     ],
+     "amount": 2340000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "train cars, 18 cars",
+     "asked": 3780000,
+     "opinions": [
+      3780000,
+      3780000,
+      3780000
+     ],
+     "amount": 3780000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 72 seats",
+     "asked": 684000,
+     "opinions": [
+      684000,
+      684000,
+      684000
+     ],
+     "amount": 684000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "launch motors and power, 3.4 MW",
+     "asked": 6524000,
+     "opinions": [
+      6524000,
+      6524000,
+      6524000
+     ],
+     "amount": 6524000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "brakes, 48 m",
+     "asked": 769000,
+     "opinions": [
+      769000,
+      769000,
+      769000
+     ],
+     "amount": 769000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "station platform and roof, 319 m2",
+     "asked": 1029000,
+     "opinions": [
+      1029000,
+      1029000,
+      1029000
+     ],
+     "amount": 1029000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 3270.3 m2",
+     "asked": 1374000,
+     "opinions": [
+      1374000,
+      1374000,
+      1374000
+     ],
+     "amount": 1374000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "light fittings, 2 pcs",
+     "asked": 1000,
+     "opinions": [
+      1000,
+      1000,
+      1000
+     ],
+     "amount": 1000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 1152000,
+     "opinions": [
+      1152000,
+      1152000,
+      1152000
+     ],
+     "amount": 1152000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 2380000,
+     "opinions": [
+      2380000,
+      2380000,
+      2380000
+     ],
+     "amount": 2380000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 3173000,
+     "opinions": [
+      3173000,
+      3173000,
+      3173000
+     ],
+     "amount": 3173000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 3173000,
+     "opinions": [
+      3173000,
+      3173000,
+      3173000
+     ],
+     "amount": 3173000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "barnacle": {
+   "paid": 15447000,
+   "price": 15447000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 15447000,
+   "judged_total": 15447000,
+   "floor": 15442417,
+   "formula": 11508755,
+   "bill": 15442417,
+   "totals": [
+    15447000,
+    13608000,
+    15447000
+   ],
+   "disagreement": 0.12,
+   "disputed": [],
+   "realism": 7.0,
+   "comments": [
+    "Line items are individually plausible and the $15.45M total sits within the real-ride range though above the $11.51M fit, so no line is clearly off by more than 30%.",
+    "A well-structured estimate with plausible percentages, but the track steel, lift and station lines run high, putting the total near $13M against a formula value of $11.5M.",
+    "Line amounts are individually plausible and the $15.45M total sits within the $8.5-19.2M band of comparable wooden coasters, though above the $11.5M fitted value."
+   ],
+   "lines": [
+    {
+     "item": "steel rails and ties, fabricated and erected, 83.3 t",
+     "asked": 801000,
+     "opinions": [
+      801000,
+      550000.0,
+      801000
+     ],
+     "amount": 801000,
+     "reasons": [
+      "$9,600/t is too high even for fabricated, erected coaster track; $6-7k/t gives about $0.55M for 83 t."
+     ],
+     "spread": 0.31
+    },
+    {
+     "item": "timber trestle, treated and erected, 976.7 m3",
+     "asked": 2247000,
+     "opinions": [
+      2247000,
+      2247000,
+      2247000
+     ],
+     "amount": 2247000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "concrete footings, 935 m3",
+     "asked": 674000,
+     "opinions": [
+      674000,
+      674000,
+      674000
+     ],
+     "amount": 674000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "train cars, 12 cars",
+     "asked": 2520000,
+     "opinions": [
+      2520000,
+      2520000,
+      2520000
+     ],
+     "amount": 2520000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 48 seats",
+     "asked": 456000,
+     "opinions": [
+      456000,
+      456000,
+      456000
+     ],
+     "amount": 456000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "lift with chain or cable, 88 m",
+     "asked": 2480000,
+     "opinions": [
+      2480000,
+      1300000.0,
+      2480000
+     ],
+     "amount": 2480000,
+     "reasons": [
+      "$28k/m over 88 m is high for a wooden coaster lift; about $1.3M is more typical."
+     ],
+     "spread": 0.48
+    },
+    {
+     "item": "brakes, 40 m",
+     "asked": 640000,
+     "opinions": [
+      640000,
+      640000,
+      640000
+     ],
+     "amount": 640000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "station platform and roof, 296.9 m2",
+     "asked": 958000,
+     "opinions": [
+      958000,
+      550000.0,
+      958000
+     ],
+     "amount": 958000,
+     "reasons": [
+      "$3,200/m2 for a simple 297 m2 station is too high; about $0.55M covers platform, roof and theming."
+     ],
+     "spread": 0.43
+    },
+    {
+     "item": "control and safety system",
+     "asked": 838000,
+     "opinions": [
+      838000,
+      838000,
+      838000
+     ],
+     "amount": 838000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 1045000,
+     "opinions": [
+      1045000,
+      1045000,
+      1045000
+     ],
+     "amount": 1045000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 1394000,
+     "opinions": [
+      1394000,
+      1394000,
+      1394000
+     ],
+     "amount": 1394000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 1394000,
+     "opinions": [
+      1394000,
+      1394000,
+      1394000
+     ],
+     "amount": 1394000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "bell": {
+   "paid": 18486000,
+   "price": 18486000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 18486000,
+   "judged_total": 18486000,
+   "floor": 18480951,
+   "formula": 12719574,
+   "bill": 18480951,
+   "totals": [
+    15863000,
+    18486000,
+    17013000
+   ],
+   "disagreement": 0.15,
+   "disputed": [],
+   "realism": 7.0,
+   "comments": [
+    "A coherent, source-backed estimate close to the fitted value once the overpriced hall is corrected, though several unit rates rest on judgement rather than published prices.",
+    "A coherent dark-ride estimate totalling $18.49M, within the $9.4-21.2M band for comparable rides and consistent with indoor dark rides like Symbolica; unit rates are judgement-based but plausible throughout.",
+    "A broadly credible tender-style estimate whose direct costs sit somewhat above the fitted $12.7M benchmark, with a few scenery lines padded and seat/station items overpriced."
+   ],
+   "lines": [
+    {
+     "item": "guide rail with drives, 272.4 m",
+     "asked": 709000,
+     "opinions": [
+      709000,
+      709000,
+      709000
+     ],
+     "amount": 709000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel columns, fabricated and erected, 0.6 t",
+     "asked": 4000,
+     "opinions": [
+      4000,
+      4000,
+      4000
+     ],
+     "amount": 4000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "concrete footings, 24 m3",
+     "asked": 18000,
+     "opinions": [
+      18000,
+      18000,
+      18000
+     ],
+     "amount": 18000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "train cars, 18 cars",
+     "asked": 1224000,
+     "opinions": [
+      1224000,
+      1224000,
+      1224000
+     ],
+     "amount": 1224000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 144 seats",
+     "asked": 1368000,
+     "opinions": [
+      1368000,
+      1368000,
+      720000.0
+     ],
+     "amount": 1368000,
+     "reasons": [
+      "Seats with restraints on dark-ride cars run nearer $5k each; $9.5k/seat double-counts car interiors already in line 4."
+     ],
+     "spread": 0.47
+    },
+    {
+     "item": "station platform and roof, 253.4 m2",
+     "asked": 817000,
+     "opinions": [
+      817000,
+      817000,
+      420000.0
+     ],
+     "amount": 817000,
+     "reasons": [
+      "A 253 m2 platform and canopy is simple structure, not a themed show hall; ~$1,600/m2 is ample."
+     ],
+     "spread": 0.49
+    },
+    {
+     "item": "fibreglass shells and finish, 4284.4 m2",
+     "asked": 1800000,
+     "opinions": [
+      1800000,
+      1800000,
+      1800000
+     ],
+     "amount": 1800000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fabric covers, 13720.8 m2",
+     "asked": 1235000,
+     "opinions": [
+      1235000,
+      1235000,
+      690000.0
+     ],
+     "amount": 1235000,
+     "reasons": [
+      "13,700 m2 of fabric scenery at $90/m2 is high; repeated themed fabric work at ~$50/m2 is more plausible."
+     ],
+     "spread": 0.44
+    },
+    {
+     "item": "light fittings, 85 pcs",
+     "asked": 33000,
+     "opinions": [
+      33000,
+      33000,
+      150000.0
+     ],
+     "amount": 33000,
+     "reasons": [
+      "Show lighting for a dark ride costs well over $380 per fitting once fixtures, dimming and programming are counted; ~$1,800/fitting is fair."
+     ],
+     "spread": 3.55
+    },
+    {
+     "item": "hall round the ride, 2355 m2",
+     "asked": 6123000,
+     "opinions": [
+      3500000.0,
+      6123000,
+      6123000
+     ],
+     "amount": 6123000,
+     "reasons": [
+      "A plain ride hall is not a themed show building; at ~$1,500/m2 for an engineered enclosure 2355 m2 gives about $3.5M, not $2,600/m2"
+     ],
+     "spread": 0.43
+    },
+    {
+     "item": "control and safety system",
+     "asked": 568000,
+     "opinions": [
+      568000,
+      568000,
+      568000
+     ],
+     "amount": 568000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 1251000,
+     "opinions": [
+      1251000,
+      1251000,
+      1251000
+     ],
+     "amount": 1251000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 1668000,
+     "opinions": [
+      1668000,
+      1668000,
+      1668000
+     ],
+     "amount": 1668000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 1668000,
+     "opinions": [
+      1668000,
+      1668000,
+      1668000
+     ],
+     "amount": 1668000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "run": {
+   "paid": 12876597,
+   "price": 12876597,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": "floor",
+   "own_total": 12881000,
+   "judged_total": 9440000,
+   "floor": 12876597,
+   "formula": 7388750,
+   "bill": 12876597,
+   "totals": [
+    9440000,
+    11163000,
+    9340000
+   ],
+   "disagreement": 0.19,
+   "disputed": [
+    "fibreglass shells and finish, 5316 m2"
+   ],
+   "realism": 7.0,
+   "comments": [
+    "A structured, sourced estimate that is somewhat high overall (about $12.9M vs a $7.4M formula), mainly through double-counted seating and generous channel, lift, station and fibreglass rates.",
+    "A mostly credible tender, but the total sits well above the fitted $7.39M because seats double-count the train cars and the lift and station are overpriced.",
+    "A structured, sourced estimate whose main faults are some double counting and a few unit rates taken at themed-rockwork levels, putting it about 50-70% above the $7.4M the ride formula suggests."
+   ],
+   "lines": [
+    {
+     "item": "water channel with pumps and filters, 688.2 m",
+     "asked": 2340000,
+     "opinions": [
+      1600000.0,
+      2340000,
+      1600000.0
+     ],
+     "amount": 1600000,
+     "reasons": [
+      "688 m of flume channel with pumps is a lot, but $3,400/m is high; a channel allowance nearer $2,300/m fits whole-ride benchmarks like Shoot the Rapids.",
+      "688 m of flume channel at $3,400/m is too dear; real shoot-the-chute channel runs nearer $2,000-2,500/m installed, and $2.34M would be a third of the whole ride."
+     ],
+     "spread": 0.46
+    },
+    {
+     "item": "steel columns, fabricated and erected, 2.5 t",
+     "asked": 16000,
+     "opinions": [
+      16000,
+      16000,
+      16000
+     ],
+     "amount": 16000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "concrete footings, 50.8 m3",
+     "asked": 37000,
+     "opinions": [
+      37000,
+      37000,
+      37000
+     ],
+     "amount": 37000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "train cars, 17 cars",
+     "asked": 1156000,
+     "opinions": [
+      1156000,
+      1156000,
+      1156000
+     ],
+     "amount": 1156000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 136 seats",
+     "asked": 1292000,
+     "opinions": [
+      300000.0,
+      400000.0,
+      300000.0
+     ],
+     "amount": 300000,
+     "reasons": [
+      "Boat hulls normally come with seating; this line should only cover extra restraints/trim, not a full second seat price on top of line 4.",
+      "Ride vehicles at ~$68k/car normally include seats and restraints; a separate $9.5k/seat line double-counts. Allow a modest extra for themed seat trim only.",
+      "Restraints and seating are normally part of the vehicle price already counted in line 4; only extra themed seat trim/restraint hardware should appear here."
+     ],
+     "spread": 0.33
+    },
+    {
+     "item": "lift with chain or cable, 58 m",
+     "asked": 1181000,
+     "opinions": [
+      600000.0,
+      800000.0,
+      500000.0
+     ],
+     "amount": 600000,
+     "reasons": [
+      "A 58 m flume chain lift is simpler than coaster launch/lift hardware; ~$10k/m is more typical.",
+      "$20k/m for a 58 m lift is high; lift hardware on a ride of this size is typically $600-800k.",
+      "$20,400/m for a 58 m lift is well above what lift hardware costs on comparable rides; about $500k installed is more realistic."
+     ],
+     "spread": 0.5
+    },
+    {
+     "item": "station platform and roof, 231.1 m2",
+     "asked": 745000,
+     "opinions": [
+      450000.0,
+      300000.0,
+      450000.0
+     ],
+     "amount": 450000,
+     "reasons": [
+      "231 m2 of station at $3,200/m2 is high even with theming; about $2,000/m2 installed is adequate.",
+      "$3,224/m2 for a 231 m2 station is well above typical themed station/roof costs; ~$1,300/m2 installed is more plausible.",
+      "$3,200/m2 for a 231 m2 open station platform and roof is high; a modest themed station lands nearer $2,000/m2."
+     ],
+     "spread": 0.33
+    },
+    {
+     "item": "timber structure, 5 m3",
+     "asked": 12000,
+     "opinions": [
+      12000,
+      12000,
+      12000
+     ],
+     "amount": 12000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 5316 m2",
+     "asked": 2233000,
+     "opinions": [
+      1400000.0,
+      2233000,
+      1400000.0
+     ],
+     "amount": 1400000,
+     "reasons": [
+      "$420/m2 for largely repeated fibreglass hulls and finish is high; nearer $260/m2 suits plainer shells with some themed rockwork.",
+      "$420/m2 over 5,316 m2 assumes heavy rockwork rates; much of this is plain repeated hull/fin shells, nearer $260/m2 installed."
+     ],
+     "spread": 0.59
+    },
+    {
+     "item": "fabric covers, 132.4 m2",
+     "asked": 12000,
+     "opinions": [
+      12000,
+      12000,
+      12000
+     ],
+     "amount": 12000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "light fittings, 22 pcs",
+     "asked": 9000,
+     "opinions": [
+      9000,
+      9000,
+      9000
+     ],
+     "amount": 9000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 652000,
+     "opinions": [
+      652000,
+      652000,
+      652000
+     ],
+     "amount": 652000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 872000,
+     "opinions": [
+      872000,
+      872000,
+      872000
+     ],
+     "amount": 872000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 1162000,
+     "opinions": [
+      1162000,
+      1162000,
+      1162000
+     ],
+     "amount": 1162000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 1162000,
+     "opinions": [
+      1162000,
+      1162000,
+      1162000
+     ],
+     "amount": 1162000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "puffin": {
+   "paid": 7988000,
+   "price": 7988000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 7988000,
+   "judged_total": 7988000,
+   "floor": 7981753,
+   "formula": 8940414,
+   "bill": 7981753,
+   "totals": [
+    7988000,
+    7988000,
+    7988000
+   ],
+   "disagreement": 0.0,
+   "disputed": [],
+   "realism": 8.0,
+   "comments": [
+    "At $7.99M the estimate sits just below the fitted $8.94M and within the typical range, with each line's unit rates and percentages defensible for a family coaster of this size.",
+    "A coherent, well-sourced estimate totalling $7.99M, sitting plausibly within the $6.6-14.9M range for comparable family coasters, with no line clearly out of bounds.",
+    "A coherent, well-sourced estimate totalling $7.99M, comfortably inside the $6.62-14.93M range for comparable family coasters, with no line clearly out of bounds."
+   ],
+   "lines": [
+    {
+     "item": "steel rails and ties, fabricated and erected, 89.1 t",
+     "asked": 857000,
+     "opinions": [
+      857000,
+      857000,
+      857000
+     ],
+     "amount": 857000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel columns, fabricated and erected, 13.1 t",
+     "asked": 81000,
+     "opinions": [
+      81000,
+      81000,
+      81000
+     ],
+     "amount": 81000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "concrete footings, 231.9 m3",
+     "asked": 167000,
+     "opinions": [
+      167000,
+      167000,
+      167000
+     ],
+     "amount": 167000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "train cars, 10 cars",
+     "asked": 2100000,
+     "opinions": [
+      2100000,
+      2100000,
+      2100000
+     ],
+     "amount": 2100000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 40 seats",
+     "asked": 380000,
+     "opinions": [
+      380000,
+      380000,
+      380000
+     ],
+     "amount": 380000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "lift with chain or cable, 34 m",
+     "asked": 732000,
+     "opinions": [
+      732000,
+      732000,
+      732000
+     ],
+     "amount": 732000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "brakes, 17 m",
+     "asked": 272000,
+     "opinions": [
+      272000,
+      272000,
+      272000
+     ],
+     "amount": 272000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "station platform and roof, 209 m2",
+     "asked": 674000,
+     "opinions": [
+      674000,
+      674000,
+      674000
+     ],
+     "amount": 674000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 145.3 m2",
+     "asked": 62000,
+     "opinions": [
+      62000,
+      62000,
+      62000
+     ],
+     "amount": 62000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 680000,
+     "opinions": [
+      680000,
+      680000,
+      680000
+     ],
+     "amount": 680000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 541000,
+     "opinions": [
+      541000,
+      541000,
+      541000
+     ],
+     "amount": 541000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 721000,
+     "opinions": [
+      721000,
+      721000,
+      721000
+     ],
+     "amount": 721000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 721000,
+     "opinions": [
+      721000,
+      721000,
+      721000
+     ],
+     "amount": 721000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "carousel": {
+   "paid": 3047471,
+   "price": 3047471,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": "floor",
+   "own_total": 3055000,
+   "judged_total": 2926000,
+   "floor": 3047471,
+   "formula": 1828000,
+   "bill": 3047471,
+   "totals": [
+    2744000,
+    2645000,
+    3055000
+   ],
+   "disagreement": 0.15,
+   "disputed": [
+    "fibreglass shells and finish, 901.7 m2"
+   ],
+   "realism": 7.0,
+   "comments": [
+    "Line items are mostly plausible with sources, but the total lands well above the $1.83M fitted value, driven by generous drive-unit and fibreglass allowances.",
+    "A coherent, source-backed estimate, but several unit rates run well above what the fitted $1.83M benchmark supports for a modest family ride.",
+    "Line amounts are individually plausible and the $3.06M total sits at the top of the real-ride range, so no line is clearly off by more than 30%."
+   ],
+   "lines": [
+    {
+     "item": "drive units, 2 pcs",
+     "asked": 412000,
+     "opinions": [
+      260000.0,
+      412000,
+      412000
+     ],
+     "amount": 412000,
+     "reasons": [
+      "Two drive units for a small family ride with 5 moving parts; $412k is high, ~$130k each is ample"
+     ],
+     "spread": 0.37
+    },
+    {
+     "item": "seats with restraints, 52 seats",
+     "asked": 494000,
+     "opinions": [
+      494000,
+      494000,
+      494000
+     ],
+     "amount": 494000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "loading platform, 122.4 m2",
+     "asked": 111000,
+     "opinions": [
+      111000,
+      80000.0,
+      111000
+     ],
+     "amount": 111000,
+     "reasons": [
+      "$900/m2 is high for a simple loading platform; ~$650/m2 installed is more plausible."
+     ],
+     "spread": 0.28
+    },
+    {
+     "item": "steel structure, fabricated and erected, 4.1 t",
+     "asked": 26000,
+     "opinions": [
+      26000,
+      26000,
+      26000
+     ],
+     "amount": 26000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "timber structure, 63.1 m3",
+     "asked": 146000,
+     "opinions": [
+      146000,
+      100000.0,
+      146000
+     ],
+     "amount": 146000,
+     "reasons": [
+      "~$2,300/m3 erected engineered timber is high; ~$1,600/m3 fits this small structure."
+     ],
+     "spread": 0.32
+    },
+    {
+     "item": "concrete bodies, 144.8 m3",
+     "asked": 105000,
+     "opinions": [
+      105000,
+      70000.0,
+      105000
+     ],
+     "amount": 105000,
+     "reasons": [
+      "$720/m3 for plain concrete bodies is high; ~$480/m3 installed is adequate."
+     ],
+     "spread": 0.33
+    },
+    {
+     "item": "fibreglass shells and finish, 901.7 m2",
+     "asked": 379000,
+     "opinions": [
+      220000.0,
+      250000.0,
+      379000
+     ],
+     "amount": 250000,
+     "reasons": [
+      "Repeated plain ride shells at ~$240/m2, not themed rockwork rates; $420/m2 is too high",
+      "$420/m2 for repeated fibreglass shells on a family ride is high; ~$280/m2 is more realistic."
+     ],
+     "spread": 0.64
+    },
+    {
+     "item": "fabric covers, 646 m2",
+     "asked": 59000,
+     "opinions": [
+      59000,
+      40000.0,
+      59000
+     ],
+     "amount": 59000,
+     "reasons": [
+      "$90/m2 for fabric covers is high for this ride type; ~$60/m2 suffices."
+     ],
+     "spread": 0.32
+    },
+    {
+     "item": "light fittings, 40 pcs",
+     "asked": 16000,
+     "opinions": [
+      16000,
+      16000,
+      16000
+     ],
+     "amount": 16000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "foundation, 387.6 m3",
+     "asked": 280000,
+     "opinions": [
+      280000,
+      200000.0,
+      280000
+     ],
+     "amount": 280000,
+     "reasons": [
+      "$720/m3 for foundations is high; ~$520/m3 including excavation is more typical."
+     ],
+     "spread": 0.29
+    },
+    {
+     "item": "control and safety system",
+     "asked": 270000,
+     "opinions": [
+      270000,
+      200000.0,
+      270000
+     ],
+     "amount": 270000,
+     "reasons": [
+      "$270k is high for a simple family-ride control/safety set; ~$200k is plausible."
+     ],
+     "spread": 0.26
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 207000,
+     "opinions": [
+      207000,
+      207000,
+      207000
+     ],
+     "amount": 207000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 275000,
+     "opinions": [
+      275000,
+      275000,
+      275000
+     ],
+     "amount": 275000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 275000,
+     "opinions": [
+      275000,
+      275000,
+      275000
+     ],
+     "amount": 275000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "wheel": {
+   "paid": 11060000,
+   "price": 11060000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 9163000,
+   "judged_total": 11060000,
+   "floor": 9162085,
+   "formula": 15270141,
+   "bill": 5554214,
+   "totals": [
+    9163000,
+    13060000,
+    11060000
+   ],
+   "disagreement": 0.35,
+   "disputed": [
+    "maker's package: factory assembly, freight, erection by the maker's crew, commissioning"
+   ],
+   "realism": 7.0,
+   "comments": [
+    "A coherent, source-backed estimate whose total sits plausibly at the low end of the range for a wheel of this size, with the maker's package line sensibly covering erection and freight.",
+    "Line-by-line amounts are individually plausible and sourced, but the maker's erection/commissioning package is understated, leaving the whole estimate well below what comparable wheels cost installed.",
+    "Line-by-line amounts are individually plausible, but the total is clearly underpriced against real rides of this size, and the catch-all maker's package line is the one that must grow."
+   ],
+   "lines": [
+    {
+     "item": "drive units, 4 pcs",
+     "asked": 993000,
+     "opinions": [
+      993000,
+      993000,
+      993000
+     ],
+     "amount": 993000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 96 seats",
+     "asked": 912000,
+     "opinions": [
+      912000,
+      912000,
+      912000
+     ],
+     "amount": 912000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "loading platform, 175.2 m2",
+     "asked": 158000,
+     "opinions": [
+      158000,
+      158000,
+      158000
+     ],
+     "amount": 158000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel structure, fabricated and erected, 134.9 t",
+     "asked": 837000,
+     "opinions": [
+      837000,
+      837000,
+      837000
+     ],
+     "amount": 837000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "timber structure, 47.9 m3",
+     "asked": 111000,
+     "opinions": [
+      111000,
+      111000,
+      111000
+     ],
+     "amount": 111000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 753.7 m2",
+     "asked": 317000,
+     "opinions": [
+      317000,
+      317000,
+      317000
+     ],
+     "amount": 317000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "glazing, 301.4 m2",
+     "asked": 196000,
+     "opinions": [
+      196000,
+      196000,
+      196000
+     ],
+     "amount": 196000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "light fittings, 48 pcs",
+     "asked": 19000,
+     "opinions": [
+      19000,
+      19000,
+      19000
+     ],
+     "amount": 19000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "foundation, 222.9 m3",
+     "asked": 161000,
+     "opinions": [
+      161000,
+      161000,
+      161000
+     ],
+     "amount": 161000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 476000,
+     "opinions": [
+      476000,
+      476000,
+      476000
+     ],
+     "amount": 476000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 376000,
+     "opinions": [
+      376000,
+      376000,
+      376000
+     ],
+     "amount": 376000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 502000,
+     "opinions": [
+      502000,
+      502000,
+      502000
+     ],
+     "amount": 502000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 502000,
+     "opinions": [
+      502000,
+      502000,
+      502000
+     ],
+     "amount": 502000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "maker's package: factory assembly, freight, erection by the maker's crew, commissioning",
+     "asked": 3603000,
+     "opinions": [
+      3603000,
+      7500000.0,
+      5500000.0
+     ],
+     "amount": 5500000,
+     "reasons": [
+      "The whole-ride comparators (Navy Pier, Seattle wheels, Aviktas) put an installed ~40 m wheel near $12-15M; the direct lines sum to ~$5.6M, so the maker's package of assembly, freight, erection and commissioning at only $3.6M leaves the total ($9.16M) far below the fitted $15.27M and below the 80% b…",
+      "The whole estimate lands at $9.16M, well below the fitted $15.27M and the real range $11.3-25.5M; comparable 42-61 m wheels cost $12-37M installed. The maker's package (factory assembly, freight, erection, commissioning) for a 40 m, 96-seat wheel is far more than $3.6M; raising it to about $5.5M br…"
+     ],
+     "spread": 0.71
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "light": {
+   "paid": 4066000,
+   "price": 4066000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 4066000,
+   "judged_total": 4066000,
+   "floor": 4058752,
+   "formula": 6291220,
+   "bill": 4058752,
+   "totals": [
+    4383000,
+    4066000,
+    4066000
+   ],
+   "disagreement": 0.08,
+   "disputed": [
+    "drive units, 1 pcs"
+   ],
+   "realism": 7.0,
+   "comments": [
+    "A coherent, source-supported estimate that is somewhat lean overall against the $6.29M formula, chiefly in the drive/catch system, but otherwise line-by-line plausible.",
+    "A coherent bottom-up estimate for a 67 m drop tower totalling $4.07M, at the low end but within the $4.66–10.51M band for comparable rides, with each line plausibly priced.",
+    "Line amounts are individually plausible and internally consistent, but the $4.07M total sits below the fitted $6.29M and the 4.66M lower quartile, so the whole estimate is somewhat optimistic for a 67 m tower."
+   ],
+   "lines": [
+    {
+     "item": "drive units, 1 pcs",
+     "asked": 383000,
+     "opinions": [
+      700000.0,
+      383000,
+      383000
+     ],
+     "amount": 383000,
+     "reasons": [
+      "The drive/catch system (winch or LSM drive plus magnetic braking on the carriage) is the heart of a 67 m drop tower and typically costs well over $0.4M; $383k is clearly too low for a 52.7 m drop at 25.7 m/s. The Falcon's Fury link proves nothing about a unit price."
+     ],
+     "spread": 0.83
+    },
+    {
+     "item": "seats with restraints, 24 seats",
+     "asked": 228000,
+     "opinions": [
+      228000,
+      228000,
+      228000
+     ],
+     "amount": 228000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "loading platform, 88.8 m2",
+     "asked": 80000,
+     "opinions": [
+      80000,
+      80000,
+      80000
+     ],
+     "amount": 80000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel structure, fabricated and erected, 155 t",
+     "asked": 961000,
+     "opinions": [
+      961000,
+      961000,
+      961000
+     ],
+     "amount": 961000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "timber structure, 14.4 m3",
+     "asked": 34000,
+     "opinions": [
+      34000,
+      34000,
+      34000
+     ],
+     "amount": 34000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 519.4 m2",
+     "asked": 219000,
+     "opinions": [
+      219000,
+      219000,
+      219000
+     ],
+     "amount": 219000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "glazing, 77.4 m2",
+     "asked": 51000,
+     "opinions": [
+      51000,
+      51000,
+      51000
+     ],
+     "amount": 51000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "[name] fittings, 1 pcs",
+     "asked": 1000,
+     "opinions": [
+      1000,
+      1000,
+      1000
+     ],
+     "amount": 1000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "foundation, 258.7 m3",
+     "asked": 187000,
+     "opinions": [
+      187000,
+      187000,
+      187000
+     ],
+     "amount": 187000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 913000,
+     "opinions": [
+      913000,
+      913000,
+      913000
+     ],
+     "amount": 913000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 275000,
+     "opinions": [
+      275000,
+      275000,
+      275000
+     ],
+     "amount": 275000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 367000,
+     "opinions": [
+      367000,
+      367000,
+      367000
+     ],
+     "amount": 367000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 367000,
+     "opinions": [
+      367000,
+      367000,
+      367000
+     ],
+     "amount": 367000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "anchor": {
+   "paid": 7327200,
+   "price": 7188000,
+   "change_orders": 139200,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 5472000,
+   "judged_total": 7188000,
+   "floor": 5471890,
+   "formula": 9119816,
+   "bill": 3683689,
+   "totals": [
+    7188000,
+    6888000,
+    8188000
+   ],
+   "disagreement": 0.18,
+   "disputed": [],
+   "realism": 6.0,
+   "comments": [
+    "Line-by-line allowances are individually plausible, but the total lands well below the $9.12M fitted benchmark, mainly because the maker's package line is underpriced.",
+    "A tidy, well-sourced bottom-up estimate, but the total lands about 40% under what comparable rides cost, with the maker's package line too lean.",
+    "Line-by-line allowances are individually plausible, but the whole comes in well under what comparable large pendulum rides cost, so the maker's package line is clearly understated."
+   ],
+   "lines": [
+    {
+     "item": "drive units, 2 pcs",
+     "asked": 773000,
+     "opinions": [
+      773000,
+      773000,
+      773000
+     ],
+     "amount": 773000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 32 seats",
+     "asked": 304000,
+     "opinions": [
+      304000,
+      304000,
+      304000
+     ],
+     "amount": 304000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "loading platform, 98.4 m2",
+     "asked": 89000,
+     "opinions": [
+      89000,
+      89000,
+      89000
+     ],
+     "amount": 89000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "steel structure, fabricated and erected, 89 t",
+     "asked": 552000,
+     "opinions": [
+      552000,
+      552000,
+      552000
+     ],
+     "amount": 552000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 113.8 m2",
+     "asked": 48000,
+     "opinions": [
+      48000,
+      48000,
+      48000
+     ],
+     "amount": 48000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "light fittings, 16 pcs",
+     "asked": 7000,
+     "opinions": [
+      7000,
+      7000,
+      7000
+     ],
+     "amount": 7000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "foundation, 141.2 m3",
+     "asked": 102000,
+     "opinions": [
+      102000,
+      102000,
+      102000
+     ],
+     "amount": 102000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 897000,
+     "opinions": [
+      897000,
+      897000,
+      897000
+     ],
+     "amount": 897000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 250000,
+     "opinions": [
+      250000,
+      250000,
+      250000
+     ],
+     "amount": 250000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 333000,
+     "opinions": [
+      333000,
+      333000,
+      333000
+     ],
+     "amount": 333000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 333000,
+     "opinions": [
+      333000,
+      333000,
+      333000
+     ],
+     "amount": 333000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "maker's package: factory assembly, freight, erection by the maker's crew, commissioning",
+     "asked": 1784000,
+     "opinions": [
+      3500000.0,
+      3200000.0,
+      4500000.0
+     ],
+     "amount": 3500000,
+     "reasons": [
+      "Freight, factory assembly, erection and commissioning for a 34 m machine ride typically add 60-100% on top of the ~$3.2M of hardware; $1.78M is too low against the $9.12M benchmark for comparable rides.",
+      "Assembly, freight, erection and commissioning at $1.78M leaves the whole ride at $5.47M, well below the $9.12M the real-ride fit predicts and below the $6.75M lower quartile; this catch-all line is the flexible one and should carry the shortfall, at roughly 85% of direct cost for a ride of this siz…",
+      "A 34 m pendulum-type ride with inversions compares to Aviktas (~$12M) and the formula (~$9.12M); with direct costs near $2.8M, the maker's package (assembly, freight, erection, commissioning) must carry the bulk of the ride price, and $1.78M leaves the total at $5.47M, well below the realistic $6.7…"
+     ],
+     "spread": 0.37
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  },
+  "theatre": {
+   "paid": 4833000,
+   "price": 4833000,
+   "change_orders": 0,
+   "how": "judged",
+   "held_by": null,
+   "own_total": 4833000,
+   "judged_total": 4833000,
+   "floor": 4828896,
+   "formula": 2571933,
+   "bill": 4828896,
+   "totals": [
+    4833000,
+    4833000,
+    4833000
+   ],
+   "disagreement": 0.0,
+   "disputed": [],
+   "realism": 7.0,
+   "comments": [
+    "Line amounts are individually plausible and the $4.83M total sits within the $1.90-4.30M band's upper reach for a 96-seat show ride, though it is well above the $2.57M fit, suggesting a mildly generous but defensible tender.",
+    "Line amounts are internally consistent and within the plausible band for a 96-seat show ride, though the $4.83M total sits above the $2.57M formula value and several sources are generic blogs rather than ride-specific pricing.",
+    "Line amounts are individually plausible for a 96-seat show ride and the $4.83M total sits within the $1.90-4.30M band's upper neighbourhood, though about 80% above the fitted $2.57M midpoint."
+   ],
+   "lines": [
+    {
+     "item": "drive units, 2 pcs",
+     "asked": 483000,
+     "opinions": [
+      483000,
+      483000,
+      483000
+     ],
+     "amount": 483000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "seats with restraints, 96 seats",
+     "asked": 912000,
+     "opinions": [
+      912000,
+      912000,
+      912000
+     ],
+     "amount": 912000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "loading platform, 175.2 m2",
+     "asked": 158000,
+     "opinions": [
+      158000,
+      158000,
+      158000
+     ],
+     "amount": 158000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "timber structure, 260.7 m3",
+     "asked": 600000,
+     "opinions": [
+      600000,
+      600000,
+      600000
+     ],
+     "amount": 600000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fibreglass shells and finish, 1977 m2",
+     "asked": 831000,
+     "opinions": [
+      831000,
+      831000,
+      831000
+     ],
+     "amount": 831000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "fabric covers, 396.8 m2",
+     "asked": 36000,
+     "opinions": [
+      36000,
+      36000,
+      36000
+     ],
+     "amount": 36000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "light fittings, 25 pcs",
+     "asked": 10000,
+     "opinions": [
+      10000,
+      10000,
+      10000
+     ],
+     "amount": 10000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "foundation, 195.1 m3",
+     "asked": 141000,
+     "opinions": [
+      141000,
+      141000,
+      141000
+     ],
+     "amount": 141000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "control and safety system",
+     "asked": 463000,
+     "opinions": [
+      463000,
+      463000,
+      463000
+     ],
+     "amount": 463000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "design and engineering (9 %)",
+     "asked": 327000,
+     "opinions": [
+      327000,
+      327000,
+      327000
+     ],
+     "amount": 327000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "site work, testing, permits (12 %)",
+     "asked": 436000,
+     "opinions": [
+      436000,
+      436000,
+      436000
+     ],
+     "amount": 436000,
+     "reasons": [],
+     "spread": 0.0
+    },
+    {
+     "item": "reserve for surprises (12 %)",
+     "asked": 436000,
+     "opinions": [
+      436000,
+      436000,
+      436000
+     ],
+     "amount": 436000,
+     "reasons": [],
+     "spread": 0.0
+    }
+   ],
+   "suspicious": [],
+   "broken": []
+  }
+ }
+}

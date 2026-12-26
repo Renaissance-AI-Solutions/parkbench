@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "item": "Steel coaster rail and ties, fabricated and erected, 305.5 t",
+   "cost": 4277000,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "305.5 t at $14,000/t. Ordinary building steel, fabricated and erected, is $3,500–$6,500/t (Richards Metal, 2026) and RSMeans structural steel was $2,721/t in October 2026. Coaster rail is bent, cambered and spliced to ride tolerances, so it is not wide-flange. Rail plus the columns below come to about $2,900 per foot of the 2,582 ft track, at the high end of the published $200–$3,000 per foot track band. Candymonium, a 210 ft B&M, used about 1,212 tons of steel on 4,636 ft; this ride is about half that steel and about half that length."
+  },
+  {
+   "item": "Steel support columns, fabricated and erected, 402.6 t",
+   "cost": 3220800,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "402.6 t at $8,000/t. Richards’ installed band for commercial packages is $3,500–$6,500/t; the extra is the height (columns reach a 52 m crest), coating, and crane picks, which their own erection range already runs to $2,000/t before the tall-work premium."
+  },
+  {
+   "item": "Concrete footings, 1,668.9 m3",
+   "cost": 1268364,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "1668.9 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Three trains, 18 cars, bodies and chassis",
+   "cost": 2790000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "18 cars at $155,000. Published train budgets for a full coaster run from $1 million to $12 million, with $4 million a stated average. Three 6-car trains (144 seats) sit under that average and above a single-train family coaster."
+  },
+  {
+   "item": "Seats and restraints, 144",
+   "cost": 403200,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "144 seats at $2,800, over-the-shoulder restraints and padding, separate from the car body so the car line is chassis and shell only."
+  },
+  {
+   "item": "Chain lift, 229.9 m, with drives",
+   "cost": 1494350,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "229.9 m at $6,500/m for chain, trough, motors and brakes at the crest. A lift of this length is a small share of a hyper coaster; the published full-project band for a large steel coaster is $10–60 million, average about $25 million."
+  },
+  {
+   "item": "Brake run, 81 m",
+   "cost": 972000,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "81 m at $12,000/m for magnetic brakes, sensors and the long final stop that brings the train into the station under 5.5 m/s."
+  },
+  {
+   "item": "Station platform and roof, 395.8 m2",
+   "cost": 771810,
+   "source": "https://professionalestimatingservices.com/commercial-construction-cost-per-square-foot/",
+   "note": "395.8 m2 at $1,950/m2, about $181 per square foot. A 2026 national 2–4 storey commercial building averages about $254/sf; a ride station is simpler than an office but more finished than a warehouse shell ($90–$155/sf)."
+  },
+  {
+   "item": "Lanterns along the lift, 14 fittings",
+   "cost": 12600,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "14 scenic lanterns at $900. They sit above the track so they dress the crest without adding a building."
+  },
+  {
+   "item": "Fibreglass moths, 137.4 m2",
+   "cost": 116790,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "137.4 m2 at $850/m2, six shells beside the lift. Scenic finish, not rockwork; coaster theming guides run from $100,000 to $4 million and this is the small end."
+  },
+  {
+   "item": "Control and safety system, one set",
+   "cost": 1700000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "Block control, PLCs, sensors and the operator desk. Ride-system and controls lines in published coaster budgets run into the millions; $1.7 million is a single-lift, no-inversion control package rather than a multi-launch one."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 1532422,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 9% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 681077,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 4% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 1702691,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 10% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

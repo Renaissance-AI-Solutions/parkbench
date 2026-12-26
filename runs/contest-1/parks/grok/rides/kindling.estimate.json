@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "item": "Steel launch-coaster rail and ties, fabricated and erected, 186.8 t",
+   "cost": 2615200,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "186.8 t at $14,000/t, the same specialty rail rate as Mothflight. Building steel at $3,500–$6,500/t would miss the bending and the launch tolerance. Track length is 486 m."
+  },
+  {
+   "item": "Steel support columns, fabricated and erected, 102.3 t",
+   "cost": 818400,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "102.3 t at $8,000/t. The crest is only 24 m, so this is closer to Richards’ installed commercial band ($3,500–$6,500/t) plus coating and a modest crane premium."
+  },
+  {
+   "item": "Concrete footings, 546.6 m3",
+   "cost": 415416,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "546.6 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Three trains, 18 cars, bodies and chassis",
+   "cost": 1980000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "18 cars at $110,000. Shorter cars than Mothflight (3 seats across, not 4). Still inside the published $1–12 million train range, nearer the low end because the fleet is three compact trains."
+  },
+  {
+   "item": "Seats and restraints, 108",
+   "cost": 270000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "108 seats at $2,500, lap-and-shoulder restraints."
+  },
+  {
+   "item": "LSM launch power, 2.9 MW",
+   "cost": 3190000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "2.9 MW at $1,100,000 per MW for stators, drives, energy storage and the launch controls. A chain lift on a ride this length would be well under $1 million; the launch is the premium, and published coaster budgets put propulsion and controls in a multi-million band. The 2.9 MW figure is the ride’s own launch rating."
+  },
+  {
+   "item": "Brake run, 74.9 m",
+   "cost": 898800,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "74.9 m at $12,000/m, magnetic brakes, same rate as the hyper coaster."
+  },
+  {
+   "item": "Station platform and roof, 351.7 m2",
+   "cost": 685815,
+   "source": "https://professionalestimatingservices.com/commercial-construction-cost-per-square-foot/",
+   "note": "351.7 m2 at $1,950/m2, about $181/sf, under the $254/sf 2026 office benchmark and above a bare warehouse."
+  },
+  {
+   "item": "Lanterns along the launch, 10 fittings",
+   "cost": 9000,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "10 scenic lanterns at $900, set beside the track above head height."
+  },
+  {
+   "item": "Fibreglass moths, 72.4 m2",
+   "cost": 61540,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "72.4 m2 at $850/m2, four shells. A small theming spend next to the published $100,000–$4 million theming range."
+  },
+  {
+   "item": "Control and safety system beyond the launch drives, one set",
+   "cost": 900000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "Block logic, sensors and the desk. Launch drives themselves are in the megawatt line."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 1065975,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 9% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 473767,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 4% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 1184417,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 10% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

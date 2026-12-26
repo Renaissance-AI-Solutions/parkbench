@@ -1,0 +1,70 @@
+{
+ "lines": [
+  {
+   "item": "Drive units, 4",
+   "cost": 128000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "4 drives at $32,000 for the swing rotation."
+  },
+  {
+   "item": "Seats, 32",
+   "cost": 38400,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "32 chairs at $1,200, including the chain hardware at each seat."
+  },
+  {
+   "item": "Loading platform, 98.4 m2",
+   "cost": 118080,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "98.4 m2 at $1,200/m2, about $111/sf."
+  },
+  {
+   "item": "Steel structure, fabricated and erected, 37.1 t",
+   "cost": 222600,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "37.1 t at $6,000/t, inside Richards’ $3,500–$6,500/t installed band. The tower is 12 m."
+  },
+  {
+   "item": "Concrete counterweight and hub, 62.8 m3",
+   "cost": 47728,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "62.8 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Fibreglass covers, 61.1 m2",
+   "cost": 39715,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "61.1 m2 at $650/m2."
+  },
+  {
+   "item": "Foundation, 198.9 m3",
+   "cost": 151164,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "198.9 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Control system, one set",
+   "cost": 85000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "Speed control and a restraint check."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 58148,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 7% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 24921,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 3% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 66455,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

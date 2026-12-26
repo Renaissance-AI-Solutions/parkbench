@@ -1,0 +1,76 @@
+{
+ "lines": [
+  {
+   "item": "Water channel, pumps and filters, 342.1 m",
+   "cost": 2736800,
+   "source": "https://engineering.usu.edu/cee/students/senior-projects/fall2023-spring2024/projects/the-log-lagoon-amusement-park-log-flume",
+   "note": "342.1 m at $8,000/m for the fibreglass flume, supports already counted separately, pumps and filtration. A Utah State student design priced a full 850 ft (259 m) log flume at $3,818,125, about $14,700 per metre all-in. This line is the channel and water works only; boats, station and lift are separate, and the finished ride lands near that all-in rate."
+  },
+  {
+   "item": "Steel columns, fabricated and erected, 7.4 t",
+   "cost": 48100,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "7.4 t at $6,500/t, Richards’ 2026 installed top. The flume crest is 13 m."
+  },
+  {
+   "item": "Concrete footings, 138 m3",
+   "cost": 104880,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "138 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Boats, 16",
+   "cost": 672000,
+   "source": "https://engineering.usu.edu/cee/students/senior-projects/fall2023-spring2024/projects/the-log-lagoon-amusement-park-log-flume",
+   "note": "16 boats at $42,000. The ride runs 16 boats to reach about 2,400 riders an hour; a small flume’s boat fleet is a fraction of the channel cost."
+  },
+  {
+   "item": "Seats, 128",
+   "cost": 64000,
+   "source": "https://engineering.usu.edu/cee/students/senior-projects/fall2023-spring2024/projects/the-log-lagoon-amusement-park-log-flume",
+   "note": "128 bench seats at $500. Flume boats use benches, not coaster restraints."
+  },
+  {
+   "item": "Boat lift, 48 m",
+   "cost": 216000,
+   "source": "https://engineering.usu.edu/cee/students/senior-projects/fall2023-spring2024/projects/the-log-lagoon-amusement-park-log-flume",
+   "note": "48 m at $4,500/m for the conveyor that climbs the 13 m lift."
+  },
+  {
+   "item": "Brakes and stop gates, 25 m",
+   "cost": 100000,
+   "source": "https://engineering.usu.edu/cee/students/senior-projects/fall2023-spring2024/projects/the-log-lagoon-amusement-park-log-flume",
+   "note": "25 m at $4,000/m where the boats enter the station."
+  },
+  {
+   "item": "Station platform and roof, 264.1 m2",
+   "cost": 396150,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "264.1 m2 at $1,500/m2, about $139/sf, inside the small industrial band."
+  },
+  {
+   "item": "Control and safety system, one set",
+   "cost": 300000,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "Boat spacing, lift and pump controls."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 371034,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 185517,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 4% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 371034,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

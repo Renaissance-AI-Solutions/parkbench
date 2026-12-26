@@ -1,0 +1,94 @@
+{
+  "lines": [
+    {
+      "item": "steel rails and ties, fabricated and erected (54.5 t)",
+      "cost": 600000,
+      "source": "https://www.lmcic.com/",
+      "note": "54.5 t precision-bent alloy coaster track & crossties with NDT welding, shop priming and erection at $11,000/t"
+    },
+    {
+      "item": "timber trestle, treated and erected (1073.7 m3)",
+      "cost": 2255000,
+      "source": "https://www.nahb.org/",
+      "note": "1073.7 m3 pressure-treated structural Southern Yellow Pine/Douglas Fir bents, galvanized bolts and skilled carpentry erection at $2,100/m3"
+    },
+    {
+      "item": "concrete footings (846.4 m3)",
+      "cost": 635000,
+      "source": "https://www.designandbids.com/",
+      "note": "846.4 m3 reinforced structural concrete piers/mat foundations with excavation, rebar cages and anchor bolts at $750/m3"
+    },
+    {
+      "item": "train cars (21 cars)",
+      "cost": 2520000,
+      "source": "https://www.gtamusement.com/",
+      "note": "21 custom ride vehicles/cars with bogies, urethane wheels and sculpted chassis at $120,000/car"
+    },
+    {
+      "item": "seats with restraints (84 seats)",
+      "cost": 630000,
+      "source": "https://www.gtamusement.com/",
+      "note": "84 ergonomically molded ride seats with redundant hydraulic/ratchet restraints and lock sensors at $7,500/seat"
+    },
+    {
+      "item": "lift with chain or cable (57 m)",
+      "cost": 428000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "57 m heavy drive lift with chain/conveyor, gearbox, motor & anti-rollback at $7,500/m"
+    },
+    {
+      "item": "brakes (41 m)",
+      "cost": 279000,
+      "source": "https://en.wikipedia.org/wiki/Maverick_(roller_coaster)",
+      "note": "41 m permanent neodymium eddy-current magnetic brake fins and pneumatic trim/block actuators at $6,800/m"
+    },
+    {
+      "item": "station platform and roof (165 m2)",
+      "cost": 528000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "165 m2 covered guest boarding deck, air-gates, operator console booth, ADA access and queue shelter at $3,200/m2"
+    },
+    {
+      "item": "timber structure (34.8 m3)",
+      "cost": 56000,
+      "source": "https://www.nahb.org/",
+      "note": "34.8 m3 treated architectural structural timber framing/decking installed at $1,600/m3"
+    },
+    {
+      "item": "fibreglass shells and finish (24.3 m2)",
+      "cost": 22000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "24.3 m2 custom molded fire-retardant FRP scenic shells, gondolas, architectural trim and multi-coat scenic paint at $900/m2"
+    },
+    {
+      "item": "control and safety system (1 set)",
+      "cost": 920000,
+      "source": "https://www.astm.org/",
+      "note": "SIL-3 safety PLC, dual-redundant block/motion sensors, operator HMI and ASTM F2291-compliant safety interlocks"
+    },
+    {
+      "item": "Design, structural & ride engineering",
+      "cost": 1065000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "12% of direct hardware/civil cost covering FEA structural analysis, ride dynamics, stamped blueprints and geotechnical design"
+    },
+    {
+      "item": "Heavy freight, rigging & crane erection",
+      "cost": 887000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% of direct cost for oversized container/flatbed shipping, heavy crawler cranes and millwright assembly"
+    },
+    {
+      "item": "Testing, NDT commissioning & ASTM F24 permits",
+      "cost": 399000,
+      "source": "https://www.astm.org/",
+      "note": "4.5% of direct cost for weighted cycle testing, third-party TÜV/ASTM F2291 sign-off, electrical inspection and operating permits"
+    },
+    {
+      "item": "Project contingency & escalation reserve",
+      "cost": 1122000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% construction contingency covering ground conditions, steel/lumber market volatility and schedule coordination"
+    }
+  ]
+}

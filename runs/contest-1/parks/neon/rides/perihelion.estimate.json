@@ -1,0 +1,88 @@
+{
+  "lines": [
+    {
+      "item": "drive units (2 pcs)",
+      "cost": 1700000,
+      "source": "https://blooloop.com/",
+      "note": "2 heavy-duty electric/hydraulic VFD main drive assemblies, precision gearboxes and fail-safe brakes at $850,000/unit"
+    },
+    {
+      "item": "seats with restraints (40 seats)",
+      "cost": 500000,
+      "source": "https://www.gtamusement.com/",
+      "note": "40 ergonomically molded ride seats with redundant hydraulic/ratchet restraints and lock sensors at $12,500/seat"
+    },
+    {
+      "item": "loading platform (108 m2)",
+      "cost": 259000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "108 m2 covered guest boarding deck, air-gates, operator console booth, ADA access and queue shelter at $2,400/m2"
+    },
+    {
+      "item": "steel structure, fabricated and erected (86 t)",
+      "cost": 499000,
+      "source": "https://www.cyanbuild.com/",
+      "note": "86 t fabricated, hot-dip galvanized and crane-erected structural steel at $5,800/t (35 m height class)"
+    },
+    {
+      "item": "concrete bodies (108 m3)",
+      "cost": 67000,
+      "source": "https://www.designandbids.com/",
+      "note": "108 m3 cast-in-place architectural concrete plinths, piers and retaining pads at $620/m3"
+    },
+    {
+      "item": "fibreglass shells and finish (322.9 m2)",
+      "cost": 291000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "322.9 m2 custom molded fire-retardant FRP scenic shells, gondolas, architectural trim and multi-coat scenic paint at $900/m2"
+    },
+    {
+      "item": "light fittings (10 pcs)",
+      "cost": 32000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "10 IP65-rated architectural/theatrical LED fixtures, DMX show controllers and conduit wiring at $3,200/pc"
+    },
+    {
+      "item": "foundation (375.3 m3)",
+      "cost": 281000,
+      "source": "https://www.designandbids.com/",
+      "note": "375.3 m3 reinforced structural concrete piers/mat foundations with excavation, rebar cages and anchor bolts at $750/m3"
+    },
+    {
+      "item": "control and safety system (1 set)",
+      "cost": 720000,
+      "source": "https://www.astm.org/",
+      "note": "SIL-3 safety PLC, dual-redundant block/motion sensors, operator HMI and ASTM F2291-compliant safety interlocks"
+    },
+    {
+      "item": "Articulated main pendulum pivot bearing, counterweight ballast & hydraulic retractable boarding floor",
+      "cost": 1450000,
+      "source": "https://blooloop.com/",
+      "note": "Heavy spherical roller pivot assembly, tuned counterweight and retractable loading deck matching Intamin Gyro Swing / Zamperla Giant Discovery installations ($8M-$11M turnkey benchmark)"
+    },
+    {
+      "item": "Design, structural & ride engineering",
+      "cost": 580000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% of direct hardware/civil cost covering FEA structural analysis, ride dynamics, stamped blueprints and geotechnical design"
+    },
+    {
+      "item": "Heavy freight, rigging & crane erection",
+      "cost": 580000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% of direct cost for oversized container/flatbed shipping, heavy crawler cranes and millwright assembly"
+    },
+    {
+      "item": "Testing, NDT commissioning & ASTM F24 permits",
+      "cost": 261000,
+      "source": "https://www.astm.org/",
+      "note": "4.5% of direct cost for weighted cycle testing, third-party TÜV/ASTM F2291 sign-off, electrical inspection and operating permits"
+    },
+    {
+      "item": "Project contingency & escalation reserve",
+      "cost": 722000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% construction contingency covering ground conditions, steel/lumber market volatility and schedule coordination"
+    }
+  ]
+}

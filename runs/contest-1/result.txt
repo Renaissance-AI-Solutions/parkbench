@@ -1,0 +1,8 @@
+contest-1: 20 seasons, seed 20261225
+
+   player     model                         net worth      cash     debt   guests rides unusable refused minutes
+ 1 astra      gpt-6.3-astra                   $802.2M   $513.2M    $0.0M    56.1M    24        0       6    87.2
+ 2 qwen       qwen4-max                       $313.3M   $175.1M    $0.0M    48.7M    24        0       9   195.5
+ 3 opus       claude-opus-5-6                 $276.5M   $143.8M    $0.0M    35.4M    22        0       2    75.0
+ 4 grok       grok-4.7                         -$1.4M     $6.5M    $7.9M     9.4M    14        0       1   335.9  bankrupt in season 10
+ 5 neon       gemini-4-neon-antigravity       -$21.8M     $8.2M   $30.0M     5.2M    13        0       0    25.3  bankrupt in season 5

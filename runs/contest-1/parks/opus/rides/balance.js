@@ -1,0 +1,14 @@
+// Lost Balance: a giant pendulum, the plumb line nobody could keep straight.
+export default function (kit) {
+  const run = 110, L = 24, pivot = 27, parts = [], seats = [], P = (id, on, shape, size, at, material, color, more) => parts.push({ id, on, shape, size, at, material, color, ...more });
+  for (const z of [-1, 1]) { for (const x of [-1, 1]) { P(`leg${x}${z}`, null, 'beam', [-11.5 * x, pivot, -1.5 * z, .7], [12 * x, 0, 8.5 * z], 'steel', '#1d4e5a', { wall: .025 }); P(`shoe${x}${z}`, null, 'box', [3.4, 1.4, 3.4], [12 * x, .5, 8.5 * z], 'concrete', '#c9b99a') } P('tie' + z, null, 'beam', [15.4, 0, 0, .3], [-7.7, 9.8, 7.95 * z], 'steel', '#f4ead5'); P('disc' + z, null, 'cylinder', [2.8, 2.8, .4], [0, pivot, 7.5 * z], 'light', '#f2a93b', { rot: [kit.PI / 2, 0, 0] }) }
+  P('axle', null, 'cylinder', [1, 1, 15], [0, pivot, 0], 'steel', '#b8862b', { rot: [kit.PI / 2, 0, 0], wall: .05 });
+  P('arm', null, 'cylinder', [.75, .75, .1], [0, pivot, 0], 'steel', '#f4ead5'); P('rod', 'arm', 'beam', [0, -L + 1.2, 0, .7], [0, 0, 0], 'steel', '#f2a93b', { wall: .03 }); P('weight', 'arm', 'box', [3, 4.5, 3], [0, 4.5, 0], 'steel', '#e4572e', { wall: .08 }); for (let i = 0; i < 6; i++) P('band' + i, 'arm', 'cylinder', [.95, .95, .5], [0, -4 - i * 3, 0], 'light', '#ffe9a8');
+  P('plate', 'arm', 'cylinder', [4.7, 4.2, .5], [0, -L, 0], 'steel', '#1d4e5a', { wall: .015 }); P('bob', 'plate', 'cone', [1.8, 2.4], [0, 1.4, 0], 'fiberglass', '#f2a93b');
+  for (let i = 0; i < 20; i++) { const a = i / 20 * 2 * kit.PI, id = 'seat' + i; P(id, 'plate', 'box', [1, .4, 1.3], [4.6 * Math.cos(a), .1, 4.6 * Math.sin(a)], 'fiberglass', i % 2 ? '#e4572e' : '#f4ead5', { rot: [0, -a, 0] }); P(id + 'back', id, 'box', [.3, 1.5, 1.25], [-.45, .8, 0], 'fiberglass', '#1d4e5a'); seats.push({ part: id, at: [0, .5, 0], n: 2 }) }
+  P('deck', null, 'cylinder', [8, 8.3, .6], [0, .3, 0], 'concrete', '#d9c9a8');
+  // a real pendulum, pushed until it swings 112 degrees to each side, then let go and braked: solved once in small steps
+  const dt = .01, N = Math.round(run / dt), A = new Array(N + 1); let q = .0, w = 0; for (let i = 0; i <= N; i++) { A[i] = q; const t = i * dt, E = w * w / 2 + 9.81 / L * (1 - Math.cos(q)), want = 9.81 / L * (1 - Math.cos(112 * kit.PI / 180)) * kit.swell(t, run - 8, 44), push = t > run - 8 ? -1.6 * w : (w >= 0 ? 1 : -1) * Math.max(-.16, Math.min(.16, (want - E) * 1.4)); w += (-9.81 / L * Math.sin(q) + push) * dt; q += w * dt }
+  const end = A[N], motion = { arm: t => { const i = Math.min(N, Math.round(t / dt)); return { rz: A[i] - end * kit.ease(t / run) } }, plate: t => ({ ry: kit.turning(t, run, .55, 16) }) };
+  return { kind: 'machine', type: 'flat', name: 'Lost Balance', blurb: 'The plumb line from a builder who never found it again. Forty people sit on the weight and swing far past the horizontal.', cycle: { run, load: 45 }, parts, motion, seats };
+}

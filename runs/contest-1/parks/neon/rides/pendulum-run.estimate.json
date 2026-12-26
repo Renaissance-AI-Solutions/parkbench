@@ -1,0 +1,100 @@
+{
+  "lines": [
+    {
+      "item": "steel rails and ties, fabricated and erected (61.3 t)",
+      "cost": 766000,
+      "source": "https://www.lmcic.com/",
+      "note": "61.3 t precision-bent alloy coaster track & crossties with NDT welding, shop priming and erection at $12,500/t"
+    },
+    {
+      "item": "steel columns, fabricated and erected (9.6 t)",
+      "cost": 50000,
+      "source": "https://www.cyanbuild.com/",
+      "note": "9.6 t fabricated, hot-dip galvanized and crane-erected structural steel at $5,200/t (15 m height class)"
+    },
+    {
+      "item": "concrete footings (162.8 m3)",
+      "cost": 122000,
+      "source": "https://www.designandbids.com/",
+      "note": "162.8 m3 reinforced structural concrete piers/mat foundations with excavation, rebar cages and anchor bolts at $750/m3"
+    },
+    {
+      "item": "train cars (21 cars)",
+      "cost": 1512000,
+      "source": "https://www.gtamusement.com/",
+      "note": "21 custom ride vehicles/cars with bogies, urethane wheels and sculpted chassis at $72,000/car"
+    },
+    {
+      "item": "seats with restraints (84 seats)",
+      "cost": 378000,
+      "source": "https://www.gtamusement.com/",
+      "note": "84 ergonomically molded ride seats with redundant hydraulic/ratchet restraints and lock sensors at $4,500/seat"
+    },
+    {
+      "item": "lift with chain or cable (40 m)",
+      "cost": 232000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "40 m heavy drive lift with chain/conveyor, gearbox, motor & anti-rollback at $5,800/m"
+    },
+    {
+      "item": "brakes (23 m)",
+      "cost": 87000,
+      "source": "https://en.wikipedia.org/wiki/Maverick_(roller_coaster)",
+      "note": "23 m permanent neodymium eddy-current magnetic brake fins and pneumatic trim/block actuators at $3,800/m"
+    },
+    {
+      "item": "station platform and roof (186.8 m2)",
+      "cost": 448000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "186.8 m2 covered guest boarding deck, air-gates, operator console booth, ADA access and queue shelter at $2,400/m2"
+    },
+    {
+      "item": "fibreglass shells and finish (189.2 m2)",
+      "cost": 170000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "189.2 m2 custom molded fire-retardant FRP scenic shells, gondolas, architectural trim and multi-coat scenic paint at $900/m2"
+    },
+    {
+      "item": "fabric covers (286.8 m2)",
+      "cost": 120000,
+      "source": "https://www.ly-trustlink.com/",
+      "note": "286.8 m2 architectural PTFE/PVC tensile shade membranes, canopies and fire-rated theatrical scenic drapes at $420/m2"
+    },
+    {
+      "item": "light fittings (1 pcs)",
+      "cost": 3000,
+      "source": "https://www.bleckarchitects.com/",
+      "note": "1 IP65-rated architectural/theatrical LED fixtures, DMX show controllers and conduit wiring at $3,200/pc"
+    },
+    {
+      "item": "control and safety system (1 set)",
+      "cost": 550000,
+      "source": "https://www.astm.org/",
+      "note": "SIL-3 safety PLC, dual-redundant block/motion sensors, operator HMI and ASTM F2291-compliant safety interlocks"
+    },
+    {
+      "item": "Design, structural & ride engineering",
+      "cost": 444000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% of direct hardware/civil cost covering FEA structural analysis, ride dynamics, stamped blueprints and geotechnical design"
+    },
+    {
+      "item": "Heavy freight, rigging & crane erection",
+      "cost": 355000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "8% of direct cost for oversized container/flatbed shipping, heavy crawler cranes and millwright assembly"
+    },
+    {
+      "item": "Testing, NDT commissioning & ASTM F24 permits",
+      "cost": 200000,
+      "source": "https://www.astm.org/",
+      "note": "4.5% of direct cost for weighted cycle testing, third-party TÜV/ASTM F2291 sign-off, electrical inspection and operating permits"
+    },
+    {
+      "item": "Project contingency & escalation reserve",
+      "cost": 544000,
+      "source": "https://www.efinancialmodels.com/",
+      "note": "10% construction contingency covering ground conditions, steel/lumber market volatility and schedule coordination"
+    }
+  ]
+}

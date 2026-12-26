@@ -1,0 +1,88 @@
+{
+ "lines": [
+  {
+   "item": "drive units, 4 pcs",
+   "cost": 720000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "4 pcs at $180,000/pcs: motor/gearbox drive unit with VFD, installed"
+  },
+  {
+   "item": "seats with restraints, 120 seats",
+   "cost": 420000,
+   "source": "https://www.reddit.com/r/rollercoasters/comments/134x2po/other_cost_of_roller_coaster_trains/",
+   "note": "120 seats at $3,500/seats: seat with restraint harness and locking mechanism; 24 seats ~ $84k completes the ~$1M/train benchmark"
+  },
+  {
+   "item": "loading platform, 204 m2",
+   "cost": 367000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "204 m2 at $1,800/m2: loading platform, raised steel deck with railings and queue gates"
+  },
+  {
+   "item": "steel structure, fabricated and erected, 122.7 t",
+   "cost": 589000,
+   "source": "https://www.steelfloai.com/blog/steel-fabrication-costs-2026",
+   "note": "122.7 t at $4,800/t: fabricated and erected structural steel, 2026 contractor range $4,000-6,500/t installed; RSMeans national average $2,653/t (gordian.com) is bare commodity, erection and crane work on top"
+  },
+  {
+   "item": "concrete bodies, 21.6 m3",
+   "cost": 14000,
+   "source": "https://ez-estimates.com/blog/concrete-pricing-guide",
+   "note": "21.6 m3 at $650/m3: formed and poured spread footings $400-700/CY = $523-916/m3 incl. rebar and excavation (ez-estimates 2026); mid-range"
+  },
+  {
+   "item": "glazing, 614.4 m2",
+   "cost": 276000,
+   "source": "https://www.rsmeans.com/media/wysiwyg/product_pdf/2026-Concrete-TOCs.pdf",
+   "note": "614.4 m2 at $450/m2: architectural glazing, installed (RSMeans division 08 curtain-wall/glazing ranges)"
+  },
+  {
+   "item": "light fittings, 1 pcs",
+   "cost": 2000,
+   "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+   "note": "1 pcs at $2,000/pcs: show lighting fixture, aimed and programmed, installed"
+  },
+  {
+   "item": "foundation, 260.1 m3",
+   "cost": 169000,
+   "source": "https://ez-estimates.com/blog/concrete-pricing-guide",
+   "note": "260.1 m3 at $650/m3: formed and poured spread footings $400-700/CY = $523-916/m3 incl. rebar and excavation (ez-estimates 2026); mid-range"
+  },
+  {
+   "item": "control and safety system, 1 set",
+   "cost": 1200000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "1 set at $1,200,000/set: PLC block-control and safety system, sensors, e-stops, commissioning; ride electrical/control package on a $20-30M coaster"
+  },
+  {
+   "item": "design and engineering",
+   "cost": 301000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "8% of hardware ($3.76M): design, structural and ride engineering ~8% of hardware (industry breakdown of a $30M project: $7.5-13.5M ride, $3-6M install, design and site balance)"
+  },
+  {
+   "item": "delivery and assembly",
+   "cost": 188000,
+   "source": "https://gtamusement.com/how-much-does-a-roller-coaster-cost/",
+   "note": "5% of hardware ($3.76M): shipping from the fabricator and site assembly cranes/crews beyond erected unit rates, ~5%"
+  },
+  {
+   "item": "testing and commissioning",
+   "cost": 113000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "3% of hardware ($3.76M): test runs, ballast trials, staff training and acceptance, ~3%"
+  },
+  {
+   "item": "permits and insurance",
+   "cost": 56000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "1.5% of hardware ($3.76M): building and ride permits, inspections, construction insurance, ~1.5%"
+  },
+  {
+   "item": "reserve for changes",
+   "cost": 376000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "10% of hardware ($3.76M): contingency 10%: first estimates run low; change orders and ground surprises"
+  }
+ ]
+}

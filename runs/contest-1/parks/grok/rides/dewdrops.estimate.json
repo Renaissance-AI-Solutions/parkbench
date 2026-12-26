@@ -1,0 +1,64 @@
+{
+ "lines": [
+  {
+   "item": "Drive units, 3",
+   "cost": 84000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "3 drives at $28,000: one for the platform and the cup spin. A small flat ride’s machinery, not a coaster."
+  },
+  {
+   "item": "Seats, 32",
+   "cost": 19200,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "32 seats at $600, benches in eight cups."
+  },
+  {
+   "item": "Loading platform, 98.4 m2",
+   "cost": 108240,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "98.4 m2 at $1,100/m2, about $102/sf."
+  },
+  {
+   "item": "Steel structure, fabricated and erected, 67.1 t",
+   "cost": 369050,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "67.1 t at $5,500/t, inside Richards’ $3,500–$6,500/t installed band. The tonnes are the platform, centre and cups as fabricated steel, which is why this is not a $100,000 carnival cup ride."
+  },
+  {
+   "item": "Fibreglass cups, 157.4 m2",
+   "cost": 102310,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "157.4 m2 at $650/m2, about $60/sf of cup shell."
+  },
+  {
+   "item": "Foundation, 76.6 m3",
+   "cost": 58216,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "76.6 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Control system, one set",
+   "cost": 65000,
+   "source": "https://www.thepricer.org/how-much-does-a-ferris-wheel-cost/",
+   "note": "Two-speed drive control and a stop."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 56421,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 7% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 24180,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 3% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 64481,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

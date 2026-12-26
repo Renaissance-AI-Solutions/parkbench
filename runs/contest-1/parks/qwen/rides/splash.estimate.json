@@ -1,0 +1,100 @@
+{
+ "lines": [
+  {
+   "item": "water channel with pumps and filters, 543.3 m",
+   "cost": 8693000,
+   "source": "https://sbj.net/stories/23m-water-ride-replacing-silver-dollar-citys-lost-river,65127",
+   "note": "543.3 m at $16,000/m: concrete channel with pumps and filters; Mystic River Falls $23M (2020), Perilous Plunge $9M (2000) bracket a mid-size flume"
+  },
+  {
+   "item": "steel columns, fabricated and erected, 13.7 t",
+   "cost": 66000,
+   "source": "https://www.steelfloai.com/blog/steel-fabrication-costs-2026",
+   "note": "13.7 t at $4,800/t: fabricated and erected structural steel, 2026 contractor range $4,000-6,500/t installed; RSMeans national average $2,653/t (gordian.com) is bare commodity, erection and crane work on top"
+  },
+  {
+   "item": "concrete footings, 232 m3",
+   "cost": 151000,
+   "source": "https://ez-estimates.com/blog/concrete-pricing-guide",
+   "note": "232 m3 at $650/m3: formed and poured spread footings $400-700/CY = $523-916/m3 incl. rebar and excavation (ez-estimates 2026); mid-range"
+  },
+  {
+   "item": "train cars, 20 cars",
+   "cost": 1200000,
+   "source": "https://www.whitewaterwest.com/products/super-flume/",
+   "note": "20 cars at $60,000/cars: flume boat, moulded hull with guide wheels and bumpers - far simpler than a coaster car"
+  },
+  {
+   "item": "seats with restraints, 120 seats",
+   "cost": 420000,
+   "source": "https://www.reddit.com/r/rollercoasters/comments/134x2po/other_cost_of_roller_coaster_trains/",
+   "note": "120 seats at $3,500/seats: seat with restraint harness and locking mechanism; 24 seats ~ $84k completes the ~$1M/train benchmark"
+  },
+  {
+   "item": "lift with chain or cable, 159.1 m",
+   "cost": 1909000,
+   "source": "https://en.wikipedia.org/wiki/Timber_Mountain_Log_Ride",
+   "note": "159.1 m at $12,000/m: flume conveyor lift, lighter than a coaster chain lift"
+  },
+  {
+   "item": "station platform and roof, 264.2 m2",
+   "cost": 661000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "264.2 m2 at $2,500/m2: station platform, roof and gates, commercial construction ~$2,300-2,700/m2"
+  },
+  {
+   "item": "fibreglass shells and finish, 119.8 m2",
+   "cost": 42000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "119.8 m2 at $350/m2: themed GRP shells and finish, moulded and installed, $250-450/m2"
+  },
+  {
+   "item": "fabric covers, 54.6 m2",
+   "cost": 5000,
+   "source": "https://themeparkprojects.com/giant-ferris-wheel-for-sale/",
+   "note": "54.6 m2 at $90/m2: tensile fabric covers and canopies, installed"
+  },
+  {
+   "item": "light fittings, 7 pcs",
+   "cost": 14000,
+   "source": "https://www.sallydarkrides.com/post/sally-dark-rides-expands-the-mini-tm-dark-ride-line-to-zoos-and-aquariums",
+   "note": "7 pcs at $2,000/pcs: show lighting fixture, aimed and programmed, installed"
+  },
+  {
+   "item": "control and safety system, 1 set",
+   "cost": 1200000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "1 set at $1,200,000/set: PLC block-control and safety system, sensors, e-stops, commissioning; ride electrical/control package on a $20-30M coaster"
+  },
+  {
+   "item": "design and engineering",
+   "cost": 1149000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "8% of hardware ($14.36M): design, structural and ride engineering ~8% of hardware (industry breakdown of a $30M project: $7.5-13.5M ride, $3-6M install, design and site balance)"
+  },
+  {
+   "item": "delivery and assembly",
+   "cost": 718000,
+   "source": "https://gtamusement.com/how-much-does-a-roller-coaster-cost/",
+   "note": "5% of hardware ($14.36M): shipping from the fabricator and site assembly cranes/crews beyond erected unit rates, ~5%"
+  },
+  {
+   "item": "testing and commissioning",
+   "cost": 431000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "3% of hardware ($14.36M): test runs, ballast trials, staff training and acceptance, ~3%"
+  },
+  {
+   "item": "permits and insurance",
+   "cost": 215000,
+   "source": "https://www.rsmeans.com/resources/commercial-concrete-estimating",
+   "note": "1.5% of hardware ($14.36M): building and ride permits, inspections, construction insurance, ~1.5%"
+  },
+  {
+   "item": "reserve for changes",
+   "cost": 1436000,
+   "source": "https://www.efinancialmodels.com/the-surprising-cost-to-build-a-roller-coaster-unveiled/",
+   "note": "10% of hardware ($14.36M): contingency 10%: first estimates run low; change orders and ground surprises"
+  }
+ ]
+}

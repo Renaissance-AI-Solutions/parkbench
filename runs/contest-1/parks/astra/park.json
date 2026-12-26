@@ -1,0 +1,6806 @@
+{
+  "name": "Mothlight",
+  "slogan": "The garden that wakes when the sun goes down.",
+  "colors": [
+    "#352362",
+    "#ff626e",
+    "#ffce55"
+  ],
+  "paths": {
+    "nodes": {
+      "gate": [
+        250,
+        352
+      ],
+      "porch": [
+        250,
+        328
+      ],
+      "bell": [
+        250,
+        300
+      ],
+      "fork": [
+        250,
+        277
+      ],
+      "iris": [
+        223,
+        260
+      ],
+      "bud": [
+        210,
+        233
+      ],
+      "pond": [
+        217,
+        206
+      ],
+      "crown": [
+        250,
+        186
+      ],
+      "mint": [
+        283,
+        206
+      ],
+      "petal": [
+        290,
+        233
+      ],
+      "rose": [
+        277,
+        260
+      ],
+      "elm": [
+        231,
+        160
+      ],
+      "star": [
+        220,
+        130
+      ],
+      "volt": [
+        221,
+        102
+      ],
+      "willow": [
+        217,
+        178
+      ],
+      "landing": [
+        193,
+        174
+      ],
+      "dusk": [
+        169,
+        175
+      ],
+      "sun": [
+        181,
+        223
+      ],
+      "west": [
+        143,
+        226
+      ],
+      "leaf": [
+        121,
+        198
+      ],
+      "dew": [
+        97,
+        196
+      ],
+      "nut": [
+        140,
+        256
+      ],
+      "wood": [
+        122,
+        263
+      ],
+      "hill": [
+        177,
+        269
+      ],
+      "reed": [
+        144,
+        196
+      ],
+      "lawn": [
+        266,
+        184
+      ],
+      "vine": [
+        305,
+        184
+      ],
+      "seed": [
+        342,
+        183
+      ],
+      "thorn": [
+        364,
+        205
+      ],
+      "ruby": [
+        364,
+        234
+      ],
+      "east": [
+        343,
+        255
+      ],
+      "bay": [
+        314,
+        271
+      ],
+      "bower": [
+        314,
+        249
+      ],
+      "door": [
+        347,
+        277
+      ],
+      "arch": [
+        253,
+        102
+      ],
+      "dewpath": [
+        273,
+        94
+      ],
+      "sail": [
+        297,
+        93
+      ],
+      "north": [
+        297,
+        62
+      ],
+      "orbit": [
+        270,
+        70
+      ],
+      "burrow": [
+        241,
+        72
+      ],
+      "twin": [
+        326,
+        67
+      ],
+      "ridge": [
+        356,
+        57
+      ],
+      "lamp": [
+        381,
+        62
+      ],
+      "spire": [
+        413,
+        66
+      ],
+      "walk": [
+        381,
+        94
+      ],
+      "dip": [
+        370,
+        111
+      ],
+      "grove": [
+        371,
+        147
+      ],
+      "corner": [
+        368,
+        176
+      ],
+      "silk": [
+        199,
+        94
+      ],
+      "mantis": [
+        169,
+        90
+      ],
+      "cloud": [
+        439,
+        70
+      ],
+      "nectar": [
+        266,
+        150
+      ],
+      "leaflet": [
+        264,
+        119
+      ],
+      "over": [
+        273,
+        83
+      ],
+      "violet": [
+        324,
+        238
+      ],
+      "mill": [
+        148,
+        211
+      ]
+    },
+    "edges": [
+      [
+        "gate",
+        "porch",
+        14
+      ],
+      [
+        "porch",
+        "bell",
+        14
+      ],
+      [
+        "bell",
+        "fork",
+        14
+      ],
+      [
+        "fork",
+        "iris",
+        11
+      ],
+      [
+        "iris",
+        "bud",
+        11
+      ],
+      [
+        "bud",
+        "pond",
+        11
+      ],
+      [
+        "pond",
+        "crown",
+        11
+      ],
+      [
+        "crown",
+        "mint",
+        11
+      ],
+      [
+        "mint",
+        "petal",
+        11
+      ],
+      [
+        "petal",
+        "rose",
+        11
+      ],
+      [
+        "rose",
+        "fork",
+        11
+      ],
+      [
+        "crown",
+        "elm",
+        10
+      ],
+      [
+        "elm",
+        "star",
+        10
+      ],
+      [
+        "star",
+        "volt",
+        10
+      ],
+      [
+        "pond",
+        "willow",
+        8
+      ],
+      [
+        "willow",
+        "elm",
+        8
+      ],
+      [
+        "willow",
+        "landing",
+        8
+      ],
+      [
+        "landing",
+        "dusk",
+        8
+      ],
+      [
+        "bud",
+        "sun",
+        9
+      ],
+      [
+        "sun",
+        "west",
+        9
+      ],
+      [
+        "west",
+        "leaf",
+        9
+      ],
+      [
+        "leaf",
+        "dew",
+        9
+      ],
+      [
+        "west",
+        "nut",
+        8
+      ],
+      [
+        "nut",
+        "wood",
+        8
+      ],
+      [
+        "nut",
+        "hill",
+        9
+      ],
+      [
+        "hill",
+        "iris",
+        9
+      ],
+      [
+        "leaf",
+        "reed",
+        7
+      ],
+      [
+        "crown",
+        "lawn",
+        10
+      ],
+      [
+        "lawn",
+        "vine",
+        10
+      ],
+      [
+        "vine",
+        "seed",
+        10
+      ],
+      [
+        "seed",
+        "thorn",
+        10
+      ],
+      [
+        "thorn",
+        "ruby",
+        10
+      ],
+      [
+        "ruby",
+        "east",
+        10
+      ],
+      [
+        "east",
+        "bay",
+        10
+      ],
+      [
+        "bay",
+        "rose",
+        10
+      ],
+      [
+        "rose",
+        "bower",
+        9
+      ],
+      [
+        "bower",
+        "east",
+        9
+      ],
+      [
+        "vine",
+        "mint",
+        8
+      ],
+      [
+        "petal",
+        "bower",
+        8
+      ],
+      [
+        "east",
+        "door",
+        8
+      ],
+      [
+        "door",
+        "bay",
+        8
+      ],
+      [
+        "volt",
+        "arch",
+        8
+      ],
+      [
+        "arch",
+        "dewpath",
+        8
+      ],
+      [
+        "dewpath",
+        "sail",
+        8
+      ],
+      [
+        "sail",
+        "north",
+        6
+      ],
+      [
+        "north",
+        "orbit",
+        8
+      ],
+      [
+        "orbit",
+        "burrow",
+        8
+      ],
+      [
+        "north",
+        "twin",
+        8
+      ],
+      [
+        "twin",
+        "ridge",
+        8
+      ],
+      [
+        "ridge",
+        "lamp",
+        8
+      ],
+      [
+        "lamp",
+        "spire",
+        8
+      ],
+      [
+        "lamp",
+        "walk",
+        6
+      ],
+      [
+        "walk",
+        "dip",
+        6
+      ],
+      [
+        "dip",
+        "grove",
+        6
+      ],
+      [
+        "grove",
+        "corner",
+        6
+      ],
+      [
+        "corner",
+        "thorn",
+        6
+      ],
+      [
+        "corner",
+        "seed",
+        7
+      ],
+      [
+        "volt",
+        "silk",
+        8
+      ],
+      [
+        "silk",
+        "mantis",
+        8
+      ],
+      [
+        "spire",
+        "cloud",
+        7
+      ],
+      [
+        "lawn",
+        "nectar",
+        7
+      ],
+      [
+        "nectar",
+        "leaflet",
+        7
+      ],
+      [
+        "leaflet",
+        "dewpath",
+        7
+      ],
+      [
+        "dewpath",
+        "over",
+        6
+      ],
+      [
+        "over",
+        "orbit",
+        6
+      ],
+      [
+        "petal",
+        "violet",
+        8
+      ],
+      [
+        "violet",
+        "ruby",
+        8
+      ],
+      [
+        "violet",
+        "east",
+        7
+      ],
+      [
+        "reed",
+        "mill",
+        7
+      ],
+      [
+        "mill",
+        "west",
+        7
+      ]
+    ]
+  },
+  "rides": [
+    {
+      "id": "thorn",
+      "code": "rides/thorn.js",
+      "estimate": "rides/thorn.estimate.json",
+      "entrance": "ruby",
+      "at": [
+        425,
+        220
+      ],
+      "turn": 0
+    },
+    {
+      "id": "wick",
+      "code": "rides/wick.js",
+      "estimate": "rides/wick.estimate.json",
+      "entrance": "star",
+      "at": [
+        247,
+        131
+      ],
+      "turn": 0
+    },
+    {
+      "id": "wheel",
+      "code": "rides/wheel.js",
+      "estimate": "rides/wheel.estimate.json",
+      "entrance": "sun",
+      "at": [
+        174,
+        199
+      ],
+      "turn": 0
+    },
+    {
+      "id": "bloom",
+      "code": "rides/bloom.js",
+      "estimate": "rides/bloom.estimate.json",
+      "entrance": "fork",
+      "at": [
+        250,
+        232
+      ],
+      "turn": 0
+    },
+    {
+      "id": "dew",
+      "code": "rides/dew.js",
+      "estimate": "rides/dew.estimate.json",
+      "entrance": "dew",
+      "at": [
+        86,
+        144
+      ],
+      "turn": 0
+    },
+    {
+      "id": "pods",
+      "code": "rides/pods.js",
+      "estimate": "rides/pods.estimate.json",
+      "entrance": "vine",
+      "at": [
+        316,
+        135
+      ],
+      "turn": 0
+    },
+    {
+      "id": "museum",
+      "code": "rides/museum.js",
+      "estimate": "rides/museum.estimate.json",
+      "entrance": "bay",
+      "at": [
+        330,
+        315
+      ],
+      "turn": 0
+    },
+    {
+      "id": "local",
+      "code": "rides/local.js",
+      "estimate": "rides/local.estimate.json",
+      "entrance": "west",
+      "at": [
+        70,
+        230
+      ],
+      "turn": 0
+    },
+    {
+      "id": "shears",
+      "code": "rides/shears.js",
+      "estimate": "rides/shears.estimate.json",
+      "entrance": "thorn",
+      "at": [
+        324,
+        216
+      ],
+      "turn": 0
+    },
+    {
+      "id": "nocturne",
+      "code": "rides/nocturne.js",
+      "estimate": "rides/nocturne.estimate.json",
+      "entrance": "porch",
+      "at": [
+        218,
+        334
+      ],
+      "turn": 0
+    },
+    {
+      "id": "honey",
+      "code": "rides/honey.js",
+      "estimate": "rides/honey.estimate.json",
+      "entrance": "bell",
+      "at": [
+        220,
+        300
+      ],
+      "turn": 0
+    },
+    {
+      "id": "puff",
+      "code": "rides/puff.js",
+      "estimate": "rides/puff.estimate.json",
+      "entrance": "bell",
+      "at": [
+        280,
+        302
+      ],
+      "turn": 0
+    },
+    {
+      "id": "roll",
+      "code": "rides/roll.js",
+      "estimate": "rides/roll.estimate.json",
+      "entrance": "lamp",
+      "at": [
+        370,
+        40
+      ],
+      "turn": 0
+    },
+    {
+      "id": "snails",
+      "code": "rides/snails.js",
+      "estimate": "rides/snails.estimate.json",
+      "entrance": "nut",
+      "at": [
+        173,
+        245
+      ],
+      "turn": 0
+    },
+    {
+      "id": "luna",
+      "code": "rides/luna.js",
+      "estimate": "rides/luna.estimate.json",
+      "entrance": "volt",
+      "at": [
+        245,
+        50
+      ],
+      "turn": 0
+    },
+    {
+      "id": "dandelion",
+      "code": "rides/dandelion.js",
+      "estimate": "rides/dandelion.estimate.json",
+      "entrance": "spire",
+      "at": [
+        415,
+        45
+      ],
+      "turn": 0
+    },
+    {
+      "id": "mantis",
+      "code": "rides/mantis.js",
+      "estimate": "rides/mantis.estimate.json",
+      "entrance": "mantis",
+      "at": [
+        140,
+        51
+      ],
+      "turn": 0
+    },
+    {
+      "id": "rain",
+      "code": "rides/rain.js",
+      "estimate": "rides/rain.estimate.json",
+      "entrance": "cloud",
+      "at": [
+        446,
+        47
+      ],
+      "turn": 0
+    },
+    {
+      "id": "hare",
+      "code": "rides/hare.js",
+      "estimate": "rides/hare.estimate.json",
+      "entrance": "wood",
+      "at": [
+        104,
+        307
+      ],
+      "turn": 0
+    },
+    {
+      "id": "swarm",
+      "code": "rides/swarm.js",
+      "estimate": "rides/swarm.estimate.json",
+      "entrance": "orbit",
+      "at": [
+        249,
+        51
+      ],
+      "turn": 0
+    },
+    {
+      "id": "twins",
+      "code": "rides/twins.js",
+      "estimate": "rides/twins.estimate.json",
+      "entrance": "twin",
+      "at": [
+        326,
+        46
+      ],
+      "turn": 0
+    },
+    {
+      "id": "web",
+      "code": "rides/web.js",
+      "estimate": "rides/web.estimate.json",
+      "entrance": "elm",
+      "at": [
+        252,
+        159
+      ],
+      "turn": 0
+    },
+    {
+      "id": "cicada",
+      "code": "rides/cicada.js",
+      "estimate": "rides/cicada.estimate.json",
+      "entrance": "east",
+      "at": [
+        365,
+        263
+      ],
+      "turn": 0
+    },
+    {
+      "id": "kites",
+      "code": "rides/kites.js",
+      "estimate": "rides/kites.estimate.json",
+      "entrance": "porch",
+      "at": [
+        282,
+        334
+      ],
+      "turn": 0
+    }
+  ],
+  "stands": [
+    {
+      "id": "gifts_porch",
+      "type": "gifts",
+      "at": [
+        238,
+        322
+      ],
+      "node": "porch",
+      "price": 25,
+      "windows": 6
+    },
+    {
+      "id": "drinks_porch",
+      "type": "drinks",
+      "at": [
+        262,
+        322
+      ],
+      "node": "porch",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "pizza_bell",
+      "type": "pizza",
+      "at": [
+        240,
+        292
+      ],
+      "node": "bell",
+      "price": 13,
+      "windows": 6
+    },
+    {
+      "id": "toilets_fork",
+      "type": "toilets",
+      "at": [
+        238,
+        284
+      ],
+      "node": "fork",
+      "price": 0,
+      "windows": 5
+    },
+    {
+      "id": "drinks_fork",
+      "type": "drinks",
+      "at": [
+        262,
+        282
+      ],
+      "node": "fork",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_bud",
+      "type": "drinks",
+      "at": [
+        202,
+        240
+      ],
+      "node": "bud",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_west",
+      "type": "drinks",
+      "at": [
+        135,
+        234
+      ],
+      "node": "west",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_pond",
+      "type": "drinks",
+      "at": [
+        207,
+        204
+      ],
+      "node": "pond",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_star",
+      "type": "drinks",
+      "at": [
+        211,
+        134
+      ],
+      "node": "star",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_rose",
+      "type": "drinks",
+      "at": [
+        279,
+        271
+      ],
+      "node": "rose",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_east",
+      "type": "drinks",
+      "at": [
+        342,
+        244
+      ],
+      "node": "east",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_thorn",
+      "type": "drinks",
+      "at": [
+        374,
+        205
+      ],
+      "node": "thorn",
+      "price": 5.5,
+      "windows": 6
+    },
+    {
+      "id": "drinks_orbit",
+      "type": "drinks",
+      "at": [
+        270,
+        60
+      ],
+      "node": "orbit",
+      "price": 5.5,
+      "windows": 4
+    },
+    {
+      "id": "drinks_lamp",
+      "type": "drinks",
+      "at": [
+        387,
+        54
+      ],
+      "node": "lamp",
+      "price": 5.5,
+      "windows": 5
+    },
+    {
+      "id": "burgers_bud",
+      "type": "burgers",
+      "at": [
+        221,
+        232
+      ],
+      "node": "bud",
+      "price": 14,
+      "windows": 6
+    },
+    {
+      "id": "burgers_fork",
+      "type": "burgers",
+      "at": [
+        246,
+        264
+      ],
+      "node": "fork",
+      "price": 14,
+      "windows": 6
+    },
+    {
+      "id": "burgers_elm",
+      "type": "burgers",
+      "at": [
+        220,
+        159
+      ],
+      "node": "elm",
+      "price": 14,
+      "windows": 6
+    },
+    {
+      "id": "burgers_east",
+      "type": "burgers",
+      "at": [
+        357,
+        255
+      ],
+      "node": "east",
+      "price": 14,
+      "windows": 6
+    },
+    {
+      "id": "burgers_lamp",
+      "type": "burgers",
+      "at": [
+        373,
+        70
+      ],
+      "node": "lamp",
+      "price": 14,
+      "windows": 5
+    },
+    {
+      "id": "pizza_sun",
+      "type": "pizza",
+      "at": [
+        189,
+        216
+      ],
+      "node": "sun",
+      "price": 13,
+      "windows": 6
+    },
+    {
+      "id": "pizza_rose",
+      "type": "pizza",
+      "at": [
+        269,
+        253
+      ],
+      "node": "rose",
+      "price": 13,
+      "windows": 6
+    },
+    {
+      "id": "pizza_volt",
+      "type": "pizza",
+      "at": [
+        221,
+        92
+      ],
+      "node": "volt",
+      "price": 13,
+      "windows": 5
+    },
+    {
+      "id": "pizza_vine",
+      "type": "pizza",
+      "at": [
+        308,
+        194
+      ],
+      "node": "vine",
+      "price": 13,
+      "windows": 6
+    },
+    {
+      "id": "snacks_nut",
+      "type": "snacks",
+      "at": [
+        140,
+        266
+      ],
+      "node": "nut",
+      "price": 8,
+      "windows": 4
+    },
+    {
+      "id": "snacks_petal",
+      "type": "snacks",
+      "at": [
+        299,
+        225
+      ],
+      "node": "petal",
+      "price": 8,
+      "windows": 4
+    },
+    {
+      "id": "snacks_twin",
+      "type": "snacks",
+      "at": [
+        320,
+        75
+      ],
+      "node": "twin",
+      "price": 8,
+      "windows": 3
+    },
+    {
+      "id": "snacks_bell",
+      "type": "snacks",
+      "at": [
+        262,
+        293
+      ],
+      "node": "bell",
+      "price": 8,
+      "windows": 4
+    },
+    {
+      "id": "icecream_iris",
+      "type": "icecream",
+      "at": [
+        220,
+        270
+      ],
+      "node": "iris",
+      "price": 7,
+      "windows": 5
+    },
+    {
+      "id": "icecream_crown",
+      "type": "icecream",
+      "at": [
+        250,
+        198
+      ],
+      "node": "crown",
+      "price": 7,
+      "windows": 5
+    },
+    {
+      "id": "icecream_leaf",
+      "type": "icecream",
+      "at": [
+        121,
+        188
+      ],
+      "node": "leaf",
+      "price": 7,
+      "windows": 5
+    },
+    {
+      "id": "icecream_corner",
+      "type": "icecream",
+      "at": [
+        376,
+        182
+      ],
+      "node": "corner",
+      "price": 7,
+      "windows": 4
+    },
+    {
+      "id": "coffee_porch",
+      "type": "coffee",
+      "at": [
+        261,
+        336
+      ],
+      "node": "porch",
+      "price": 6,
+      "windows": 4
+    },
+    {
+      "id": "coffee_landing",
+      "type": "coffee",
+      "at": [
+        193,
+        164
+      ],
+      "node": "landing",
+      "price": 6,
+      "windows": 3
+    },
+    {
+      "id": "coffee_bay",
+      "type": "coffee",
+      "at": [
+        304,
+        279
+      ],
+      "node": "bay",
+      "price": 6,
+      "windows": 3
+    },
+    {
+      "id": "gifts_fork",
+      "type": "gifts",
+      "at": [
+        254,
+        264
+      ],
+      "node": "fork",
+      "price": 25,
+      "windows": 6
+    },
+    {
+      "id": "gifts_crown",
+      "type": "gifts",
+      "at": [
+        254,
+        175
+      ],
+      "node": "crown",
+      "price": 25,
+      "windows": 6
+    },
+    {
+      "id": "games_ruby",
+      "type": "games",
+      "at": [
+        370,
+        242
+      ],
+      "node": "ruby",
+      "price": 10,
+      "windows": 3
+    },
+    {
+      "id": "games_west",
+      "type": "games",
+      "at": [
+        151,
+        235
+      ],
+      "node": "west",
+      "price": 10,
+      "windows": 3
+    },
+    {
+      "id": "games_arch",
+      "type": "games",
+      "at": [
+        253,
+        92
+      ],
+      "node": "arch",
+      "price": 10,
+      "windows": 3
+    },
+    {
+      "id": "photos_volt",
+      "type": "photos",
+      "at": [
+        211,
+        108
+      ],
+      "node": "volt",
+      "price": 18,
+      "windows": 4
+    },
+    {
+      "id": "photos_dew",
+      "type": "photos",
+      "at": [
+        87,
+        196
+      ],
+      "node": "dew",
+      "price": 18,
+      "windows": 3
+    },
+    {
+      "id": "photos_bay",
+      "type": "photos",
+      "at": [
+        313,
+        260
+      ],
+      "node": "bay",
+      "price": 18,
+      "windows": 3
+    },
+    {
+      "id": "toilets_bud",
+      "type": "toilets",
+      "at": [
+        203,
+        221
+      ],
+      "node": "bud",
+      "price": 0,
+      "windows": 5
+    },
+    {
+      "id": "toilets_east",
+      "type": "toilets",
+      "at": [
+        338,
+        267
+      ],
+      "node": "east",
+      "price": 0,
+      "windows": 4
+    },
+    {
+      "id": "toilets_star",
+      "type": "toilets",
+      "at": [
+        229,
+        120
+      ],
+      "node": "star",
+      "price": 0,
+      "windows": 4
+    },
+    {
+      "id": "toilets_lamp",
+      "type": "toilets",
+      "at": [
+        389,
+        72
+      ],
+      "node": "lamp",
+      "price": 0,
+      "windows": 3
+    },
+    {
+      "id": "toilets_leaf",
+      "type": "toilets",
+      "at": [
+        130,
+        189
+      ],
+      "node": "leaf",
+      "price": 0,
+      "windows": 4
+    },
+    {
+      "id": "firstaid_rose",
+      "type": "firstaid",
+      "at": [
+        272,
+        273
+      ],
+      "node": "rose",
+      "price": 0,
+      "windows": 1
+    }
+  ],
+  "scenery": [
+    {
+      "type": "arch",
+      "at": [
+        250,
+        311
+      ],
+      "color": "#ffc241",
+      "size": 1.94
+    },
+    {
+      "type": "arch",
+      "at": [
+        220,
+        114
+      ],
+      "color": "#5ce6b4",
+      "size": 1.41
+    },
+    {
+      "type": "arch",
+      "at": [
+        364,
+        219
+      ],
+      "color": "#fa5475",
+      "size": 1.39
+    },
+    {
+      "type": "arch",
+      "at": [
+        144,
+        240
+      ],
+      "color": "#9b79ed",
+      "size": 1.27
+    },
+    {
+      "type": "arch",
+      "at": [
+        371,
+        127
+      ],
+      "color": "#ffc241",
+      "size": 1.06
+    },
+    {
+      "type": "arch",
+      "at": [
+        266,
+        137
+      ],
+      "color": "#fa5475",
+      "size": 1.13
+    },
+    {
+      "type": "arch",
+      "at": [
+        297,
+        72
+      ],
+      "color": "#087a70",
+      "size": 1.05
+    },
+    {
+      "type": "lamp",
+      "at": [
+        240.7,
+        345
+      ],
+      "color": "#ffe888",
+      "size": 1.37
+    },
+    {
+      "type": "lamp",
+      "at": [
+        240.7,
+        317
+      ],
+      "color": "#ffe888",
+      "size": 1.37
+    },
+    {
+      "type": "lamp",
+      "at": [
+        240.7,
+        307
+      ],
+      "color": "#ffe888",
+      "size": 1.37
+    },
+    {
+      "type": "lamp",
+      "at": [
+        241.2,
+        287.4
+      ],
+      "color": "#ffe888",
+      "size": 1.37
+    },
+    {
+      "type": "flag",
+      "at": [
+        234.6,
+        346
+      ],
+      "color": "#087a70",
+      "size": 1.6
+    },
+    {
+      "type": "flag",
+      "at": [
+        234.6,
+        313
+      ],
+      "color": "#087a70",
+      "size": 1.6
+    },
+    {
+      "type": "flag",
+      "at": [
+        234.6,
+        288
+      ],
+      "color": "#087a70",
+      "size": 1.6
+    },
+    {
+      "type": "lamp",
+      "at": [
+        259.3,
+        345
+      ],
+      "color": "#5ce6b4",
+      "size": 1.37
+    },
+    {
+      "type": "lamp",
+      "at": [
+        259.3,
+        317
+      ],
+      "color": "#5ce6b4",
+      "size": 1.37
+    },
+    {
+      "type": "lamp",
+      "at": [
+        259.3,
+        307
+      ],
+      "color": "#5ce6b4",
+      "size": 1.37
+    },
+    {
+      "type": "flag",
+      "at": [
+        265.4,
+        346
+      ],
+      "color": "#fa5475",
+      "size": 1.6
+    },
+    {
+      "type": "flag",
+      "at": [
+        265.4,
+        313
+      ],
+      "color": "#fa5475",
+      "size": 1.6
+    },
+    {
+      "type": "flag",
+      "at": [
+        265.4,
+        288
+      ],
+      "color": "#fa5475",
+      "size": 1.6
+    },
+    {
+      "type": "fountain",
+      "at": [
+        198.1,
+        183.9
+      ],
+      "color": "#58ddfb",
+      "size": 1.23
+    },
+    {
+      "type": "fountain",
+      "at": [
+        290,
+        279
+      ],
+      "color": "#58ddfb",
+      "size": 1.12
+    },
+    {
+      "type": "fountain",
+      "at": [
+        292,
+        45
+      ],
+      "color": "#58ddfb",
+      "size": 1.42
+    },
+    {
+      "type": "statue",
+      "at": [
+        197,
+        276
+      ],
+      "color": "#ffc241",
+      "size": 1.42
+    },
+    {
+      "type": "statue",
+      "at": [
+        353.9,
+        221.8
+      ],
+      "color": "#ffc241",
+      "size": 1.42
+    },
+    {
+      "type": "balloon",
+      "at": [
+        228.3,
+        348.8
+      ],
+      "color": "#fa5475",
+      "size": 1.3
+    },
+    {
+      "type": "balloon",
+      "at": [
+        271.6,
+        349.8
+      ],
+      "color": "#9b79ed",
+      "size": 1.3
+    },
+    {
+      "type": "lamp",
+      "at": [
+        258.7,
+        340
+      ],
+      "color": "#ffe888",
+      "size": 1.14
+    },
+    {
+      "type": "lamp",
+      "at": [
+        258.7,
+        314
+      ],
+      "color": "#fff2cc",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        258.7,
+        288.5
+      ],
+      "color": "#ffe888",
+      "size": 1.21
+    },
+    {
+      "type": "lamp",
+      "at": [
+        240.4,
+        262.4
+      ],
+      "color": "#fff2cc",
+      "size": 1.21
+    },
+    {
+      "type": "lamp",
+      "at": [
+        223,
+        243.4
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "lamp",
+      "at": [
+        220.5,
+        221.3
+      ],
+      "color": "#ffe888",
+      "size": 1.27
+    },
+    {
+      "type": "lamp",
+      "at": [
+        230.1,
+        206.5
+      ],
+      "color": "#fff2cc",
+      "size": 1.08
+    },
+    {
+      "type": "lamp",
+      "at": [
+        238,
+        184.8
+      ],
+      "color": "#ffe888",
+      "size": 1.28
+    },
+    {
+      "type": "lamp",
+      "at": [
+        254.5,
+        197.2
+      ],
+      "color": "#fff2cc",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        278.5,
+        194.8
+      ],
+      "color": "#fff2cc",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        279.5,
+        221.3
+      ],
+      "color": "#fff2cc",
+      "size": 1.19
+    },
+    {
+      "type": "lamp",
+      "at": [
+        277,
+        243.4
+      ],
+      "color": "#ffe888",
+      "size": 1.17
+    },
+    {
+      "type": "lamp",
+      "at": [
+        259.6,
+        262.4
+      ],
+      "color": "#ffe888",
+      "size": 1.07
+    },
+    {
+      "type": "lamp",
+      "at": [
+        247.6,
+        171.3
+      ],
+      "color": "#ffe888",
+      "size": 1.15
+    },
+    {
+      "type": "lamp",
+      "at": [
+        231.8,
+        142.7
+      ],
+      "color": "#ffc241",
+      "size": 1.28
+    },
+    {
+      "type": "lamp",
+      "at": [
+        227.2,
+        116.2
+      ],
+      "color": "#fff2cc",
+      "size": 1.26
+    },
+    {
+      "type": "lamp",
+      "at": [
+        211.3,
+        192
+      ],
+      "color": "#ffe888",
+      "size": 1.11
+    },
+    {
+      "type": "lamp",
+      "at": [
+        219.5,
+        165.5
+      ],
+      "color": "#ffc241",
+      "size": 1.19
+    },
+    {
+      "type": "lamp",
+      "at": [
+        200.2,
+        169.4
+      ],
+      "color": "#ffe888",
+      "size": 1.28
+    },
+    {
+      "type": "lamp",
+      "at": [
+        180.8,
+        168.8
+      ],
+      "color": "#ffc241",
+      "size": 1.11
+    },
+    {
+      "type": "lamp",
+      "at": [
+        197.5,
+        222.1
+      ],
+      "color": "#fff2cc",
+      "size": 1.17
+    },
+    {
+      "type": "lamp",
+      "at": [
+        171,
+        217.5
+      ],
+      "color": "#ffe888",
+      "size": 1.17
+    },
+    {
+      "type": "lamp",
+      "at": [
+        152,
+        219
+      ],
+      "color": "#ffc241",
+      "size": 1.08
+    },
+    {
+      "type": "lamp",
+      "at": [
+        136.9,
+        208.1
+      ],
+      "color": "#ffe888",
+      "size": 1.06
+    },
+    {
+      "type": "lamp",
+      "at": [
+        109.5,
+        190.8
+      ],
+      "color": "#ffc241",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        135.8,
+        240.4
+      ],
+      "color": "#ffe888",
+      "size": 1.27
+    },
+    {
+      "type": "lamp",
+      "at": [
+        133.1,
+        264.8
+      ],
+      "color": "#ffc241",
+      "size": 1.06
+    },
+    {
+      "type": "lamp",
+      "at": [
+        146.5,
+        245
+      ],
+      "color": "#ffc241",
+      "size": 1.1
+    },
+    {
+      "type": "lamp",
+      "at": [
+        165.7,
+        271.6
+      ],
+      "color": "#ffe888",
+      "size": 1.17
+    },
+    {
+      "type": "lamp",
+      "at": [
+        189.7,
+        272.9
+      ],
+      "color": "#fff2cc",
+      "size": 1.09
+    },
+    {
+      "type": "lamp",
+      "at": [
+        210.3,
+        256.1
+      ],
+      "color": "#ffc241",
+      "size": 1.17
+    },
+    {
+      "type": "lamp",
+      "at": [
+        137.5,
+        191.3
+      ],
+      "color": "#ffc241",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        275.8,
+        177.3
+      ],
+      "color": "#ffe888",
+      "size": 1.27
+    },
+    {
+      "type": "lamp",
+      "at": [
+        295.3,
+        177.3
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "lamp",
+      "at": [
+        323.7,
+        190.2
+      ],
+      "color": "#fff2cc",
+      "size": 1.14
+    },
+    {
+      "type": "lamp",
+      "at": [
+        348.2,
+        198.8
+      ],
+      "color": "#ffc241",
+      "size": 1.08
+    },
+    {
+      "type": "lamp",
+      "at": [
+        357.3,
+        225.6
+      ],
+      "color": "#fff2cc",
+      "size": 1.23
+    },
+    {
+      "type": "lamp",
+      "at": [
+        358.3,
+        249.3
+      ],
+      "color": "#ffc241",
+      "size": 1.22
+    },
+    {
+      "type": "lamp",
+      "at": [
+        331.8,
+        268.9
+      ],
+      "color": "#fff2cc",
+      "size": 1.11
+    },
+    {
+      "type": "lamp",
+      "at": [
+        306.7,
+        261.8
+      ],
+      "color": "#fff2cc",
+      "size": 1.16
+    },
+    {
+      "type": "lamp",
+      "at": [
+        284.3,
+        269.2
+      ],
+      "color": "#fff2cc",
+      "size": 1.14
+    },
+    {
+      "type": "lamp",
+      "at": [
+        295.4,
+        248
+      ],
+      "color": "#ffc241",
+      "size": 1.21
+    },
+    {
+      "type": "lamp",
+      "at": [
+        298.1,
+        199.1
+      ],
+      "color": "#fff2cc",
+      "size": 1.25
+    },
+    {
+      "type": "lamp",
+      "at": [
+        350.6,
+        265
+      ],
+      "color": "#ffe888",
+      "size": 1.15
+    },
+    {
+      "type": "lamp",
+      "at": [
+        237,
+        96.3
+      ],
+      "color": "#ffc241",
+      "size": 1.22
+    },
+    {
+      "type": "lamp",
+      "at": [
+        260.9,
+        92.7
+      ],
+      "color": "#ffe888",
+      "size": 1.11
+    },
+    {
+      "type": "lamp",
+      "at": [
+        285.2,
+        99.2
+      ],
+      "color": "#fff2cc",
+      "size": 1.06
+    },
+    {
+      "type": "lamp",
+      "at": [
+        301.7,
+        77.5
+      ],
+      "color": "#fff2cc",
+      "size": 1.06
+    },
+    {
+      "type": "lamp",
+      "at": [
+        281.9,
+        60.5
+      ],
+      "color": "#ffc241",
+      "size": 1.2
+    },
+    {
+      "type": "lamp",
+      "at": [
+        255.9,
+        76.7
+      ],
+      "color": "#ffe888",
+      "size": 1.27
+    },
+    {
+      "type": "lamp",
+      "at": [
+        312.5,
+        58.8
+      ],
+      "color": "#fff2cc",
+      "size": 1.13
+    },
+    {
+      "type": "bench",
+      "at": [
+        240.6,
+        340
+      ],
+      "color": "#087a70",
+      "size": 1.17
+    },
+    {
+      "type": "bench",
+      "at": [
+        240.6,
+        314
+      ],
+      "color": "#087a70",
+      "size": 1.19
+    },
+    {
+      "type": "bench",
+      "at": [
+        232.3,
+        275.2
+      ],
+      "color": "#352362",
+      "size": 1.17
+    },
+    {
+      "type": "bench",
+      "at": [
+        209.3,
+        249.9
+      ],
+      "color": "#352362",
+      "size": 1.27
+    },
+    {
+      "type": "bench",
+      "at": [
+        206.2,
+        215.8
+      ],
+      "color": "#ad5f34",
+      "size": 1.17
+    },
+    {
+      "type": "bench",
+      "at": [
+        237.6,
+        202.8
+      ],
+      "color": "#ad5f34",
+      "size": 1.26
+    },
+    {
+      "type": "bench",
+      "at": [
+        262.4,
+        202.8
+      ],
+      "color": "#352362",
+      "size": 1.25
+    },
+    {
+      "type": "bench",
+      "at": [
+        294.2,
+        217.5
+      ],
+      "color": "#ad5f34",
+      "size": 1.23
+    },
+    {
+      "type": "bench",
+      "at": [
+        278.9,
+        237.7
+      ],
+      "color": "#087a70",
+      "size": 1.13
+    },
+    {
+      "type": "bench",
+      "at": [
+        264.2,
+        258.7
+      ],
+      "color": "#352362",
+      "size": 1.13
+    },
+    {
+      "type": "bench",
+      "at": [
+        234.5,
+        177.4
+      ],
+      "color": "#087a70",
+      "size": 1.21
+    },
+    {
+      "type": "bench",
+      "at": [
+        218.5,
+        147.6
+      ],
+      "color": "#352362",
+      "size": 1.22
+    },
+    {
+      "type": "bench",
+      "at": [
+        228.1,
+        111.4
+      ],
+      "color": "#ad5f34",
+      "size": 1.33
+    },
+    {
+      "type": "bench",
+      "at": [
+        210.6,
+        186.6
+      ],
+      "color": "#087a70",
+      "size": 1.34
+    },
+    {
+      "type": "bench",
+      "at": [
+        181.3,
+        180.9
+      ],
+      "color": "#087a70",
+      "size": 1.34
+    },
+    {
+      "type": "bench",
+      "at": [
+        193.2,
+        234.6
+      ],
+      "color": "#ad5f34",
+      "size": 1.15
+    },
+    {
+      "type": "bench",
+      "at": [
+        161.5,
+        217.6
+      ],
+      "color": "#ad5f34",
+      "size": 1.19
+    },
+    {
+      "type": "bench",
+      "at": [
+        126.5,
+        216.3
+      ],
+      "color": "#087a70",
+      "size": 1.19
+    },
+    {
+      "type": "bench",
+      "at": [
+        104.6,
+        189.7
+      ],
+      "color": "#ad5f34",
+      "size": 1.2
+    },
+    {
+      "type": "bench",
+      "at": [
+        134.5,
+        246.2
+      ],
+      "color": "#087a70",
+      "size": 1.18
+    },
+    {
+      "type": "bench",
+      "at": [
+        156.2,
+        269.1
+      ],
+      "color": "#ad5f34",
+      "size": 1.21
+    },
+    {
+      "type": "bench",
+      "at": [
+        187.2,
+        259.9
+      ],
+      "color": "#ad5f34",
+      "size": 1.2
+    },
+    {
+      "type": "bench",
+      "at": [
+        212.8,
+        269.1
+      ],
+      "color": "#352362",
+      "size": 1.17
+    },
+    {
+      "type": "bench",
+      "at": [
+        258.8,
+        177.4
+      ],
+      "color": "#ad5f34",
+      "size": 1.3
+    },
+    {
+      "type": "bench",
+      "at": [
+        285.5,
+        191.4
+      ],
+      "color": "#087a70",
+      "size": 1.22
+    },
+    {
+      "type": "bench",
+      "at": [
+        323.3,
+        176.1
+      ],
+      "color": "#ad5f34",
+      "size": 1.35
+    },
+    {
+      "type": "bench",
+      "at": [
+        358.3,
+        188.7
+      ],
+      "color": "#087a70",
+      "size": 1.22
+    },
+    {
+      "type": "bench",
+      "at": [
+        371.4,
+        221.2
+      ],
+      "color": "#352362",
+      "size": 1.27
+    },
+    {
+      "type": "bench",
+      "at": [
+        361.7,
+        246.8
+      ],
+      "color": "#352362",
+      "size": 1.28
+    },
+    {
+      "type": "bench",
+      "at": [
+        318.5,
+        260
+      ],
+      "color": "#ad5f34",
+      "size": 1.31
+    },
+    {
+      "type": "bench",
+      "at": [
+        293.4,
+        272.6
+      ],
+      "color": "#087a70",
+      "size": 1.35
+    },
+    {
+      "type": "bench",
+      "at": [
+        298.4,
+        246.4
+      ],
+      "color": "#ad5f34",
+      "size": 1.27
+    },
+    {
+      "type": "bench",
+      "at": [
+        323.7,
+        279.3
+      ],
+      "color": "#087a70",
+      "size": 1.18
+    },
+    {
+      "type": "bench",
+      "at": [
+        284.7,
+        87.1
+      ],
+      "color": "#ad5f34",
+      "size": 1.28
+    },
+    {
+      "type": "bench",
+      "at": [
+        302.4,
+        69.8
+      ],
+      "color": "#352362",
+      "size": 1.17
+    },
+    {
+      "type": "bench",
+      "at": [
+        275,
+        61.8
+      ],
+      "color": "#352362",
+      "size": 1.25
+    },
+    {
+      "type": "bench",
+      "at": [
+        318.4,
+        59.1
+      ],
+      "color": "#087a70",
+      "size": 1.15
+    },
+    {
+      "type": "bench",
+      "at": [
+        343,
+        68.1
+      ],
+      "color": "#ad5f34",
+      "size": 1.2
+    },
+    {
+      "type": "bench",
+      "at": [
+        367.2,
+        65.8
+      ],
+      "color": "#087a70",
+      "size": 1.33
+    },
+    {
+      "type": "bench",
+      "at": [
+        396.2,
+        70.4
+      ],
+      "color": "#ad5f34",
+      "size": 1.28
+    },
+    {
+      "type": "bench",
+      "at": [
+        370.9,
+        99.5
+      ],
+      "color": "#ad5f34",
+      "size": 1.15
+    },
+    {
+      "type": "bench",
+      "at": [
+        365.1,
+        129.2
+      ],
+      "color": "#ad5f34",
+      "size": 1.32
+    },
+    {
+      "type": "flag",
+      "at": [
+        240.6,
+        335.2
+      ],
+      "color": "#ffc241",
+      "size": 1.19
+    },
+    {
+      "type": "flag",
+      "at": [
+        259.4,
+        285.9
+      ],
+      "color": "#9b79ed",
+      "size": 1.19
+    },
+    {
+      "type": "flag",
+      "at": [
+        234.6,
+        257.9
+      ],
+      "color": "#ffc241",
+      "size": 1.38
+    },
+    {
+      "type": "flag",
+      "at": [
+        220.3,
+        224.8
+      ],
+      "color": "#ffc241",
+      "size": 1.41
+    },
+    {
+      "type": "flag",
+      "at": [
+        229.4,
+        189.2
+      ],
+      "color": "#9b79ed",
+      "size": 1.31
+    },
+    {
+      "type": "flag",
+      "at": [
+        269,
+        206.8
+      ],
+      "color": "#9b79ed",
+      "size": 1.3
+    },
+    {
+      "type": "flag",
+      "at": [
+        291.5,
+        248.3
+      ],
+      "color": "#fa5475",
+      "size": 1.27
+    },
+    {
+      "type": "flag",
+      "at": [
+        229.9,
+        135.5
+      ],
+      "color": "#5ce6b4",
+      "size": 1.38
+    },
+    {
+      "type": "flag",
+      "at": [
+        175.2,
+        168.3
+      ],
+      "color": "#5ce6b4",
+      "size": 1.3
+    },
+    {
+      "type": "flag",
+      "at": [
+        166.9,
+        217.1
+      ],
+      "color": "#5ce6b4",
+      "size": 1.37
+    },
+    {
+      "type": "flag",
+      "at": [
+        131,
+        221.9
+      ],
+      "color": "#5ce6b4",
+      "size": 1.25
+    },
+    {
+      "type": "flag",
+      "at": [
+        113.2,
+        190.4
+      ],
+      "color": "#ffc241",
+      "size": 1.34
+    },
+    {
+      "type": "flag",
+      "at": [
+        135.8,
+        264.5
+      ],
+      "color": "#5ce6b4",
+      "size": 1.36
+    },
+    {
+      "type": "flag",
+      "at": [
+        201.3,
+        271.3
+      ],
+      "color": "#9b79ed",
+      "size": 1.25
+    },
+    {
+      "type": "flag",
+      "at": [
+        293.6,
+        176.6
+      ],
+      "color": "#ffc241",
+      "size": 1.21
+    },
+    {
+      "type": "flag",
+      "at": [
+        329.7,
+        190.8
+      ],
+      "color": "#fa5475",
+      "size": 1.28
+    },
+    {
+      "type": "flag",
+      "at": [
+        371.4,
+        226.1
+      ],
+      "color": "#ffc241",
+      "size": 1.27
+    },
+    {
+      "type": "flag",
+      "at": [
+        350.7,
+        261.5
+      ],
+      "color": "#9b79ed",
+      "size": 1.26
+    },
+    {
+      "type": "flag",
+      "at": [
+        244.4,
+        95.5
+      ],
+      "color": "#ffc241",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        276.8,
+        232
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        278.7,
+        234.5
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        275.2,
+        241.2
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        273.2,
+        245.4
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        273.6,
+        248.5
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        263.4,
+        255.2
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        259.2,
+        257.2
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        257.5,
+        259.8
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        254.7,
+        258.4
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        142,
+        87.4
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        245.3,
+        258.4
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        242.5,
+        259.8
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        240.8,
+        257.2
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        237.8,
+        258.1
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        236.6,
+        255.2
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        233.5,
+        255.6
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        232.8,
+        252.5
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        229.6,
+        252.4
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        229.5,
+        249.2
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        226.4,
+        248.5
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        226.8,
+        245.4
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        224.8,
+        241.2
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        222.2,
+        239.5
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        223.6,
+        236.7
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        223.6,
+        227.3
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        224.8,
+        222.8
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        223.9,
+        219.8
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        226.8,
+        218.6
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        226.4,
+        215.5
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        229.5,
+        214.8
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        229.6,
+        211.6
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        232.8,
+        211.5
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        233.5,
+        208.4
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        236.6,
+        208.8
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        240.8,
+        206.8
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        242.5,
+        204.2
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        245.3,
+        205.6
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        247.5,
+        203.3
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        250,
+        205.2
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        252.5,
+        203.3
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        254.7,
+        205.6
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        257.5,
+        204.2
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        259.2,
+        206.8
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        263.4,
+        208.8
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        266.5,
+        208.4
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        267.2,
+        211.5
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        270.4,
+        211.6
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        270.5,
+        214.8
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        273.6,
+        215.5
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        273.2,
+        218.6
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        276.1,
+        219.8
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        275.2,
+        222.8
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        277.8,
+        224.5
+      ],
+      "color": "#087a70",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        276.4,
+        227.3
+      ],
+      "color": "#ff96ac",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        278.7,
+        229.5
+      ],
+      "color": "#ffe888",
+      "size": 1.24
+    },
+    {
+      "type": "bush",
+      "at": [
+        209,
+        139.2
+      ],
+      "color": "#13866f",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        205.9,
+        143.3
+      ],
+      "color": "#fff2cc",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        201,
+        153
+      ],
+      "color": "#adbcc3",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        192.5,
+        158.5
+      ],
+      "color": "#13866f",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        183.1,
+        163.7
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        173.3,
+        165.5
+      ],
+      "color": "#adbcc3",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        162.8,
+        166.9
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        139.3,
+        169.7
+      ],
+      "color": "#adbcc3",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        127.6,
+        165.2
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        114.8,
+        161.9
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        107.1,
+        157.6
+      ],
+      "color": "#8190ad",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        97.6,
+        151.1
+      ],
+      "color": "#13866f",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        93,
+        146.7
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        88.4,
+        138.5
+      ],
+      "color": "#adbcc3",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        89.1,
+        130.9
+      ],
+      "color": "#13866f",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        89.6,
+        122.6
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        92.2,
+        113.7
+      ],
+      "color": "#8190ad",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        107.4,
+        102.3
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        116.3,
+        97.3
+      ],
+      "color": "#8190ad",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        126.5,
+        92.3
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        137.1,
+        90
+      ],
+      "color": "#fff2cc",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        145.3,
+        90.6
+      ],
+      "color": "#8190ad",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        162,
+        93.1
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        194.5,
+        103
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "flowers",
+      "at": [
+        200.7,
+        108.4
+      ],
+      "color": "#ff96ac",
+      "size": 1.4
+    },
+    {
+      "type": "rock",
+      "at": [
+        205.3,
+        114
+      ],
+      "color": "#adbcc3",
+      "size": 1.4
+    },
+    {
+      "type": "bush",
+      "at": [
+        210.5,
+        122
+      ],
+      "color": "#6dbc82",
+      "size": 1.4
+    },
+    {
+      "type": "oak",
+      "at": [
+        200.6,
+        338.4
+      ],
+      "color": "#ec7682",
+      "size": 1.18
+    },
+    {
+      "type": "oak",
+      "at": [
+        194.5,
+        341.9
+      ],
+      "color": "#ec7682",
+      "size": 1.56
+    },
+    {
+      "type": "oak",
+      "at": [
+        197.5,
+        351.2
+      ],
+      "color": "#cd526d",
+      "size": 0.97
+    },
+    {
+      "type": "oak",
+      "at": [
+        207.6,
+        349
+      ],
+      "color": "#dd6265",
+      "size": 1.22
+    },
+    {
+      "type": "pine",
+      "at": [
+        201.3,
+        346.3
+      ],
+      "color": "#dd6265",
+      "size": 1.45
+    },
+    {
+      "type": "oak",
+      "at": [
+        192.7,
+        334.9
+      ],
+      "color": "#ec7682",
+      "size": 1.32
+    },
+    {
+      "type": "oak",
+      "at": [
+        193.1,
+        348.2
+      ],
+      "color": "#dd6265",
+      "size": 1.12
+    },
+    {
+      "type": "oak",
+      "at": [
+        292.3,
+        345.8
+      ],
+      "color": "#ec7682",
+      "size": 1
+    },
+    {
+      "type": "oak",
+      "at": [
+        308.4,
+        343.3
+      ],
+      "color": "#ffabad",
+      "size": 1.65
+    },
+    {
+      "type": "pine",
+      "at": [
+        298.9,
+        337.7
+      ],
+      "color": "#ffabad",
+      "size": 1.17
+    },
+    {
+      "type": "oak",
+      "at": [
+        296.9,
+        349.5
+      ],
+      "color": "#cd526d",
+      "size": 1.22
+    },
+    {
+      "type": "oak",
+      "at": [
+        303.2,
+        349.2
+      ],
+      "color": "#ffabad",
+      "size": 1.36
+    },
+    {
+      "type": "oak",
+      "at": [
+        201.6,
+        281.1
+      ],
+      "color": "#399989",
+      "size": 1.69
+    },
+    {
+      "type": "pine",
+      "at": [
+        199.6,
+        301.5
+      ],
+      "color": "#43b585",
+      "size": 1.02
+    },
+    {
+      "type": "pine",
+      "at": [
+        205.3,
+        272
+      ],
+      "color": "#248567",
+      "size": 1.12
+    },
+    {
+      "type": "oak",
+      "at": [
+        194.9,
+        283.8
+      ],
+      "color": "#399989",
+      "size": 1.1
+    },
+    {
+      "type": "pine",
+      "at": [
+        198.2,
+        290.2
+      ],
+      "color": "#76be69",
+      "size": 1.09
+    },
+    {
+      "type": "pine",
+      "at": [
+        292.5,
+        286
+      ],
+      "color": "#157468",
+      "size": 1.47
+    },
+    {
+      "type": "oak",
+      "at": [
+        296.7,
+        322.2
+      ],
+      "color": "#093e53",
+      "size": 1.01
+    },
+    {
+      "type": "pine",
+      "at": [
+        293.7,
+        313.2
+      ],
+      "color": "#115959",
+      "size": 1.08
+    },
+    {
+      "type": "pine",
+      "at": [
+        295.7,
+        294.3
+      ],
+      "color": "#157468",
+      "size": 1.04
+    },
+    {
+      "type": "pine",
+      "at": [
+        295.4,
+        307
+      ],
+      "color": "#1e6565",
+      "size": 1.46
+    },
+    {
+      "type": "pine",
+      "at": [
+        299.5,
+        289.9
+      ],
+      "color": "#157468",
+      "size": 1.78
+    },
+    {
+      "type": "oak",
+      "at": [
+        365.5,
+        297.5
+      ],
+      "color": "#8565b1",
+      "size": 2.05
+    },
+    {
+      "type": "oak",
+      "at": [
+        375,
+        282.5
+      ],
+      "color": "#d278ae",
+      "size": 2.18
+    },
+    {
+      "type": "pine",
+      "at": [
+        378.9,
+        305.2
+      ],
+      "color": "#b470ad",
+      "size": 1.8
+    },
+    {
+      "type": "pine",
+      "at": [
+        364.3,
+        325.1
+      ],
+      "color": "#d278ae",
+      "size": 2.02
+    },
+    {
+      "type": "oak",
+      "at": [
+        367.4,
+        315.2
+      ],
+      "color": "#b470ad",
+      "size": 1.92
+    },
+    {
+      "type": "oak",
+      "at": [
+        369.5,
+        343.4
+      ],
+      "color": "#ad87da",
+      "size": 1.95
+    },
+    {
+      "type": "pine",
+      "at": [
+        379.8,
+        326.9
+      ],
+      "color": "#8364b8",
+      "size": 1.95
+    },
+    {
+      "type": "pine",
+      "at": [
+        369.5,
+        306
+      ],
+      "color": "#d278ae",
+      "size": 2.08
+    },
+    {
+      "type": "oak",
+      "at": [
+        376.8,
+        336.6
+      ],
+      "color": "#8565b1",
+      "size": 1.77
+    },
+    {
+      "type": "oak",
+      "at": [
+        371.8,
+        322.8
+      ],
+      "color": "#d278ae",
+      "size": 1.62
+    },
+    {
+      "type": "pine",
+      "at": [
+        376.4,
+        297.4
+      ],
+      "color": "#8364b8",
+      "size": 2.22
+    },
+    {
+      "type": "oak",
+      "at": [
+        87.1,
+        153.4
+      ],
+      "color": "#248567",
+      "size": 1.26
+    },
+    {
+      "type": "pine",
+      "at": [
+        100.6,
+        160.8
+      ],
+      "color": "#07957e",
+      "size": 1.91
+    },
+    {
+      "type": "oak",
+      "at": [
+        93.5,
+        155.9
+      ],
+      "color": "#248567",
+      "size": 1.68
+    },
+    {
+      "type": "pine",
+      "at": [
+        83.1,
+        148.9
+      ],
+      "color": "#43b585",
+      "size": 1.18
+    },
+    {
+      "type": "oak",
+      "at": [
+        87.7,
+        144.8
+      ],
+      "color": "#76be69",
+      "size": 1.5
+    },
+    {
+      "type": "oak",
+      "at": [
+        157,
+        170.3
+      ],
+      "color": "#d278ae",
+      "size": 1.05
+    },
+    {
+      "type": "oak",
+      "at": [
+        159.6,
+        177.9
+      ],
+      "color": "#b470ad",
+      "size": 1.22
+    },
+    {
+      "type": "pine",
+      "at": [
+        132.8,
+        169.2
+      ],
+      "color": "#ad87da",
+      "size": 1.47
+    },
+    {
+      "type": "oak",
+      "at": [
+        201.2,
+        162.8
+      ],
+      "color": "#d278ae",
+      "size": 1.49
+    },
+    {
+      "type": "oak",
+      "at": [
+        187.6,
+        161.5
+      ],
+      "color": "#8565b1",
+      "size": 1.01
+    },
+    {
+      "type": "oak",
+      "at": [
+        144.4,
+        170.1
+      ],
+      "color": "#8364b8",
+      "size": 1.12
+    },
+    {
+      "type": "oak",
+      "at": [
+        153.4,
+        177.1
+      ],
+      "color": "#ad87da",
+      "size": 1.1
+    },
+    {
+      "type": "pine",
+      "at": [
+        76.5,
+        232.5
+      ],
+      "color": "#115959",
+      "size": 1.67
+    },
+    {
+      "type": "pine",
+      "at": [
+        64.6,
+        247.1
+      ],
+      "color": "#115959",
+      "size": 2.22
+    },
+    {
+      "type": "pine",
+      "at": [
+        61.8,
+        217.4
+      ],
+      "color": "#0d4b4b",
+      "size": 1.8
+    },
+    {
+      "type": "pine",
+      "at": [
+        56.7,
+        255.4
+      ],
+      "color": "#1e6565",
+      "size": 2.12
+    },
+    {
+      "type": "oak",
+      "at": [
+        98.6,
+        261
+      ],
+      "color": "#1e6565",
+      "size": 1.38
+    },
+    {
+      "type": "pine",
+      "at": [
+        123.2,
+        251
+      ],
+      "color": "#1e6565",
+      "size": 2.19
+    },
+    {
+      "type": "oak",
+      "at": [
+        97.6,
+        228.5
+      ],
+      "color": "#1e6565",
+      "size": 1.6
+    },
+    {
+      "type": "oak",
+      "at": [
+        42.1,
+        246.7
+      ],
+      "color": "#0d4b4b",
+      "size": 1.25
+    },
+    {
+      "type": "oak",
+      "at": [
+        70.4,
+        215.1
+      ],
+      "color": "#8364b8",
+      "size": 1.73
+    },
+    {
+      "type": "pine",
+      "at": [
+        78.3,
+        202.5
+      ],
+      "color": "#8364b8",
+      "size": 1.49
+    },
+    {
+      "type": "oak",
+      "at": [
+        47.7,
+        223.1
+      ],
+      "color": "#b470ad",
+      "size": 1.79
+    },
+    {
+      "type": "oak",
+      "at": [
+        53.8,
+        209.3
+      ],
+      "color": "#8364b8",
+      "size": 1.24
+    },
+    {
+      "type": "oak",
+      "at": [
+        62.6,
+        206
+      ],
+      "color": "#8364b8",
+      "size": 1.6
+    },
+    {
+      "type": "oak",
+      "at": [
+        70.7,
+        201.6
+      ],
+      "color": "#b470ad",
+      "size": 1.52
+    },
+    {
+      "type": "oak",
+      "at": [
+        36.7,
+        213.2
+      ],
+      "color": "#ad87da",
+      "size": 1.01
+    },
+    {
+      "type": "pine",
+      "at": [
+        127.2,
+        240.9
+      ],
+      "color": "#248567",
+      "size": 1.62
+    },
+    {
+      "type": "oak",
+      "at": [
+        131,
+        250.3
+      ],
+      "color": "#399989",
+      "size": 1.04
+    },
+    {
+      "type": "oak",
+      "at": [
+        147.6,
+        248.3
+      ],
+      "color": "#07957e",
+      "size": 0.97
+    },
+    {
+      "type": "oak",
+      "at": [
+        302.1,
+        211.9
+      ],
+      "color": "#43b585",
+      "size": 1.09
+    },
+    {
+      "type": "pine",
+      "at": [
+        300.7,
+        218.7
+      ],
+      "color": "#43b585",
+      "size": 1.47
+    },
+    {
+      "type": "oak",
+      "at": [
+        231.2,
+        185.3
+      ],
+      "color": "#dd6265",
+      "size": 1.37
+    },
+    {
+      "type": "oak",
+      "at": [
+        231.4,
+        173.6
+      ],
+      "color": "#dd6265",
+      "size": 0.95
+    },
+    {
+      "type": "oak",
+      "at": [
+        227.2,
+        178.3
+      ],
+      "color": "#dd6265",
+      "size": 1.32
+    },
+    {
+      "type": "pine",
+      "at": [
+        224.8,
+        187.8
+      ],
+      "color": "#cd526d",
+      "size": 1.16
+    },
+    {
+      "type": "oak",
+      "at": [
+        280,
+        130.4
+      ],
+      "color": "#248567",
+      "size": 1.64
+    },
+    {
+      "type": "oak",
+      "at": [
+        298.5,
+        153.9
+      ],
+      "color": "#07957e",
+      "size": 1.47
+    },
+    {
+      "type": "oak",
+      "at": [
+        348.6,
+        142.6
+      ],
+      "color": "#76be69",
+      "size": 1.34
+    },
+    {
+      "type": "oak",
+      "at": [
+        334.2,
+        117.1
+      ],
+      "color": "#248567",
+      "size": 1.16
+    },
+    {
+      "type": "oak",
+      "at": [
+        316.7,
+        129.5
+      ],
+      "color": "#399989",
+      "size": 1.35
+    },
+    {
+      "type": "oak",
+      "at": [
+        340.5,
+        153.6
+      ],
+      "color": "#76be69",
+      "size": 1.14
+    },
+    {
+      "type": "oak",
+      "at": [
+        283.9,
+        138.4
+      ],
+      "color": "#76be69",
+      "size": 1.43
+    },
+    {
+      "type": "oak",
+      "at": [
+        360.2,
+        170.5
+      ],
+      "color": "#157468",
+      "size": 1.16
+    },
+    {
+      "type": "pine",
+      "at": [
+        381.3,
+        170.2
+      ],
+      "color": "#115959",
+      "size": 1.57
+    },
+    {
+      "type": "oak",
+      "at": [
+        378,
+        154.9
+      ],
+      "color": "#1e6565",
+      "size": 1.18
+    },
+    {
+      "type": "pine",
+      "at": [
+        381.9,
+        161.5
+      ],
+      "color": "#093e53",
+      "size": 1.82
+    },
+    {
+      "type": "oak",
+      "at": [
+        381,
+        142.7
+      ],
+      "color": "#157468",
+      "size": 1.7
+    },
+    {
+      "type": "pine",
+      "at": [
+        374.4,
+        188.4
+      ],
+      "color": "#0d4b4b",
+      "size": 1.42
+    },
+    {
+      "type": "pine",
+      "at": [
+        381,
+        134.4
+      ],
+      "color": "#157468",
+      "size": 1.85
+    },
+    {
+      "type": "oak",
+      "at": [
+        380.9,
+        125.4
+      ],
+      "color": "#093e53",
+      "size": 1.08
+    },
+    {
+      "type": "pine",
+      "at": [
+        362.8,
+        163.7
+      ],
+      "color": "#1e6565",
+      "size": 1.08
+    },
+    {
+      "type": "pine",
+      "at": [
+        199.4,
+        103.3
+      ],
+      "color": "#43b585",
+      "size": 1.44
+    },
+    {
+      "type": "oak",
+      "at": [
+        213.8,
+        142.4
+      ],
+      "color": "#76be69",
+      "size": 1.49
+    },
+    {
+      "type": "pine",
+      "at": [
+        211.6,
+        127.4
+      ],
+      "color": "#07957e",
+      "size": 1.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        207.1,
+        103.9
+      ],
+      "color": "#43b585",
+      "size": 0.88
+    },
+    {
+      "type": "oak",
+      "at": [
+        197.6,
+        251.9
+      ],
+      "color": "#8565b1",
+      "size": 1.17
+    },
+    {
+      "type": "oak",
+      "at": [
+        196.5,
+        242.7
+      ],
+      "color": "#b470ad",
+      "size": 1.13
+    },
+    {
+      "type": "oak",
+      "at": [
+        203.7,
+        248.2
+      ],
+      "color": "#8364b8",
+      "size": 1.71
+    },
+    {
+      "type": "oak",
+      "at": [
+        203.3,
+        255.3
+      ],
+      "color": "#d278ae",
+      "size": 1.04
+    },
+    {
+      "type": "oak",
+      "at": [
+        193.6,
+        247.6
+      ],
+      "color": "#8565b1",
+      "size": 1.17
+    },
+    {
+      "type": "pine",
+      "at": [
+        211.6,
+        281.3
+      ],
+      "color": "#43b585",
+      "size": 1.22
+    },
+    {
+      "type": "oak",
+      "at": [
+        227.5,
+        278.9
+      ],
+      "color": "#43b585",
+      "size": 1.58
+    },
+    {
+      "type": "oak",
+      "at": [
+        273.3,
+        282
+      ],
+      "color": "#07957e",
+      "size": 1.48
+    },
+    {
+      "type": "pine",
+      "at": [
+        279.9,
+        285.4
+      ],
+      "color": "#07957e",
+      "size": 1.17
+    },
+    {
+      "type": "oak",
+      "at": [
+        218.2,
+        278.8
+      ],
+      "color": "#07957e",
+      "size": 1.03
+    },
+    {
+      "type": "pine",
+      "at": [
+        279.9,
+        278.2
+      ],
+      "color": "#76be69",
+      "size": 1.72
+    },
+    {
+      "type": "oak",
+      "at": [
+        286.3,
+        272.4
+      ],
+      "color": "#07957e",
+      "size": 1.19
+    },
+    {
+      "type": "pine",
+      "at": [
+        14.9,
+        92.3
+      ],
+      "color": "#157468",
+      "size": 2.5
+    },
+    {
+      "type": "pine",
+      "at": [
+        28.5,
+        84.7
+      ],
+      "color": "#093e53",
+      "size": 2.18
+    },
+    {
+      "type": "oak",
+      "at": [
+        26.2,
+        63.6
+      ],
+      "color": "#0d4b4b",
+      "size": 2.43
+    },
+    {
+      "type": "pine",
+      "at": [
+        17.8,
+        18.5
+      ],
+      "color": "#157468",
+      "size": 1.41
+    },
+    {
+      "type": "oak",
+      "at": [
+        31.9,
+        51
+      ],
+      "color": "#093e53",
+      "size": 1.77
+    },
+    {
+      "type": "oak",
+      "at": [
+        13.8,
+        80.1
+      ],
+      "color": "#115959",
+      "size": 2.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        22.2,
+        44.9
+      ],
+      "color": "#1e6565",
+      "size": 1.71
+    },
+    {
+      "type": "oak",
+      "at": [
+        12.3,
+        103.8
+      ],
+      "color": "#0d4b4b",
+      "size": 2.54
+    },
+    {
+      "type": "pine",
+      "at": [
+        25.1,
+        103.8
+      ],
+      "color": "#115959",
+      "size": 2.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        26.1,
+        94.3
+      ],
+      "color": "#1e6565",
+      "size": 2.4
+    },
+    {
+      "type": "pine",
+      "at": [
+        18.3,
+        55.6
+      ],
+      "color": "#1e6565",
+      "size": 1.65
+    },
+    {
+      "type": "pine",
+      "at": [
+        15.2,
+        28.5
+      ],
+      "color": "#1e6565",
+      "size": 1.61
+    },
+    {
+      "type": "oak",
+      "at": [
+        29.1,
+        36.3
+      ],
+      "color": "#115959",
+      "size": 2.03
+    },
+    {
+      "type": "pine",
+      "at": [
+        48.2,
+        45.4
+      ],
+      "color": "#21516b",
+      "size": 2.3
+    },
+    {
+      "type": "oak",
+      "at": [
+        91.1,
+        73
+      ],
+      "color": "#387b84",
+      "size": 1.58
+    },
+    {
+      "type": "oak",
+      "at": [
+        65.5,
+        70
+      ],
+      "color": "#387b84",
+      "size": 1.46
+    },
+    {
+      "type": "oak",
+      "at": [
+        51.6,
+        36.7
+      ],
+      "color": "#387b84",
+      "size": 1.98
+    },
+    {
+      "type": "pine",
+      "at": [
+        80.2,
+        27.7
+      ],
+      "color": "#235976",
+      "size": 1.83
+    },
+    {
+      "type": "pine",
+      "at": [
+        49,
+        54.1
+      ],
+      "color": "#387b84",
+      "size": 1.93
+    },
+    {
+      "type": "oak",
+      "at": [
+        87,
+        50.7
+      ],
+      "color": "#387b84",
+      "size": 2.27
+    },
+    {
+      "type": "oak",
+      "at": [
+        52.6,
+        65.6
+      ],
+      "color": "#387b84",
+      "size": 1.56
+    },
+    {
+      "type": "pine",
+      "at": [
+        56.8,
+        71.8
+      ],
+      "color": "#235976",
+      "size": 1.92
+    },
+    {
+      "type": "pine",
+      "at": [
+        37.5,
+        38.8
+      ],
+      "color": "#3f7387",
+      "size": 1.67
+    },
+    {
+      "type": "pine",
+      "at": [
+        101.3,
+        45.3
+      ],
+      "color": "#21516b",
+      "size": 2.41
+    },
+    {
+      "type": "oak",
+      "at": [
+        71.6,
+        28.8
+      ],
+      "color": "#3f7387",
+      "size": 1.86
+    },
+    {
+      "type": "pine",
+      "at": [
+        37.9,
+        56.7
+      ],
+      "color": "#21516b",
+      "size": 1.97
+    },
+    {
+      "type": "oak",
+      "at": [
+        75.4,
+        52.6
+      ],
+      "color": "#235976",
+      "size": 2.16
+    },
+    {
+      "type": "oak",
+      "at": [
+        99.7,
+        54.4
+      ],
+      "color": "#3f7387",
+      "size": 1.86
+    },
+    {
+      "type": "oak",
+      "at": [
+        166.5,
+        61
+      ],
+      "color": "#8364b8",
+      "size": 1.37
+    },
+    {
+      "type": "pine",
+      "at": [
+        191.3,
+        50.3
+      ],
+      "color": "#d278ae",
+      "size": 1.54
+    },
+    {
+      "type": "pine",
+      "at": [
+        152.5,
+        53.1
+      ],
+      "color": "#8565b1",
+      "size": 1.72
+    },
+    {
+      "type": "oak",
+      "at": [
+        174.8,
+        57.5
+      ],
+      "color": "#b470ad",
+      "size": 2.16
+    },
+    {
+      "type": "pine",
+      "at": [
+        117.4,
+        60.6
+      ],
+      "color": "#8364b8",
+      "size": 2.24
+    },
+    {
+      "type": "oak",
+      "at": [
+        135.7,
+        54.7
+      ],
+      "color": "#d278ae",
+      "size": 2.06
+    },
+    {
+      "type": "pine",
+      "at": [
+        160.4,
+        50.8
+      ],
+      "color": "#ad87da",
+      "size": 1.7
+    },
+    {
+      "type": "oak",
+      "at": [
+        174.8,
+        48.7
+      ],
+      "color": "#8364b8",
+      "size": 1.21
+    },
+    {
+      "type": "oak",
+      "at": [
+        141.9,
+        38.8
+      ],
+      "color": "#b470ad",
+      "size": 1.43
+    },
+    {
+      "type": "oak",
+      "at": [
+        155.2,
+        42
+      ],
+      "color": "#d278ae",
+      "size": 1.8
+    },
+    {
+      "type": "pine",
+      "at": [
+        147.2,
+        45.3
+      ],
+      "color": "#ad87da",
+      "size": 1.67
+    },
+    {
+      "type": "oak",
+      "at": [
+        135.1,
+        44.1
+      ],
+      "color": "#b470ad",
+      "size": 2.22
+    },
+    {
+      "type": "oak",
+      "at": [
+        126.6,
+        61.9
+      ],
+      "color": "#8364b8",
+      "size": 1.86
+    },
+    {
+      "type": "oak",
+      "at": [
+        164.2,
+        41.7
+      ],
+      "color": "#b470ad",
+      "size": 2.08
+    },
+    {
+      "type": "oak",
+      "at": [
+        12.9,
+        141.2
+      ],
+      "color": "#3f7387",
+      "size": 2.41
+    },
+    {
+      "type": "pine",
+      "at": [
+        38.6,
+        132.9
+      ],
+      "color": "#387b84",
+      "size": 1.64
+    },
+    {
+      "type": "pine",
+      "at": [
+        11.3,
+        157
+      ],
+      "color": "#21516b",
+      "size": 1.57
+    },
+    {
+      "type": "pine",
+      "at": [
+        31.9,
+        169.4
+      ],
+      "color": "#21516b",
+      "size": 2.7
+    },
+    {
+      "type": "pine",
+      "at": [
+        14.5,
+        116.2
+      ],
+      "color": "#387b84",
+      "size": 1.79
+    },
+    {
+      "type": "pine",
+      "at": [
+        32.1,
+        156.5
+      ],
+      "color": "#21516b",
+      "size": 1.79
+    },
+    {
+      "type": "oak",
+      "at": [
+        11.7,
+        125.3
+      ],
+      "color": "#387b84",
+      "size": 2.14
+    },
+    {
+      "type": "pine",
+      "at": [
+        13.6,
+        163.2
+      ],
+      "color": "#3f7387",
+      "size": 1.7
+    },
+    {
+      "type": "oak",
+      "at": [
+        44.5,
+        147.6
+      ],
+      "color": "#3f7387",
+      "size": 2.51
+    },
+    {
+      "type": "pine",
+      "at": [
+        46.5,
+        137.1
+      ],
+      "color": "#387b84",
+      "size": 2.25
+    },
+    {
+      "type": "pine",
+      "at": [
+        14.8,
+        149.8
+      ],
+      "color": "#235976",
+      "size": 1.56
+    },
+    {
+      "type": "pine",
+      "at": [
+        28.3,
+        139.6
+      ],
+      "color": "#387b84",
+      "size": 2.09
+    },
+    {
+      "type": "pine",
+      "at": [
+        67.6,
+        150.3
+      ],
+      "color": "#248567",
+      "size": 1.25
+    },
+    {
+      "type": "oak",
+      "at": [
+        54.6,
+        138.7
+      ],
+      "color": "#248567",
+      "size": 1.08
+    },
+    {
+      "type": "pine",
+      "at": [
+        59.2,
+        149.9
+      ],
+      "color": "#248567",
+      "size": 1.95
+    },
+    {
+      "type": "oak",
+      "at": [
+        64,
+        164.3
+      ],
+      "color": "#07957e",
+      "size": 1.28
+    },
+    {
+      "type": "oak",
+      "at": [
+        49.8,
+        129.6
+      ],
+      "color": "#248567",
+      "size": 1.25
+    },
+    {
+      "type": "pine",
+      "at": [
+        55.6,
+        126.8
+      ],
+      "color": "#399989",
+      "size": 1.18
+    },
+    {
+      "type": "oak",
+      "at": [
+        59.4,
+        169.6
+      ],
+      "color": "#43b585",
+      "size": 1.76
+    },
+    {
+      "type": "pine",
+      "at": [
+        58.7,
+        159
+      ],
+      "color": "#399989",
+      "size": 1.28
+    },
+    {
+      "type": "oak",
+      "at": [
+        36.8,
+        190.1
+      ],
+      "color": "#cd526d",
+      "size": 1.41
+    },
+    {
+      "type": "pine",
+      "at": [
+        69.4,
+        194.9
+      ],
+      "color": "#ffabad",
+      "size": 1.18
+    },
+    {
+      "type": "pine",
+      "at": [
+        20.7,
+        180.3
+      ],
+      "color": "#ffabad",
+      "size": 1.02
+    },
+    {
+      "type": "oak",
+      "at": [
+        20.1,
+        193.5
+      ],
+      "color": "#cd526d",
+      "size": 1.73
+    },
+    {
+      "type": "oak",
+      "at": [
+        51.5,
+        197.3
+      ],
+      "color": "#cd526d",
+      "size": 1.33
+    },
+    {
+      "type": "oak",
+      "at": [
+        9.2,
+        190.7
+      ],
+      "color": "#ec7682",
+      "size": 0.98
+    },
+    {
+      "type": "oak",
+      "at": [
+        79.8,
+        189.3
+      ],
+      "color": "#cd526d",
+      "size": 1.33
+    },
+    {
+      "type": "oak",
+      "at": [
+        13.6,
+        186.1
+      ],
+      "color": "#ffabad",
+      "size": 1.01
+    },
+    {
+      "type": "oak",
+      "at": [
+        40.1,
+        196.8
+      ],
+      "color": "#dd6265",
+      "size": 1.51
+    },
+    {
+      "type": "oak",
+      "at": [
+        27.9,
+        195.6
+      ],
+      "color": "#ec7682",
+      "size": 1.43
+    },
+    {
+      "type": "oak",
+      "at": [
+        16.6,
+        206
+      ],
+      "color": "#093e53",
+      "size": 2.12
+    },
+    {
+      "type": "oak",
+      "at": [
+        28.7,
+        311.3
+      ],
+      "color": "#093e53",
+      "size": 2
+    },
+    {
+      "type": "pine",
+      "at": [
+        15.9,
+        264.5
+      ],
+      "color": "#0d4b4b",
+      "size": 2.25
+    },
+    {
+      "type": "oak",
+      "at": [
+        19.7,
+        345.4
+      ],
+      "color": "#093e53",
+      "size": 1.85
+    },
+    {
+      "type": "pine",
+      "at": [
+        34.3,
+        262.7
+      ],
+      "color": "#093e53",
+      "size": 2.01
+    },
+    {
+      "type": "oak",
+      "at": [
+        34.3,
+        303.4
+      ],
+      "color": "#1e6565",
+      "size": 1.87
+    },
+    {
+      "type": "pine",
+      "at": [
+        40.6,
+        289
+      ],
+      "color": "#1e6565",
+      "size": 2.43
+    },
+    {
+      "type": "pine",
+      "at": [
+        36.4,
+        326
+      ],
+      "color": "#115959",
+      "size": 1.49
+    },
+    {
+      "type": "pine",
+      "at": [
+        11.2,
+        337.6
+      ],
+      "color": "#157468",
+      "size": 1.75
+    },
+    {
+      "type": "pine",
+      "at": [
+        11.2,
+        216.8
+      ],
+      "color": "#1e6565",
+      "size": 2.14
+    },
+    {
+      "type": "oak",
+      "at": [
+        11.9,
+        226.5
+      ],
+      "color": "#115959",
+      "size": 2.33
+    },
+    {
+      "type": "oak",
+      "at": [
+        11.5,
+        248.2
+      ],
+      "color": "#1e6565",
+      "size": 2.38
+    },
+    {
+      "type": "pine",
+      "at": [
+        44.5,
+        257.1
+      ],
+      "color": "#115959",
+      "size": 1.71
+    },
+    {
+      "type": "pine",
+      "at": [
+        66.8,
+        290
+      ],
+      "color": "#248567",
+      "size": 1.79
+    },
+    {
+      "type": "pine",
+      "at": [
+        56,
+        306.2
+      ],
+      "color": "#43b585",
+      "size": 2.04
+    },
+    {
+      "type": "oak",
+      "at": [
+        97.8,
+        318
+      ],
+      "color": "#76be69",
+      "size": 1.84
+    },
+    {
+      "type": "pine",
+      "at": [
+        111.6,
+        318.7
+      ],
+      "color": "#43b585",
+      "size": 2.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        131.6,
+        286.9
+      ],
+      "color": "#399989",
+      "size": 1.45
+    },
+    {
+      "type": "oak",
+      "at": [
+        121.2,
+        309.8
+      ],
+      "color": "#76be69",
+      "size": 1.73
+    },
+    {
+      "type": "pine",
+      "at": [
+        41.2,
+        301.1
+      ],
+      "color": "#399989",
+      "size": 1.32
+    },
+    {
+      "type": "pine",
+      "at": [
+        93.4,
+        306.5
+      ],
+      "color": "#43b585",
+      "size": 2.02
+    },
+    {
+      "type": "pine",
+      "at": [
+        102.8,
+        310.1
+      ],
+      "color": "#399989",
+      "size": 1.59
+    },
+    {
+      "type": "oak",
+      "at": [
+        77.9,
+        284.7
+      ],
+      "color": "#399989",
+      "size": 1.72
+    },
+    {
+      "type": "oak",
+      "at": [
+        114.4,
+        305.7
+      ],
+      "color": "#248567",
+      "size": 1.63
+    },
+    {
+      "type": "oak",
+      "at": [
+        78.5,
+        307.7
+      ],
+      "color": "#07957e",
+      "size": 1.92
+    },
+    {
+      "type": "oak",
+      "at": [
+        128.9,
+        293.4
+      ],
+      "color": "#399989",
+      "size": 1.31
+    },
+    {
+      "type": "oak",
+      "at": [
+        136.7,
+        316.1
+      ],
+      "color": "#76be69",
+      "size": 2.35
+    },
+    {
+      "type": "pine",
+      "at": [
+        141.7,
+        307.1
+      ],
+      "color": "#76be69",
+      "size": 1.9
+    },
+    {
+      "type": "pine",
+      "at": [
+        50.9,
+        288.3
+      ],
+      "color": "#248567",
+      "size": 1.52
+    },
+    {
+      "type": "oak",
+      "at": [
+        59.8,
+        317.1
+      ],
+      "color": "#76be69",
+      "size": 1.92
+    },
+    {
+      "type": "oak",
+      "at": [
+        138.6,
+        291.4
+      ],
+      "color": "#248567",
+      "size": 1.77
+    },
+    {
+      "type": "pine",
+      "at": [
+        87.4,
+        312.3
+      ],
+      "color": "#399989",
+      "size": 1.5
+    },
+    {
+      "type": "pine",
+      "at": [
+        163.6,
+        340.4
+      ],
+      "color": "#1e6565",
+      "size": 1.33
+    },
+    {
+      "type": "pine",
+      "at": [
+        155.4,
+        312.1
+      ],
+      "color": "#1e6565",
+      "size": 1.3
+    },
+    {
+      "type": "pine",
+      "at": [
+        172.4,
+        313.8
+      ],
+      "color": "#0d4b4b",
+      "size": 1.68
+    },
+    {
+      "type": "oak",
+      "at": [
+        173.8,
+        332.3
+      ],
+      "color": "#093e53",
+      "size": 1.52
+    },
+    {
+      "type": "pine",
+      "at": [
+        190.4,
+        324
+      ],
+      "color": "#157468",
+      "size": 1.55
+    },
+    {
+      "type": "pine",
+      "at": [
+        184.7,
+        335.7
+      ],
+      "color": "#093e53",
+      "size": 2.07
+    },
+    {
+      "type": "oak",
+      "at": [
+        198.4,
+        326.8
+      ],
+      "color": "#1e6565",
+      "size": 1.59
+    },
+    {
+      "type": "oak",
+      "at": [
+        148.5,
+        318.9
+      ],
+      "color": "#1e6565",
+      "size": 1.66
+    },
+    {
+      "type": "pine",
+      "at": [
+        180.3,
+        314.1
+      ],
+      "color": "#157468",
+      "size": 2.16
+    },
+    {
+      "type": "pine",
+      "at": [
+        142.6,
+        332.2
+      ],
+      "color": "#1e6565",
+      "size": 1.53
+    },
+    {
+      "type": "pine",
+      "at": [
+        130.4,
+        345.6
+      ],
+      "color": "#8565b1",
+      "size": 1.89
+    },
+    {
+      "type": "oak",
+      "at": [
+        110.7,
+        345.9
+      ],
+      "color": "#8364b8",
+      "size": 1.65
+    },
+    {
+      "type": "oak",
+      "at": [
+        83.7,
+        350.2
+      ],
+      "color": "#8565b1",
+      "size": 1.5
+    },
+    {
+      "type": "oak",
+      "at": [
+        169.5,
+        347.3
+      ],
+      "color": "#8364b8",
+      "size": 1.96
+    },
+    {
+      "type": "oak",
+      "at": [
+        74.3,
+        348.9
+      ],
+      "color": "#8364b8",
+      "size": 1.59
+    },
+    {
+      "type": "oak",
+      "at": [
+        140.3,
+        343
+      ],
+      "color": "#8565b1",
+      "size": 1.68
+    },
+    {
+      "type": "oak",
+      "at": [
+        153.5,
+        349.4
+      ],
+      "color": "#d278ae",
+      "size": 1.97
+    },
+    {
+      "type": "pine",
+      "at": [
+        91.6,
+        350.6
+      ],
+      "color": "#d278ae",
+      "size": 1.64
+    },
+    {
+      "type": "oak",
+      "at": [
+        186,
+        348.3
+      ],
+      "color": "#8364b8",
+      "size": 1.57
+    },
+    {
+      "type": "pine",
+      "at": [
+        144,
+        350.8
+      ],
+      "color": "#8565b1",
+      "size": 1.23
+    },
+    {
+      "type": "pine",
+      "at": [
+        65.2,
+        351.9
+      ],
+      "color": "#8364b8",
+      "size": 1.15
+    },
+    {
+      "type": "oak",
+      "at": [
+        96.8,
+        345.2
+      ],
+      "color": "#b470ad",
+      "size": 1.38
+    },
+    {
+      "type": "oak",
+      "at": [
+        157.5,
+        233
+      ],
+      "color": "#ec7682",
+      "size": 1.28
+    },
+    {
+      "type": "oak",
+      "at": [
+        190.4,
+        253.8
+      ],
+      "color": "#dd6265",
+      "size": 1.14
+    },
+    {
+      "type": "pine",
+      "at": [
+        192.7,
+        258.5
+      ],
+      "color": "#dd6265",
+      "size": 0.91
+    },
+    {
+      "type": "pine",
+      "at": [
+        151,
+        244.8
+      ],
+      "color": "#cd526d",
+      "size": 0.91
+    },
+    {
+      "type": "pine",
+      "at": [
+        481.3,
+        202.3
+      ],
+      "color": "#093e53",
+      "size": 2.34
+    },
+    {
+      "type": "oak",
+      "at": [
+        481.5,
+        294
+      ],
+      "color": "#157468",
+      "size": 1.95
+    },
+    {
+      "type": "oak",
+      "at": [
+        489.4,
+        279.1
+      ],
+      "color": "#157468",
+      "size": 1.77
+    },
+    {
+      "type": "pine",
+      "at": [
+        472.9,
+        252.9
+      ],
+      "color": "#157468",
+      "size": 2.01
+    },
+    {
+      "type": "oak",
+      "at": [
+        480.9,
+        332.2
+      ],
+      "color": "#157468",
+      "size": 2.89
+    },
+    {
+      "type": "pine",
+      "at": [
+        488.2,
+        188.7
+      ],
+      "color": "#115959",
+      "size": 2.42
+    },
+    {
+      "type": "pine",
+      "at": [
+        474.6,
+        222.1
+      ],
+      "color": "#0d4b4b",
+      "size": 2.75
+    },
+    {
+      "type": "oak",
+      "at": [
+        482.4,
+        258.8
+      ],
+      "color": "#093e53",
+      "size": 2.65
+    },
+    {
+      "type": "pine",
+      "at": [
+        478,
+        211
+      ],
+      "color": "#115959",
+      "size": 2.42
+    },
+    {
+      "type": "pine",
+      "at": [
+        473.6,
+        278.2
+      ],
+      "color": "#157468",
+      "size": 2.46
+    },
+    {
+      "type": "oak",
+      "at": [
+        482.6,
+        247.9
+      ],
+      "color": "#115959",
+      "size": 1.81
+    },
+    {
+      "type": "pine",
+      "at": [
+        481.8,
+        321.2
+      ],
+      "color": "#1e6565",
+      "size": 2.29
+    },
+    {
+      "type": "pine",
+      "at": [
+        487.9,
+        238
+      ],
+      "color": "#093e53",
+      "size": 1.99
+    },
+    {
+      "type": "oak",
+      "at": [
+        487.8,
+        221.3
+      ],
+      "color": "#157468",
+      "size": 2.66
+    },
+    {
+      "type": "pine",
+      "at": [
+        482,
+        310.1
+      ],
+      "color": "#093e53",
+      "size": 2.62
+    },
+    {
+      "type": "pine",
+      "at": [
+        481.9,
+        343.3
+      ],
+      "color": "#0d4b4b",
+      "size": 1.89
+    },
+    {
+      "type": "pine",
+      "at": [
+        472.4,
+        263.4
+      ],
+      "color": "#1e6565",
+      "size": 2.59
+    },
+    {
+      "type": "oak",
+      "at": [
+        485,
+        271.6
+      ],
+      "color": "#1e6565",
+      "size": 1.93
+    },
+    {
+      "type": "oak",
+      "at": [
+        472.9,
+        128.6
+      ],
+      "color": "#ec7682",
+      "size": 2.18
+    },
+    {
+      "type": "oak",
+      "at": [
+        488.8,
+        132.8
+      ],
+      "color": "#ec7682",
+      "size": 2.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        468,
+        90.4
+      ],
+      "color": "#ec7682",
+      "size": 1.48
+    },
+    {
+      "type": "pine",
+      "at": [
+        488.5,
+        108.5
+      ],
+      "color": "#ffabad",
+      "size": 1.82
+    },
+    {
+      "type": "pine",
+      "at": [
+        473,
+        169
+      ],
+      "color": "#cd526d",
+      "size": 1.36
+    },
+    {
+      "type": "oak",
+      "at": [
+        476.9,
+        85.8
+      ],
+      "color": "#cd526d",
+      "size": 2.26
+    },
+    {
+      "type": "oak",
+      "at": [
+        482.1,
+        117.1
+      ],
+      "color": "#dd6265",
+      "size": 2.44
+    },
+    {
+      "type": "pine",
+      "at": [
+        482.6,
+        176.7
+      ],
+      "color": "#cd526d",
+      "size": 1.61
+    },
+    {
+      "type": "oak",
+      "at": [
+        475,
+        110.7
+      ],
+      "color": "#ffabad",
+      "size": 1.48
+    },
+    {
+      "type": "pine",
+      "at": [
+        478.3,
+        143.8
+      ],
+      "color": "#dd6265",
+      "size": 2.36
+    },
+    {
+      "type": "oak",
+      "at": [
+        485.1,
+        163.3
+      ],
+      "color": "#ffabad",
+      "size": 2.49
+    },
+    {
+      "type": "oak",
+      "at": [
+        488.5,
+        147.8
+      ],
+      "color": "#ec7682",
+      "size": 1.73
+    },
+    {
+      "type": "pine",
+      "at": [
+        457.5,
+        111.8
+      ],
+      "color": "#dd6265",
+      "size": 2.05
+    },
+    {
+      "type": "oak",
+      "at": [
+        462.1,
+        119.6
+      ],
+      "color": "#dd6265",
+      "size": 2.02
+    },
+    {
+      "type": "pine",
+      "at": [
+        472,
+        181.4
+      ],
+      "color": "#cd526d",
+      "size": 2.05
+    },
+    {
+      "type": "oak",
+      "at": [
+        449.6,
+        178.3
+      ],
+      "color": "#ec7682",
+      "size": 1.88
+    },
+    {
+      "type": "oak",
+      "at": [
+        484.9,
+        95.6
+      ],
+      "color": "#ffabad",
+      "size": 2.43
+    },
+    {
+      "type": "pine",
+      "at": [
+        467,
+        145.1
+      ],
+      "color": "#dd6265",
+      "size": 2.19
+    },
+    {
+      "type": "oak",
+      "at": [
+        451.1,
+        104
+      ],
+      "color": "#dd6265",
+      "size": 1.92
+    },
+    {
+      "type": "pine",
+      "at": [
+        453.3,
+        93
+      ],
+      "color": "#ffabad",
+      "size": 2.28
+    },
+    {
+      "type": "oak",
+      "at": [
+        434.7,
+        309
+      ],
+      "color": "#3f7387",
+      "size": 1.61
+    },
+    {
+      "type": "oak",
+      "at": [
+        433.1,
+        338.8
+      ],
+      "color": "#21516b",
+      "size": 1.77
+    },
+    {
+      "type": "oak",
+      "at": [
+        425,
+        343.7
+      ],
+      "color": "#3f7387",
+      "size": 1.67
+    },
+    {
+      "type": "pine",
+      "at": [
+        406.6,
+        318.4
+      ],
+      "color": "#235976",
+      "size": 1.98
+    },
+    {
+      "type": "pine",
+      "at": [
+        416.9,
+        316.8
+      ],
+      "color": "#387b84",
+      "size": 1.89
+    },
+    {
+      "type": "pine",
+      "at": [
+        424.4,
+        292.6
+      ],
+      "color": "#21516b",
+      "size": 2.18
+    },
+    {
+      "type": "pine",
+      "at": [
+        403.1,
+        345.5
+      ],
+      "color": "#387b84",
+      "size": 1.78
+    },
+    {
+      "type": "oak",
+      "at": [
+        398.1,
+        314.5
+      ],
+      "color": "#387b84",
+      "size": 1.69
+    },
+    {
+      "type": "oak",
+      "at": [
+        397.9,
+        295.7
+      ],
+      "color": "#3f7387",
+      "size": 1.87
+    },
+    {
+      "type": "pine",
+      "at": [
+        421.3,
+        327.8
+      ],
+      "color": "#387b84",
+      "size": 2.27
+    },
+    {
+      "type": "pine",
+      "at": [
+        412.8,
+        327.2
+      ],
+      "color": "#21516b",
+      "size": 1.27
+    },
+    {
+      "type": "oak",
+      "at": [
+        411.8,
+        345.2
+      ],
+      "color": "#387b84",
+      "size": 1.79
+    },
+    {
+      "type": "pine",
+      "at": [
+        429.5,
+        323.3
+      ],
+      "color": "#3f7387",
+      "size": 1.77
+    },
+    {
+      "type": "oak",
+      "at": [
+        393.3,
+        337.8
+      ],
+      "color": "#387b84",
+      "size": 1.89
+    },
+    {
+      "type": "oak",
+      "at": [
+        403,
+        307.3
+      ],
+      "color": "#387b84",
+      "size": 1.86
+    },
+    {
+      "type": "oak",
+      "at": [
+        427.5,
+        209.1
+      ],
+      "color": "#ad87da",
+      "size": 2.1
+    },
+    {
+      "type": "pine",
+      "at": [
+        410.7,
+        178.2
+      ],
+      "color": "#ad87da",
+      "size": 1.28
+    },
+    {
+      "type": "pine",
+      "at": [
+        401.9,
+        160.1
+      ],
+      "color": "#ad87da",
+      "size": 2.07
+    },
+    {
+      "type": "pine",
+      "at": [
+        409.4,
+        142.5
+      ],
+      "color": "#ad87da",
+      "size": 1.96
+    },
+    {
+      "type": "pine",
+      "at": [
+        430.6,
+        148.5
+      ],
+      "color": "#8364b8",
+      "size": 1.94
+    },
+    {
+      "type": "pine",
+      "at": [
+        427.9,
+        166.8
+      ],
+      "color": "#b470ad",
+      "size": 1.71
+    },
+    {
+      "type": "pine",
+      "at": [
+        430.7,
+        190
+      ],
+      "color": "#b470ad",
+      "size": 2.09
+    },
+    {
+      "type": "pine",
+      "at": [
+        411.9,
+        160.7
+      ],
+      "color": "#d278ae",
+      "size": 1.27
+    },
+    {
+      "type": "pine",
+      "at": [
+        446.9,
+        152.2
+      ],
+      "color": "#ad87da",
+      "size": 1.23
+    },
+    {
+      "type": "pine",
+      "at": [
+        436.3,
+        133.7
+      ],
+      "color": "#8565b1",
+      "size": 1.49
+    },
+    {
+      "type": "pine",
+      "at": [
+        436,
+        157.1
+      ],
+      "color": "#b470ad",
+      "size": 1.85
+    },
+    {
+      "type": "pine",
+      "at": [
+        424.4,
+        158.7
+      ],
+      "color": "#b470ad",
+      "size": 1.72
+    },
+    {
+      "type": "oak",
+      "at": [
+        425.3,
+        233.9
+      ],
+      "color": "#115959",
+      "size": 1.34
+    },
+    {
+      "type": "pine",
+      "at": [
+        428.9,
+        249.9
+      ],
+      "color": "#093e53",
+      "size": 1.17
+    },
+    {
+      "type": "pine",
+      "at": [
+        426.3,
+        217.3
+      ],
+      "color": "#093e53",
+      "size": 1.42
+    },
+    {
+      "type": "pine",
+      "at": [
+        435.9,
+        264.7
+      ],
+      "color": "#0d4b4b",
+      "size": 1.73
+    },
+    {
+      "type": "pine",
+      "at": [
+        422,
+        268.9
+      ],
+      "color": "#093e53",
+      "size": 1.49
+    },
+    {
+      "type": "oak",
+      "at": [
+        414.7,
+        252.1
+      ],
+      "color": "#1e6565",
+      "size": 1.36
+    },
+    {
+      "type": "pine",
+      "at": [
+        421.9,
+        240.9
+      ],
+      "color": "#115959",
+      "size": 1.75
+    },
+    {
+      "type": "oak",
+      "at": [
+        418.3,
+        230.1
+      ],
+      "color": "#1e6565",
+      "size": 1.4
+    },
+    {
+      "type": "pine",
+      "at": [
+        430.7,
+        225.3
+      ],
+      "color": "#0d4b4b",
+      "size": 1.54
+    },
+    {
+      "type": "oak",
+      "at": [
+        434.8,
+        233.7
+      ],
+      "color": "#1e6565",
+      "size": 1.54
+    },
+    {
+      "type": "oak",
+      "at": [
+        430.1,
+        285.6
+      ],
+      "color": "#115959",
+      "size": 1.87
+    },
+    {
+      "type": "oak",
+      "at": [
+        422.2,
+        280
+      ],
+      "color": "#093e53",
+      "size": 1.22
+    },
+    {
+      "type": "pine",
+      "at": [
+        423.2,
+        224.2
+      ],
+      "color": "#157468",
+      "size": 2.06
+    },
+    {
+      "type": "pine",
+      "at": [
+        444.8,
+        339.8
+      ],
+      "color": "#dd6265",
+      "size": 2.45
+    },
+    {
+      "type": "pine",
+      "at": [
+        459.2,
+        333
+      ],
+      "color": "#ffabad",
+      "size": 2.06
+    },
+    {
+      "type": "pine",
+      "at": [
+        446,
+        330.5
+      ],
+      "color": "#dd6265",
+      "size": 1.51
+    },
+    {
+      "type": "oak",
+      "at": [
+        441.9,
+        349.8
+      ],
+      "color": "#dd6265",
+      "size": 1.65
+    },
+    {
+      "type": "oak",
+      "at": [
+        467.9,
+        333.9
+      ],
+      "color": "#cd526d",
+      "size": 1.54
+    },
+    {
+      "type": "pine",
+      "at": [
+        465.7,
+        324.4
+      ],
+      "color": "#ec7682",
+      "size": 1.6
+    },
+    {
+      "type": "pine",
+      "at": [
+        470.8,
+        342.8
+      ],
+      "color": "#ffabad",
+      "size": 2.36
+    },
+    {
+      "type": "pine",
+      "at": [
+        490.5,
+        332.7
+      ],
+      "color": "#ec7682",
+      "size": 1.31
+    },
+    {
+      "type": "pine",
+      "at": [
+        453.4,
+        346.6
+      ],
+      "color": "#ec7682",
+      "size": 1.83
+    },
+    {
+      "type": "oak",
+      "at": [
+        465.9,
+        66.6
+      ],
+      "color": "#1e6565",
+      "size": 1.71
+    },
+    {
+      "type": "oak",
+      "at": [
+        486.7,
+        46.6
+      ],
+      "color": "#157468",
+      "size": 1.81
+    },
+    {
+      "type": "pine",
+      "at": [
+        485.7,
+        37.5
+      ],
+      "color": "#115959",
+      "size": 2.24
+    },
+    {
+      "type": "pine",
+      "at": [
+        485.6,
+        69.1
+      ],
+      "color": "#115959",
+      "size": 1.31
+    },
+    {
+      "type": "pine",
+      "at": [
+        480.7,
+        77
+      ],
+      "color": "#157468",
+      "size": 2.05
+    },
+    {
+      "type": "pine",
+      "at": [
+        488.1,
+        75.9
+      ],
+      "color": "#0d4b4b",
+      "size": 1.64
+    },
+    {
+      "type": "oak",
+      "at": [
+        470.5,
+        44.6
+      ],
+      "color": "#0d4b4b",
+      "size": 1.63
+    },
+    {
+      "type": "oak",
+      "at": [
+        478.6,
+        68.1
+      ],
+      "color": "#157468",
+      "size": 1.28
+    },
+    {
+      "type": "pine",
+      "at": [
+        481.8,
+        107.6
+      ],
+      "color": "#115959",
+      "size": 1.45
+    },
+    {
+      "type": "oak",
+      "at": [
+        472.6,
+        58.8
+      ],
+      "color": "#1e6565",
+      "size": 1.46
+    },
+    {
+      "type": "pine",
+      "at": [
+        346.1,
+        11
+      ],
+      "color": "#235976",
+      "size": 2.25
+    },
+    {
+      "type": "pine",
+      "at": [
+        372.7,
+        10.7
+      ],
+      "color": "#21516b",
+      "size": 2.07
+    },
+    {
+      "type": "pine",
+      "at": [
+        401.4,
+        12.2
+      ],
+      "color": "#3f7387",
+      "size": 2.58
+    },
+    {
+      "type": "pine",
+      "at": [
+        304.9,
+        9.6
+      ],
+      "color": "#235976",
+      "size": 1.65
+    },
+    {
+      "type": "oak",
+      "at": [
+        274.9,
+        20.6
+      ],
+      "color": "#21516b",
+      "size": 1.97
+    },
+    {
+      "type": "pine",
+      "at": [
+        414.4,
+        10.8
+      ],
+      "color": "#387b84",
+      "size": 2.25
+    },
+    {
+      "type": "oak",
+      "at": [
+        384.4,
+        13.7
+      ],
+      "color": "#21516b",
+      "size": 1.81
+    },
+    {
+      "type": "oak",
+      "at": [
+        330,
+        15.5
+      ],
+      "color": "#21516b",
+      "size": 1.71
+    },
+    {
+      "type": "oak",
+      "at": [
+        360.9,
+        12.5
+      ],
+      "color": "#3f7387",
+      "size": 1.56
+    },
+    {
+      "type": "oak",
+      "at": [
+        129.5,
+        10.7
+      ],
+      "color": "#157468",
+      "size": 2.11
+    },
+    {
+      "type": "oak",
+      "at": [
+        213.4,
+        12.8
+      ],
+      "color": "#093e53",
+      "size": 1.8
+    },
+    {
+      "type": "oak",
+      "at": [
+        150.4,
+        10
+      ],
+      "color": "#157468",
+      "size": 1.41
+    },
+    {
+      "type": "pine",
+      "at": [
+        224.4,
+        12
+      ],
+      "color": "#1e6565",
+      "size": 1.6
+    },
+    {
+      "type": "pine",
+      "at": [
+        124.3,
+        24.3
+      ],
+      "color": "#115959",
+      "size": 1.42
+    },
+    {
+      "type": "pine",
+      "at": [
+        119.8,
+        12.3
+      ],
+      "color": "#157468",
+      "size": 2.29
+    },
+    {
+      "type": "pine",
+      "at": [
+        187,
+        9.7
+      ],
+      "color": "#093e53",
+      "size": 1.6
+    },
+    {
+      "type": "pine",
+      "at": [
+        173.7,
+        11.4
+      ],
+      "color": "#0d4b4b",
+      "size": 2.48
+    },
+    {
+      "type": "pine",
+      "at": [
+        111.6,
+        22.9
+      ],
+      "color": "#093e53",
+      "size": 1.32
+    },
+    {
+      "type": "oak",
+      "at": [
+        98.7,
+        13.7
+      ],
+      "color": "#157468",
+      "size": 2.09
+    },
+    {
+      "type": "oak",
+      "at": [
+        139.3,
+        11.2
+      ],
+      "color": "#0d4b4b",
+      "size": 1.74
+    },
+    {
+      "type": "pine",
+      "at": [
+        164,
+        9.6
+      ],
+      "color": "#0d4b4b",
+      "size": 1.34
+    },
+    {
+      "type": "oak",
+      "at": [
+        245.8,
+        9.8
+      ],
+      "color": "#115959",
+      "size": 1.55
+    },
+    {
+      "type": "oak",
+      "at": [
+        232.7,
+        10
+      ],
+      "color": "#093e53",
+      "size": 1.67
+    },
+    {
+      "type": "oak",
+      "at": [
+        298.4,
+        36.2
+      ],
+      "color": "#248567",
+      "size": 1.32
+    },
+    {
+      "type": "pine",
+      "at": [
+        281.2,
+        38.8
+      ],
+      "color": "#76be69",
+      "size": 1.32
+    },
+    {
+      "type": "oak",
+      "at": [
+        315.7,
+        28.7
+      ],
+      "color": "#76be69",
+      "size": 1.51
+    },
+    {
+      "type": "oak",
+      "at": [
+        283.9,
+        24.8
+      ],
+      "color": "#248567",
+      "size": 1.84
+    },
+    {
+      "type": "pine",
+      "at": [
+        308.2,
+        55.4
+      ],
+      "color": "#43b585",
+      "size": 1.54
+    },
+    {
+      "type": "pine",
+      "at": [
+        282.5,
+        51.9
+      ],
+      "color": "#399989",
+      "size": 1.4
+    },
+    {
+      "type": "oak",
+      "at": [
+        308.5,
+        35.7
+      ],
+      "color": "#76be69",
+      "size": 1.41
+    },
+    {
+      "type": "pine",
+      "at": [
+        298.2,
+        53.2
+      ],
+      "color": "#43b585",
+      "size": 1.53
+    },
+    {
+      "type": "pine",
+      "at": [
+        291.6,
+        35.5
+      ],
+      "color": "#248567",
+      "size": 1.87
+    },
+    {
+      "type": "oak",
+      "at": [
+        303.8,
+        40.5
+      ],
+      "color": "#399989",
+      "size": 1.23
+    },
+    {
+      "type": "pine",
+      "at": [
+        405,
+        72.7
+      ],
+      "color": "#cd526d",
+      "size": 1.63
+    },
+    {
+      "type": "pine",
+      "at": [
+        334.9,
+        72.1
+      ],
+      "color": "#cd526d",
+      "size": 1.62
+    },
+    {
+      "type": "pine",
+      "at": [
+        356.8,
+        72.6
+      ],
+      "color": "#cd526d",
+      "size": 1.24
+    },
+    {
+      "type": "oak",
+      "at": [
+        365.6,
+        72.7
+      ],
+      "color": "#ffabad",
+      "size": 1.96
+    },
+    {
+      "type": "oak",
+      "at": [
+        344.3,
+        75.2
+      ],
+      "color": "#cd526d",
+      "size": 1.2
+    },
+    {
+      "type": "pine",
+      "at": [
+        398.9,
+        75.8
+      ],
+      "color": "#dd6265",
+      "size": 1.11
+    },
+    {
+      "type": "pine",
+      "at": [
+        259.3,
+        110.3
+      ],
+      "color": "#ad87da",
+      "size": 1.59
+    },
+    {
+      "type": "oak",
+      "at": [
+        279.5,
+        104.7
+      ],
+      "color": "#8364b8",
+      "size": 1.34
+    },
+    {
+      "type": "pine",
+      "at": [
+        276.3,
+        112.4
+      ],
+      "color": "#d278ae",
+      "size": 1.19
+    },
+    {
+      "type": "pine",
+      "at": [
+        264.8,
+        89
+      ],
+      "color": "#8565b1",
+      "size": 1.58
+    },
+    {
+      "type": "oak",
+      "at": [
+        242,
+        110.8
+      ],
+      "color": "#d278ae",
+      "size": 1.41
+    },
+    {
+      "type": "pine",
+      "at": [
+        248.9,
+        87.4
+      ],
+      "color": "#ad87da",
+      "size": 1.24
+    },
+    {
+      "type": "flowers",
+      "at": [
+        258.8,
+        90.4
+      ],
+      "color": "#9b79ed",
+      "size": 1.69
+    },
+    {
+      "type": "flowers",
+      "at": [
+        238.3,
+        152.6
+      ],
+      "color": "#ff96ac",
+      "size": 1.51
+    },
+    {
+      "type": "bush",
+      "at": [
+        215.4,
+        168.8
+      ],
+      "color": "#399989",
+      "size": 1.16
+    },
+    {
+      "type": "flowers",
+      "at": [
+        230.2,
+        322.6
+      ],
+      "color": "#ff96ac",
+      "size": 1.71
+    },
+    {
+      "type": "bush",
+      "at": [
+        208.2,
+        194.2
+      ],
+      "color": "#399989",
+      "size": 1.41
+    }
+  ],
+  "opening": {
+    "ticket": 59,
+    "ads": {
+      "families": 900000,
+      "teens": 680000,
+      "others": 420000
+    },
+    "staff": {
+      "mechanics": 32,
+      "cleaners": 28,
+      "hosts": 30
+    },
+    "wage": 1.05,
+    "upkeep": {
+      "all": 1.12
+    },
+    "say": "Come ride a flower as it opens, turn upside down seven times among the roses and see how the moths grow stars.",
+    "diary": "At judged prices keep $20M+ cash. Ride ceiling $107.47M. Target first 14 IDs (thorn wick wheel bloom dew pods museum local shears nocturne honey puff roll snails) at $107.21M estimated, leaving $20.26M before operations. 33.7k seats/h, 19.2k with no height minimum. If over, defer snails, puff or roll first. Keep a standout for each group, unique ride types, family capacity and short walks. Compare luna vs thorn if pricing or appeal changes. Save unopened plans for winter. Gate shows and balloons lead to bloom. Lake and wheel west, roses and moon factory east, towers north. Watch fork/bell crowds, drink queues and ride downtime. Toilets free. Start near standard food prices. Test ticket changes against rivals, per-guest margin and peak satisfaction. We retain about 63% of tickets. April is tiny. Prepare crews before June through August (66% of visits). Maintain reliability as rides age. In winter use actual queues, segment share and cash flow. Luna Volt is the big thrill draw, dandelion adds calm views, rain adds family capacity. Budget extra upkeep for water, launches, wood and hybrid. Space new openings for novelty. By year 20 maximize cash plus resale less debt. Spend late only for a clear return."
+  }
+}

@@ -1,0 +1,82 @@
+{
+ "lines": [
+  {
+   "item": "Hoist and drive for a 36-passenger car",
+   "cost": 240000,
+   "source": "https://en.wikipedia.org/wiki/Falcon%27s_Fury",
+   "note": "One hoist package at $240,000. Catalog drop towers of 38–40 m are advertised around $160,000–$300,000 EXW without foundation or installation. This car holds 36, not 16, and the drop is a measured 4 g pullout, so the hoist is the custom piece rather than the whole tower."
+  },
+  {
+   "item": "Seats and restraints, 36",
+   "cost": 90000,
+   "source": "https://www.newamusementrides.com/drop-tower-ride-price-guide.html",
+   "note": "36 seats at $2,500, individual restraints on a tower car."
+  },
+  {
+   "item": "Loading platform, 103.2 m2",
+   "cost": 144480,
+   "source": "https://www.brownintegratedlogistics.com/blog/how-much-does-it-cost-to-build-a-warehouse-in-2026",
+   "note": "103.2 m2 at $1,400/m2, about $130/sf."
+  },
+  {
+   "item": "Steel mast and crown, fabricated and erected, 132.9 t",
+   "cost": 996750,
+   "source": "https://richardsmetalfabrication.com/structural-steel-fabrication-cost-per/",
+   "note": "132.9 t at $7,500/t. Richards’ installed commercial band is $3,500–$6,500/t; a 63 m freestanding mast is above ordinary building steel because of the splices and the crane. Falcon’s Fury, a 102 m Intamin tower, cost $5–6 million in 2014. This mast is about 133 t and 63 m, so the steel line is a step down from that whole-project figure, not a step up."
+  },
+  {
+   "item": "Crane and special erection for a 63 m mast",
+   "cost": 350000,
+   "source": "https://en.wikipedia.org/wiki/Falcon%27s_Fury",
+   "note": "A separate crane allowance. Fury’s tower sections were shipped and set as heavy lifts; Richards’ erection rate assumes building frames, not a single 63 m pick. $350,000 covers the large crane and the crew for the mast only."
+  },
+  {
+   "item": "Concrete in the mast base, 125.7 m3",
+   "cost": 95532,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "125.7 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself."
+  },
+  {
+   "item": "Fibreglass fin on the car, 14.8 m2",
+   "cost": 11840,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "14.8 m2 at $800/m2, one decorative fin."
+  },
+  {
+   "item": "Crown light, 1",
+   "cost": 4000,
+   "source": "https://terrapincg.com/commercial-construction-costs",
+   "note": "One beacon at $4,000."
+  },
+  {
+   "item": "Foundation, 491.4 m3",
+   "cost": 373464,
+   "source": "https://homeimproveguide.com/concrete-cost-per-yard/",
+   "note": "491.4 m3 at $760/m3 installed. Ready-mix in October 2026 is about $165 per cubic yard delivered ($216/m3). Structural piers add excavation, forms, rebar and placement; labor is the larger share of an installed footing, so the pier package is priced at about 3.5 times the concrete itself. The volume is the ride’s own footing quantity under a 63 m mast."
+  },
+  {
+   "item": "Control, brake and freefall interlocks",
+   "cost": 280000,
+   "source": "https://en.wikipedia.org/wiki/Falcon%27s_Fury",
+   "note": "The safety system for a free drop and a 4 g pullout. Fury’s whole 102 m ride was $5–6 million; this line is only the controls."
+  },
+  {
+   "item": "Design, dynamics, shop drawings and ride engineering",
+   "cost": 206885,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "About 8% of the direct cost. Coaster cost guides put professional design and permitting anywhere from $100,000 to $3,000,000 depending on the ride; a share of direct cost is used so a small ride is not charged a hyper coaster's design fee."
+  },
+  {
+   "item": "Permits, independent testing and commissioning",
+   "cost": 103443,
+   "source": "https://latestcost.com/cost-roller-coaster-construction-pricing/",
+   "note": "About 4% of direct cost for third-party review, load tests and opening inspections. The same guides list permits from about $50,000 to $2,000,000 on full coaster projects."
+  },
+  {
+   "item": "Contingency for fabrication changes and site conditions",
+   "cost": 206885,
+   "source": "https://costfeed.org/cost-building-roller-coaster/",
+   "note": "A 8% reserve on direct cost. First-of-kind ride steel usually moves during detailing; the published coaster ranges already swing by tens of percent between low and high cases."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+// Lost Umbrellas: a wave swinger under the biggest umbrella ever left on a bus.
+export default function (kit) {
+  const run = 105, parts = [], motion = {}, seats = [], P = (id, on, shape, size, at, material, color, more) => parts.push({ id, on, shape, size, at, material, color, ...more }), C = ['#e4572e', '#f2a93b', '#1d4e5a', '#f4ead5', '#7fb7a4', '#b04a6b'];
+  P('deck', null, 'cylinder', [13.5, 13.8, .5], [0, .25, 0], 'concrete', '#d9c9a8'); P('base', null, 'cylinder', [2, 2.8, 2.2], [0, 1.5, 0], 'fiberglass', '#1d4e5a'); P('shaft', null, 'cylinder', [.7, .9, 15.4], [0, 8.2, 0], 'steel', '#b8862b', { wall: .03 });
+  P('crown', null, 'cylinder', [2.2, 2.2, 1.6], [0, 15.6, 0], 'steel', '#b8862b', { wall: .015 }); P('cloth', 'crown', 'cone', [12.4, 4.6], [0, 3, 0], 'fabric', '#e4572e'); P('tip', 'crown', 'beam', [0, 3.6, 0, .22], [0, 5.2, 0], 'steel', '#b8862b'); P('hem', 'crown', 'ring', [12.3, .18], [0, .8, 0], 'steel', '#f4ead5', { rot: [kit.PI / 2, 0, 0] });
+  for (let i = 0; i < 12; i++) { const a = i / 12 * 2 * kit.PI; P('rib' + i, 'crown', 'beam', [11.8 * Math.cos(a), .3, 11.8 * Math.sin(a), .12], [.5 * Math.cos(a), .5, .5 * Math.sin(a)], 'steel', '#b8862b'); P('drop' + i, 'crown', 'sphere', [.32], [12.4 * Math.cos(a), .5, 12.4 * Math.sin(a)], 'light', '#bfe3ea') }
+  // the crook of the handle, planted upside down beside the entrance: the rest of the umbrella
+  for (let i = 0; i < 8; i++) { const a = i / 8 * 2 * kit.PI; P('gore' + i, 'crown', 'beam', [11.9 * Math.cos(a), -4.3, 11.9 * Math.sin(a), .1], [.3 * Math.cos(a), 5.2, .3 * Math.sin(a)], 'fiberglass', C[i % 6]) }
+  const angle = t => kit.turning(t, run, .82, 18), lean = (t, r, l) => { const e = .02, w = t < e || t > run - e ? 0 : (angle(t + e) - angle(t - e)) / 2 / e; let f = 0; for (let k = 0; k < 14; k++) f = Math.atan(w * w * (r + l * Math.sin(f)) / 9.81); return f };
+  for (const [ring, r, l, n] of [[0, 11.2, 7.6, 24], [1, 8.2, 7.6, 16]]) for (let i = 0; i < n; i++) { const a = (i + ring / 2) / n * 2 * kit.PI, id = `rope${ring}-${i}`, seat = `chair${ring}-${i}`; P(id, 'crown', 'beam', [0, -l, 0, .05], [r * Math.cos(a), .4, r * Math.sin(a)], 'steel', '#dfe7ea', { rot: [0, -a, 0] }); P(seat, id, 'box', [.75, .22, 1.15], [0, -l - .1, 0], 'fiberglass', C[(i + ring) % 6]); P(seat + 'back', seat, 'box', [.12, .8, 1.15], [-.36, .45, 0], 'fiberglass', C[(i + ring) % 6]); motion[id] = t => ({ rz: lean(t, r, l) }); seats.push({ part: seat, at: [0, .3, 0], n: 2 }) }
+  motion.crown = t => ({ ry: angle(t) });
+  return { kind: 'machine', type: 'family', name: 'Lost Umbrellas', blurb: 'Eleven thousand umbrellas are handed in every year. This one never fitted on the shelf, so we hung eighty seats on it.', cycle: { run, load: 45 }, parts, motion, seats };
+}
